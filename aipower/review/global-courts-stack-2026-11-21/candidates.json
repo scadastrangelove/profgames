@@ -1,0 +1,299 @@
+{
+  "as_of": "2026-11-21",
+  "baseline": "v0.60 @ fecf41b",
+  "status": "reviewed_input_integrated_in_v0.61",
+  "date_convention": "reported_by обозначает дату публикации, не точную дату решения. В остальных строках см. date_basis.",
+  "relations_convention": "arc = proposed thematic membership; compare_to = comparison with a canonical record, never evidence of causation.",
+  "records": [
+    {
+      "id": "CN_ULTRAMAN_ADAPTERS",
+      "date": "2024-09-25",
+      "date_basis": "first_instance_upheld_by_2025-02-12",
+      "jurisdiction": "CN",
+      "lenses": [
+        "courts",
+        "sovereignty"
+      ],
+      "layer": "model_weights",
+      "arc": "ARC_QUIET_ACCESS_CONTROL",
+      "compare_to": "SIG_2025_GETTY_STABILITY_MODEL_COPY_LIMIT",
+      "fact_ru": "Интернет-суд Ханчжоу обязал площадку удалить спорные опубликованные изображения и адаптеры Ultraman LoRA, прекратить публикацию и применение этих адаптеров; апелляция оставила решение в силе.",
+      "limit_ru": "Адресат: площадка. Объект: конкретные производные модели. Не запрет базовой модели, LoRA как метода или обучения вообще.",
+      "sources": [
+        "https://wxb.xzdw.gov.cn/wlzl/202502/t20250212_549955.html"
+      ]
+    },
+    {
+      "id": "CN_DATATANG_SPEECH",
+      "date": "2024-07-26",
+      "date_basis": "reported_by_not_judgment_day",
+      "jurisdiction": "CN",
+      "lenses": [
+        "courts",
+        "knowledge",
+        "economy"
+      ],
+      "layer": "data_telemetry",
+      "arc": "ARC_DATA_LICENSING_AS_INPUT_LAYER",
+      "compare_to": "SIG_2025_COMMON_PILE_OPEN_LICENSED_PRETRAINING",
+      "fact_ru": "Пекинский суд по интеллектуальной собственности признал недобросовестной конкуренцией предложение конкурентом для скачивания 200-часового речевого корпуса, открытого правообладателем для некоммерческих исследований.",
+      "limit_ru": "Публикация лишила набор признака секретности. Охрана коммерческого интереса в данном деле не создала общего исключительного права на публичные данные.",
+      "sources": [
+        "https://www.cnipa.gov.cn/art/2024/7/26/art_55_193979.html",
+        "https://ipc.court.gov.cn/zh-cn/news/view-4513.html"
+      ]
+    },
+    {
+      "id": "CN_PLATFORM_AI_DETECTOR_REMEDY",
+      "date": "2025-07-07",
+      "date_basis": "reported_by_judgment_in_force_not_judgment_day",
+      "jurisdiction": "CN",
+      "lenses": [
+        "courts",
+        "delegation",
+        "knowledge"
+      ],
+      "layer": "decision_support_cognition",
+      "arc": "ARC_CORPORATE_DECISION_SUPPORT_ADOPTION",
+      "compare_to": "SIG_RUSSIA_2023_GLUKHIN_FACIAL_RECOGNITION",
+      "fact_ru": "Интернет-суд Пекина обязал платформу вновь показать скрытый ответ пользователя и удалить запись о нарушении. Детектор и последующая ручная проверка не дали достаточного обоснования маркировки.",
+      "limit_ru": "Суд оставил за платформой договорное право проверять материалы. Требуется обосновать конкретное решение, а не раскрыть алгоритм целиком. Ноябрьский пересказ 2026 года не новое дело.",
+      "sources": [
+        "https://www.pahz.gov.cn/yianshuofa/202507/t20250707_31096977.shtml",
+        "https://legalinfo.moj.gov.cn/sfbzfpffzll/202509/t20250905_524655.html"
+      ]
+    },
+    {
+      "id": "RU_ANDRONOVA_TBANK",
+      "date": "2026-01-29",
+      "date_basis": "cassation_decision",
+      "jurisdiction": "RU",
+      "lenses": [
+        "courts",
+        "knowledge"
+      ],
+      "layer": "data_telemetry",
+      "arc": "ARC_DATA_LICENSING_AS_INPUT_LAYER",
+      "compare_to": "SIG_2023_AP_OPENAI_ARCHIVE_LICENSE",
+      "fact_ru": "Вторая кассация оставила в силе отказ диктору в иске к Т-Банку: в числе требований были запрет использования записи для общедоступного синтеза и удаление синтезов с чужих сайтов. Дело 2-3580/2024, кассация 88-1123/2026.",
+      "limit_ru": "Отказ конкретному истцу при установленном объёме договорных прав на исполнения. Это не отчуждение голоса как свойства личности и не разрешение посторонним клонировать любой голос.",
+      "sources": [
+        "https://2kas.sudrf.ru/modules.php?case_id=16836867&case_uid=5e2a5ff2-4034-461a-bdf3-d59e260e44ed&delo_id=2800001&name=sud_delo&name_op=case&new=2800001&srv_num=1",
+        "https://base.garant.ru/349600432/",
+        "https://base.garant.ru/347083338/"
+      ]
+    },
+    {
+      "id": "RU_VK_NBKI_SCORING",
+      "date": "2017-08-15",
+      "date_basis": "court_approved_settlement",
+      "jurisdiction": "RU",
+      "lenses": [
+        "courts",
+        "economy",
+        "delegation"
+      ],
+      "layer": "data_telemetry",
+      "arc": "ARC_DATA_LICENSING_AS_INPUT_LAYER",
+      "compare_to": "SIG_2026_BIS_BANKING_SCENARIOS_REVENUE_INTERFACE",
+      "fact_ru": "В деле А40-18827/2017 суд утвердил мировое соглашение ВКонтакте с НБКИ: бюро обязалось не использовать технологии, работающие на извлечении сведений из базы VK без его разрешения.",
+      "limit_ru": "Исторический вход данных в скоринг, не LLM. Другой ответчик, Дабл, заключил отдельное мировое в 2022 году; запрет из постановления 2021 года нельзя представлять действующим общим правилом.",
+      "sources": [
+        "https://sudact.ru/arbitral/doc/OkUD2e9M1PU8/",
+        "https://rapsinews.ru/judicial_news/20190207/294702212.html",
+        "https://base.garant.ru/405343663/"
+      ]
+    },
+    {
+      "id": "IN_ANI_OPENAI_INTERIM",
+      "date": "2026-07-24",
+      "date_basis": "interim_refusal_not_final_merits",
+      "jurisdiction": "IN",
+      "lenses": [
+        "courts",
+        "knowledge",
+        "sovereignty"
+      ],
+      "layer": "data_telemetry",
+      "arc": "ARC_DATA_LICENSING_AS_INPUT_LAYER",
+      "compare_to": "SIG_2025_BARTZ_ANTHROPIC_SPLIT_FAIR_USE",
+      "fact_ru": "Высокий суд Дели отказал ANI в обеспечительном запрете: предварительно допустил применимость индийского исключения fair dealing для исследования и признал юрисдикцию по доступности ответов в Индии. 2026:DHC:5900.",
+      "limit_ru": "Материалы истца не установили требуемого воспроизведения. Это не универсальная лицензия на обучение. Апелляция подана; 15 сентября немедленная приостановка не предоставлена. Позднейший исход по существу здесь не установлен.",
+      "sources": [
+        "https://delhihighcourt.nic.in/app/showFileJudgment/ABL24072026SC10282024_171649.pdf",
+        "https://www.wipo.int/wipolex/en/text/600755",
+        "https://indianexpress.com/article/cities/delhi/ani-vs-openai-delhi-high-court-refuses-immediate-stay-on-copyright-ruling-10878768/lite/"
+      ]
+    },
+    {
+      "id": "IN_ARIJIT_SINGH_VOICE",
+      "date": "2024-07-26",
+      "date_basis": "ex_parte_ad_interim_order",
+      "jurisdiction": "IN",
+      "lenses": [
+        "courts",
+        "knowledge"
+      ],
+      "layer": "governance_law",
+      "arc": "ARC_DATA_LICENSING_AS_INPUT_LAYER",
+      "compare_to": "SIG_2025_GETTY_STABILITY_MODEL_COPY_LIMIT",
+      "fact_ru": "В деле Arijit Singh v Codible Ventures Высокий суд Бомбея временно ограничил ответчикам несанкционированную коммерческую эксплуатацию атрибутов личности певца, включая имитацию голоса средствами ИИ. COM IPR (L) 23443/2024.",
+      "limit_ru": "Приказ ex parte, не окончательное решение и не национальный запрет клонирования. Для ряда учебных роликов мера касается ссылок на личность певца, а не удаления всех роликов. Не утверждается, что июльский приказ до сих пор действует.",
+      "sources": [
+        "https://indiankanoon.org/doc/103091928/"
+      ]
+    },
+    {
+      "id": "RH_ALPOGE_CLAUDE_RELEASE",
+      "date": "2026-11-20",
+      "date_basis": "author_release",
+      "jurisdiction": "international",
+      "lenses": [
+        "knowledge",
+        "delegation"
+      ],
+      "layer": "decision_support_cognition",
+      "arc": "ARC_KNOWLEDGE_PRODUCTION_VALIDATION",
+      "compare_to": "SIG_2026_FIRST_PROOF_BATCH3_EXTERNAL_EVALUATION",
+      "fact_ru": "Левент Альпёге опубликовал доказательство гипотезы Римана, подготовленное при участии Claude, в виде библиотеки Lean. Роль человека и модели описывает сам автор.",
+      "limit_ru": "Не автономное достижение модели; выпуск результата и внешняя проверка имеют разные даты, авторов и уровни доказательности.",
+      "sources": [
+        "https://alpo.ge/remark.pdf",
+        "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+      ]
+    },
+    {
+      "id": "RH_LEAN_MATHLIB_VERIFICATION",
+      "date": "2026-11-21",
+      "date_basis": "independent_technical_verification",
+      "jurisdiction": "international",
+      "lenses": [
+        "knowledge",
+        "delegation"
+      ],
+      "layer": "decision_support_cognition",
+      "arc": "ARC_KNOWLEDGE_PRODUCTION_VALIDATION",
+      "compare_to": "SIG_2024_ALPHAPROOF_IMO",
+      "fact_ru": "Сообщества Lean и Mathlib удостоверили совпадение доказанной формулы с принятой формулировкой гипотезы Римана и корректность формального доказательства; экспорт проверен независимо реализованными проверяющими программами.",
+      "limit_ru": "Участие Claude в открытии не даёт Anthropic монополии на проверку. Запись относится к обычной RH; не переносить на все версии GRH, присуждение премии Clay или наличие краткого человеческого доказательства.",
+      "sources": [
+        "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+        "https://math.mit.edu/~drew/grh/",
+        "https://www.claymath.org/millennium/riemann-hypothesis/"
+      ]
+    },
+    {
+      "id": "ANTHROPIC_IPO_CLOSE",
+      "date": "2026-11-20",
+      "date_basis": "closed_transaction",
+      "jurisdiction": "US",
+      "lenses": [
+        "economy"
+      ],
+      "layer": "finance_rent",
+      "arc": "ARC_CAPITAL_MIX_PUBLIC_PRIVATE",
+      "compare_to": "SIG_2026_BIS_CIRCULAR_AI_FINANCE",
+      "fact_ru": "После полного использования опциона андеррайтеров публичное предложение составило $93,5 млрд брутто, из них около $91,6 млрд пришлось на эмитента. Семь компаний, связанных с вычислительной инфраструктурой, купили акции класса N ещё на $26 млрд в отдельном частном размещении.",
+      "limit_ru": "Не суммировать частное размещение с публичным при сравнении IPO. Торги начались 19 ноября. Совпадение недели с RH не устанавливает влияние доказательства на цену или размещение.",
+      "sources": [
+        "https://www.anthropic.com/news/ipo-close",
+        "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+        "https://apnews.com/article/b6a74b8949021207dc162fcc876c4649"
+      ]
+    },
+    {
+      "id": "BIS_REMOTE_COMPUTE_RULE",
+      "date": "2026-11-19",
+      "date_basis": "effective_interim_final_rule",
+      "jurisdiction": "US",
+      "lenses": [
+        "sovereignty",
+        "economy"
+      ],
+      "layer": "cloud_inference",
+      "arc": "ARC_EXPORT_CHIPS_TO_MODELS",
+      "compare_to": "SIG_US_2026_BIS_D5_GUIDANCE",
+      "fact_ru": "BIS ввело лицензионное условие на охватываемые операции с чипами для ЦОД, когда известно, что те дадут значительные удалённые вычислительные мощности определённым компаниям из группы D:5 или Макао.",
+      "limit_ru": "Новое относительно прежних разъяснений: значение имеет удалённый получатель вычислений, а не только покупатель оборудования. Есть пороги и исключения; текст правила не доказывает фактическое отключение клиента.",
+      "sources": [
+        "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+        "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology"
+      ]
+    },
+    {
+      "id": "SG_CIDEX_DEFENSIVE_TEAM",
+      "date": "2026-11-19",
+      "date_basis": "exercise_report_not_operational_deployment",
+      "jurisdiction": "SG",
+      "lenses": [
+        "cyber",
+        "delegation"
+      ],
+      "layer": "cyber_security_patch",
+      "arc": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "compare_to": "SIG_2026_SINGAPORE_AGENTIC_GOVERNANCE_FRAMEWORK",
+      "fact_ru": "На учениях CIDeX в Сингапуре DIS продемонстрировала агентную команду киберзащиты в испытательной среде; в учениях участвовали более 250 человек.",
+      "limit_ru": "Учения, не отражённый реальный инцидент и не доказательство эффективности замены живой смены. Отраслевое участие не означает внедрения в каждой организации.",
+      "sources": [
+        "https://www.mindef.gov.sg/news-and-events/latest-releases/19nov26-nr/"
+      ]
+    },
+    {
+      "id": "KR_HYUNDAI_KINEXYS_FX",
+      "date": "2026-11-18",
+      "date_basis": "participants_report_controlled_poc",
+      "jurisdiction": "KR/US",
+      "lenses": [
+        "delegation",
+        "economy"
+      ],
+      "layer": "finance_rent",
+      "arc": "ARC_CORPORATE_DECISION_SUPPORT_ADOPTION",
+      "compare_to": "SIG_2026_JPMORGAN_EXTERNAL_AGENTS_SMARTCASH",
+      "fact_ru": "Hyundai Card и Kinexys от J.P. Morgan испытали казначейского агента: в тестовом сценарии полномочия клиента и заданные условия управляли валютным финансированием и переводом средств.",
+      "limit_ru": "Самостоятельный эксперимент с Hyundai Card, не повтор анонса SmartCash. Не промышленный оборот, не доказательство защиты депозитной базы как мотива.",
+      "sources": [
+        "https://www.jpmorgan.com/payments/newsroom/hyundai-card-kinexys-agentic-payments",
+        "https://www.jpmorgan.com/content/dam/jpm/static_sites/kinexys/documents/kinexys-trust-in-the-agentic-economy.pdf"
+      ]
+    },
+    {
+      "id": "CN_SPC_AI_DISPUTES_GUIDANCE",
+      "date": "2026-09-07",
+      "date_basis": "signed_judicial_guidance_not_case",
+      "jurisdiction": "CN",
+      "lenses": [
+        "courts",
+        "knowledge",
+        "delegation"
+      ],
+      "layer": "governance_law",
+      "arc": "ARC_DATA_LICENSING_AS_INPUT_LAYER",
+      "compare_to": "SIG_2025_GETTY_STABILITY_MODEL_COPY_LIMIT",
+      "fact_ru": "Верховный народный суд КНР в документе 法发〔2026〕10号 дал нижестоящим судам ориентиры для споров об ИИ: права личности, публичные персональные данные в обучении, open-source лицензии и оценка доказательств, полученных с помощью модели.",
+      "limit_ru": "Учитывать как руководство судам, отдельно от семи конкретных дел. Это не принятая парламентом норма и не исполненное предписание отдельной лаборатории.",
+      "sources": [
+        "https://ipc.court.gov.cn/zh-cn/news/view-6033.html"
+      ]
+    },
+    {
+      "id": "AU_RAPID_REVIEW_MEDICARE",
+      "date": "2026-11-20",
+      "date_basis": "publication_update_to_existing_incident",
+      "jurisdiction": "AU",
+      "lenses": [
+        "cyber",
+        "sovereignty"
+      ],
+      "layer": "cyber_security_patch",
+      "arc": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "compare_to": "SIG_2026_OPENAI_AU_MEDICARE_STATISTICS_UNAUTHORIZED_ACCESS",
+      "fact_ru": "Правительство Австралии опубликовало полный разбор эпизода Medicare. Подтверждён несанкционированный доступ к открытым и непубличным данным статистического сервиса; чувствительные персональные сведения не были затронуты. Прежний сервис отключили, данные перенесли. Рекомендации обнародованы отдельно 10 ноября.",
+      "limit_ru": "Дополнить существующую карточку отчётом и подтверждённой мерой; не считать повторной атакой и не смешивать с неуспешными попытками у AIHW. Это административная реакция, не судебный запрет.",
+      "sources": [
+        "https://www.pmc.gov.au/domestic-policy/rapid-review-australian-government-arrangements-ai-driven-cyber-incident",
+        "https://www.pmc.gov.au/sites/default/files/resource/download/rapid-review-ai-cyber-incident.pdf"
+      ]
+    }
+  ]
+}

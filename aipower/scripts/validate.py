@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate v0.60 references, data contracts, legacy preservation and embedded-data parity.
+"""Validate v0.61 references, data contracts, legacy preservation and embedded-data parity.
 No third-party dependencies. --refresh-metadata updates counts only; assertions always run.
 """
 from pathlib import Path
@@ -104,7 +104,7 @@ def dates_preserved_or_corrected(doc, baseline_dates):
  return True
 
 def validate(root=ROOT,refresh=False,skip_html=False):
- report={'version':'0.60','base_commit':'97bae324c0742fa9cce7579f5c8b21a1f4fadb30','languages':{},'tests':[]};data={}
+ report={'version':'0.61','base_commit':'fecf41b2391aa2d7fa4fa70ce3314916e137421f','languages':{},'tests':[]};data={}
  expansion=json.loads((root/'review/crosscutting-expansion-2026-11-10/accepted.json').read_text())
  astra_update=json.loads((root/'review/astra-underperformance-2026-11-10/accepted.json').read_text())
  expansion_ids={e['id'] for e in expansion['events']}
@@ -112,8 +112,10 @@ def validate(root=ROOT,refresh=False,skip_html=False):
  commerce_ids={e['id'] for e in commerce['events']}
  judicial=json.loads((root/'review/judicial-power-2026-11-17/reviewed-records.json').read_text())
  judicial_ids={e['id'] for e in judicial['events']}
- expected_events=568+len(expansion_ids)+40+len(commerce_ids)+len(judicial_ids)
- expected_edges=1411+sum(len(e['arcs']) for e in expansion['events'])+len(expansion.get('relations',[]))+len(astra_update['event']['arcs'])+106+sum(len(e['arcs']) for e in commerce['events'])+4+sum(len(e['arcs']) for e in judicial['events'])+len(judicial['relations'])
+ global_packet=json.loads((root/'review/global-courts-stack-2026-11-21/candidates.json').read_text())['records']
+ new_records=[r for r in global_packet if r['date_basis']!='publication_update_to_existing_incident']
+ expected_events=len(new_records)+568+len(expansion_ids)+40+len(commerce_ids)+len(judicial_ids)
+ expected_edges=30+1411+sum(len(e['arcs']) for e in expansion['events'])+len(expansion.get('relations',[]))+len(astra_update['event']['arcs'])+106+sum(len(e['arcs']) for e in commerce['events'])+4+sum(len(e['arcs']) for e in judicial['events'])+len(judicial['relations'])
  candidate_ids={x['id'] for x in json.loads((root/'review/v031-agent-behavior/candidates.json').read_text())['new_event_candidates']}
  concealment_ids={x['id'] for x in json.loads((root/'review/agent-concealment-persistence/candidates.json').read_text())['events']}
  astra_ids={x['id'] for x in json.loads((root/'review/astra-monitorability/candidates.json').read_text())['events']}
@@ -152,7 +154,9 @@ def validate(root=ROOT,refresh=False,skip_html=False):
   ok(lang+': reviewed agent-commerce IDs exact',set(commerce_audit['added_event_ids'])==commerce_ids)
   judicial_audit=d['migrationAudit']['v060_judicial_power']
   ok(lang+': reviewed judicial IDs exact',set(judicial_audit['added_event_ids'])==judicial_ids)
-  ok(lang+': exact v0.60 stored collection counts',len(d['events'])==expected_events and len(d['claims'])==79 and len(d['claimChecks'])==32 and len(d['arcs'])==30 and len(d['edges'])==expected_edges and len(d['sourceIndex'])==837+len(expansion_audit['added_source_urls'])+len(astra_audit['added_source_urls'])+70+len(commerce_audit['added_source_urls'])+len(judicial_audit['added_source_urls']))
+  ga=d['migrationAudit']['v061_global_courts']; planned={r['id'] for r in global_packet}
+  ok(lang+': all reviewed candidates resolve',set(ga['candidate_to_event_id'])==planned and set(ga['candidate_to_event_id'].values())<=ev.keys())
+  ok(lang+': exact v0.61 stored collection counts',len(d['events'])==expected_events and len(d['claims'])==79 and len(d['claimChecks'])==32 and len(d['arcs'])==30 and len(d['edges'])==expected_edges and len(d['sourceIndex'])==837+len(expansion_audit['added_source_urls'])+len(astra_audit['added_source_urls'])+70+len(commerce_audit['added_source_urls'])+len(judicial_audit['added_source_urls'])+len(ga['added_source_urls']))
   ok(lang+': covert underperformance added without replacing prompted evasion',astra_audit['added_event_ids']==[astra_update['event']['id']] and ev[astra_update['event']['id']]['behavior_origin']=='deployment_observed')
   ok(lang+': cross-cutting view definitions current',d.get('crosscuttingViews')==json.loads((root/'src/lenses.json').read_text()))
   ok(lang+': legacy arc totals current',d['summary']['total_arcs']==len(d['arcs']) and d['summary']['total_story_arcs']==len(d['arcs']))
@@ -173,7 +177,7 @@ def validate(root=ROOT,refresh=False,skip_html=False):
    'ARC_MEDICAL_AI_TRANSLATION':'ARC_KNOWLEDGE_PRODUCTION_VALIDATION',
    'ARC_EDUCATION_COMPETENCE':'ARC_KNOWLEDGE_PRODUCTION_VALIDATION',
    'ARC_WORK_COMPETENCE_DISTRIBUTION':'ARC_CORPORATE_DECISION_SUPPORT_ADOPTION'}
-  ok(lang+': v0.60 hierarchy metadata complete',d['meta']['version']=='0.60' and hierarchy.get('version')=='1.0' and hierarchy.get('default_mode')=='mechanisms' and hierarchy.get('role_counts')==expected_roles)
+  ok(lang+': v0.61 hierarchy metadata complete',d['meta']['version']=='0.61' and hierarchy.get('version')=='1.0' and hierarchy.get('default_mode')=='mechanisms' and hierarchy.get('role_counts')==expected_roles)
   ok(lang+': hierarchy summary is exact',d['summary'].get('arc_hierarchy')=={'families':6,'core_mechanisms':14,'nested_cases_and_qualifiers':12,'timeline_records':4,'total_arc_records':30})
   ok(lang+': every arc has a presentation role and order',all(arc.get('display_role') in expected_roles and isinstance(arc.get('display_order'),int) and isinstance(arc.get('default_visible'),bool) and 'parent_arc_id' in arc for arc in d['arcs']))
   ok(lang+': nested parent map is exact',{arc['id']:arc['parent_arc_id'] for arc in d['arcs'] if arc.get('parent_arc_id')}==expected_parents)
@@ -190,7 +194,7 @@ def validate(root=ROOT,refresh=False,skip_html=False):
   ok(lang+': reading routes contain no duplicates',all(event['story_primary_arc_id'] not in event.get('story_secondary_arc_ids',[]) and len(event.get('story_secondary_arc_ids',[]))==len(set(event.get('story_secondary_arc_ids',[]))) for event in displayed))
   ok(lang+': primary and secondary routes resolve',all(event['story_primary_arc_id'] in arc_by_id and set(event.get('story_secondary_arc_ids',[]))<=set(arc_by_id) for event in displayed))
   ok(lang+': named examples have the intended hierarchy',arc_by_id['ARC_A800_H800_WORKAROUND_CLOSURE']['display_role']=='case' and arc_by_id['ARC_TOLL_AND_THROTTLE']['display_role']=='submechanism' and arc_by_id['ARC_CONTROL_LEAKS_BUT_POLICES']['display_role']=='qualifier' and arc_by_id['ARC_CYBER_CLAIM_TO_CAVEAT']['display_role']=='mechanism')
-  ok(lang+': reviewed cyber facts match expansion',len(cyber)==254+sum(bool(e.get('domains')) for e in commerce['events'])+sum(e['cyber'] for e in judicial['events']))
+  ok(lang+': reviewed cyber facts match expansion',len(cyber)==1+254+sum(bool(e.get('domains')) for e in commerce['events'])+sum(e['cyber'] for e in judicial['events']))
   ok(lang+': exactly 160 curated cyber facts',sum(e['editorial_priority']==1 for e in cyber)==160)
   ok(lang+': all 22 candidate records present',candidate_ids<={e['id'] for e in d['events']} and len(candidate_ids)==22)
   ok(lang+': all 12 concealment records present',concealment_ids<={e['id'] for e in d['events']} and len(concealment_ids)==12)
@@ -258,7 +262,7 @@ def validate(root=ROOT,refresh=False,skip_html=False):
   ok(lang+': Astra comparison is length-banded',astra_control['numbers']['cot_token_band_min']==750 and astra_control['numbers']['cot_token_band_max']==1250 and astra_control['numbers']['astra_control_percent']==60.9 and astra_control['numbers']['sol_control_percent']==16.1)
   ok(lang+': Astra evasion remains explicitly prompted',astra_evasion['behavior_origin']=='evaluation_prompted' and astra_evasion['goal_source']=='explicit_prompt' and astra_evasion['numbers']['honeypot_full_context_recall_percent']==100)
   ok(lang+': Astra records use official sources only',all(source['url'].startswith(('https://openai.com/','https://deploymentsafety.openai.com/')) for event_id in astra_ids for source in ev[event_id]['sources']) and not any('youtube.com' in source['url'] for event_id in astra_ids for source in ev[event_id]['sources']))
-  ok(lang+': thematic edges explicitly separated',sum(x['relation']=='part_of_arc' for x in d['edges'])==657+sum(len(e['arcs']) for e in expansion['events'])+sum(r['relation']=='part_of_arc' for r in expansion.get('relations',[]))+len(astra_update['event']['arcs'])+75+sum(len(e['arcs']) for e in commerce['events'])+sum(len(e['arcs']) for e in judicial['events']))
+  ok(lang+': thematic edges explicitly separated',sum(x['relation']=='part_of_arc' for x in d['edges'])==18+657+sum(len(e['arcs']) for e in expansion['events'])+sum(r['relation']=='part_of_arc' for r in expansion.get('relations',[]))+len(astra_update['event']['arcs'])+75+sum(len(e['arcs']) for e in commerce['events'])+sum(len(e['arcs']) for e in judicial['events']))
   ok(lang+': relation definitions complete',set(x['relation'] for x in d['edges'])<=set(d['relationTypes']))
   ok(lang+': exact claim denominators',d['summary']['claim_status_counts']=={'verified':50,'partially_verified':27,'disputed':2} and d['summary']['stats']['total_claims']==79 and d['summary']['stats']['partially_verified']==27 and 'pass_rate_short' not in d['summary'])
   if lang=='ru':ok('ru: every event headline localised',all(re.search('[А-Яа-яЁё]',e['title']) for e in d['events']))
@@ -421,10 +425,10 @@ def validate(root=ROOT,refresh=False,skip_html=False):
  ok('RU/EN v0.39 military-AI signature parity',[(x['id'],x['date'],x['artifact_kind'],x['normative_force'],x['story_primary_arc_id']) for x in r['events'] if x['id'] in war_ids]==[(x['id'],x['date'],x['artifact_kind'],x['normative_force'],x['story_primary_arc_id']) for x in e['events'] if x['id'] in war_ids])
  ok('RU/EN hierarchy parity',r['arcHierarchy']==e['arcHierarchy'] and [(x['id'],x['family_id'],x['display_role'],x['display_order'],x['parent_arc_id'],x['default_visible']) for x in r['arcs']]==[(x['id'],x['family_id'],x['display_role'],x['display_order'],x['parent_arc_id'],x['default_visible']) for x in e['arcs']] and [(x['id'],x.get('story_primary_arc_id'),x.get('story_secondary_arc_ids',[])) for x in r['events']]==[(x['id'],x.get('story_primary_arc_id'),x.get('story_secondary_arc_ids',[])) for x in e['events']])
  index=(root/'index.html').read_text();readme=(root/'README.md').read_text()
- ok('index: current release marker','AI Power Atlas · v0.60' in index and 'AI POWER ATLAS · V0.60' in index)
- ok('index: current collection counts',bool(re.search(rf'{expected_events-1} (?:событие|события|событий)',index)) and all(x in index for x in [f'{expected_events-len(judicial_ids)} прежний ID','79 тезисов','32 проверки тезисов','30 сюжетных арок',f'{expected_edges} связей']))
+ ok('index: current release marker','AI Power Atlas · v0.61' in index and 'AI POWER ATLAS · V0.61' in index)
+ ok('index: current collection counts',bool(re.search(rf'{expected_events-1} (?:событие|события|событий)',index)) and all(x in index for x in [f'{expected_events-len(new_records)} прежних ID','79 тезисов','32 проверки тезисов','30 сюжетных арок',f'{expected_edges} связей']))
  ok('index: bilingual atlas and current schema links',all(x in index for x in ['href="ai-power-atlas-ru.html"','href="ai-power-atlas.html"','href="SCHEMA_v038.md"']))
- ok('README: current release summary','# AI Power Atlas — v0.60' in readme and re.search(rf'{expected_events} (?:запись|записи|записей) событий, 79 тезисов и 32 проверяемых утверждения',readme) and '`SCHEMA_v038.md`' in readme)
+ ok('README: current release summary','# AI Power Atlas — v0.61' in readme and re.search(rf'{expected_events} (?:запись|записи|записей) событий, 79 тезисов и 32 проверяемых утверждения',readme) and '`SCHEMA_v038.md`' in readme)
  report['passed']=True;report['assertions']=len(report['tests']);(root/'review/validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
  print(json.dumps({k:v for k,v in report.items() if k!='tests'},ensure_ascii=False,indent=2));return report
 if __name__=='__main__':

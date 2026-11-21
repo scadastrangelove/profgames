@@ -31,10 +31,11 @@ for(const lang of ['ru','en']){
  });
  test(lang+' courts uses explicit legal topics, not titles or all governance events',()=>{
   const c=context(d),v=c.lensViews().find(v=>v.id==='courts');
-  assert.equal(c.lensAllEvents(v).length,12);
+  assert.deepEqual(new Set(c.lensAllEvents(v).map(e=>e.id)),new Set(d.events.filter(e=>e.legal_topics?.length&&e.legal_proceeding).map(e=>e.id)));
+  const g=d.events.find(e=>e.id.includes('GLUKHIN'));assert.deepEqual(Array.from(c.lensGeos(g,v)),['ECtHR']);assert.ok(c.lensGeos(g).includes('Russia'));
   for(const t of v.tracks){
    assert.equal(c.lensTrackMatches({arcIds:t.arc_ids,title:'Court judgment lawsuit'},t),false);
-   assert.equal(c.lensTrackMatches({arcIds:t.arc_ids,legal_topics:t.legal_topics,title:'Unrelated'},t),true);
+   assert.equal(c.lensTrackMatches({arcIds:[],legal_topics:t.legal_topics,legal_proceeding:{},title:'Unrelated'},t),true);
    assert.ok(c.lensAllEvents(v).some(e=>c.lensTrackMatches(e,t)));
   }
  });

@@ -4,8 +4,10 @@ var lensPageSize=18;
 function lensViews(){return alist((D.crosscuttingViews||{}).views);}
 function lensDefinition(){return lensViews().find(function(v){return v.id===lensState.view;})||lensViews()[0];}
 function lensTrackMatches(e,t){
+ if(alist(t.legal_topics).length)return !!e.legal_proceeding&&t.legal_topics.some(function(topic){return alist(e.legal_topics).includes(topic);});
+ if(t.review_tag&&alist(e.lens_tags).includes(t.review_tag))return true;
  var ids=alist(e.arcIds);
- return alist(t.arc_ids).some(function(id){return ids.includes(id);})&&alist(t.required_arc_ids).every(function(id){return ids.includes(id);})&&(!alist(t.outcome_stages).length||t.outcome_stages.includes(e.research_outcome_stage))&&(!alist(t.legal_topics).length||alist(t.legal_topics).some(function(topic){return alist(e.legal_topics).includes(topic);}));
+ return alist(t.arc_ids).some(function(id){return ids.includes(id);})&&alist(t.required_arc_ids).every(function(id){return ids.includes(id);})&&(!alist(t.outcome_stages).length||t.outcome_stages.includes(e.research_outcome_stage));
 }
 function lensTracks(e,v){return v.tracks.filter(function(t){return lensTrackMatches(e,t);});}
 function lensAllEvents(v){return EV.filter(function(e){return lensTracks(e,v).length;});}
@@ -20,7 +22,7 @@ function lensBuckets(v){
  return out;
 }
 function lensBucketContains(e,b){return b.includes('-Q')?lensQuarter(e)===b:String(e.date||'').startsWith(b);}
-function lensGeos(e){return Array.from(new Set(alist(e.jurisdictions).concat(alist(e.regions),alist(e.geographic_scopes).filter(function(x){return x==='Global';}))));}
+function lensGeos(e,v){if(v&&v.id==='courts')return alist((e.legal_proceeding||{}).jurisdiction);return Array.from(new Set(alist(e.jurisdictions).concat(alist(e.regions),alist(e.geographic_scopes).filter(function(x){return x==='Global';}))));}
 function lensContextLabel(id){
  var labels={governance_document:['Документ управления','Governance document'],ecosystem_measurement:['Исследование экосистемы','Ecosystem measurement'],internal_deployment:['Внутреннее внедрение','Internal deployment'],production:['Рабочая эксплуатация','Production'],training:['Обучение модели','Model training'],benchmark:['Испытание на бенчмарке','Benchmark'],evaluation:['Оценка в испытании','Evaluation'],controlled_evaluation:['Контролируемое испытание','Controlled evaluation'],'nine-country sample':['Выборка из девяти стран','Nine-country sample']};
  var value=labels[id];return value?tx(value[0],value[1]):atlasEvidenceContextLabel(id);
@@ -28,7 +30,7 @@ function lensContextLabel(id){
 function lensFiltered(v,selection){
  var buckets=lensBuckets(v),query=lensState.q.trim().toLocaleLowerCase();
  return lensAllEvents(v).filter(function(e){
-  return buckets.some(function(b){return lensBucketContains(e,b);})&&(!lensState.geo||lensGeos(e).includes(lensState.geo))&&
+  return buckets.some(function(b){return lensBucketContains(e,b);})&&(!lensState.geo||lensGeos(e,v).includes(lensState.geo))&&
    (!lensState.context||alist(e.evidence_context).includes(lensState.context))&&
    (!query||[e.title,lf(e,'summary'),alist(e.actor_entities).join(' ')].join(' ').toLocaleLowerCase().includes(query))&&
    (!selection||!lensState.track||lensTracks(e,v).some(function(t){return t.id===lensState.track;}))&&
@@ -49,12 +51,12 @@ function initLenses(){
  document.getElementById('nav').after(picker);
  picker.querySelector('select').onchange=function(){
   if(this.value==='cyber'){switchTab('cyber');return;}
-  Object.assign(lensState,{view:this.value,track:'',bucket:'',page:'1'});renderLens();switchTab('lenses');
+  Object.assign(lensState,{view:this.value,period:this.value==='courts'?'all':'recent',geo:'',context:'',track:'',bucket:'',page:'1'});renderLens();switchTab('lenses');
  };
  var section=document.createElement('section');section.id='view-lenses';section.className='view lens-view';
  section.innerHTML='<header class="lens-heading"><h2 id="lens-title"></h2><p id="lens-question"></p></header>'+
  '<div class="lens-filters"><label>'+tx('Период','Period')+'<select id="lens-period"><option value="recent">'+tx('Последние два года','Latest two years')+'</option><option value="latest">'+tx('Последний год','Latest year')+'</option><option value="all">'+tx('Вся хронология','Full chronology')+'</option></select></label>'+
- '<label>'+tx('География события','Event geography')+'<select id="lens-geo"></select></label><label>'+tx('Свидетельство','Evidence')+'<select id="lens-context"></select></label>'+
+ '<label><span id="lens-geo-label">'+tx('География события','Event geography')+'</span><select id="lens-geo"></select></label><label>'+tx('Свидетельство','Evidence')+'<select id="lens-context"></select></label>'+
  '<label>'+tx('Поиск','Search')+'<input id="lens-query" type="search"></label><button id="lens-reset" type="button">'+tx('Сбросить','Reset')+'</button></div>'+
  '<div id="lens-totals" class="lens-totals" aria-live="polite"></div><div id="lens-map" class="lens-map"></div>'+
  '<div class="lens-results-heading"><h3 id="lens-selection"></h3><button id="lens-clear" type="button">'+tx('Все темы и даты','All themes and dates')+'</button></div>'+
@@ -63,7 +65,7 @@ function initLenses(){
  var main=document.querySelector('main'),footer=main.querySelector('#footer');if(footer)main.insertBefore(section,footer);else main.append(section);
  ['period','geo','context'].forEach(function(k){document.getElementById('lens-'+k).onchange=function(){lensState[k]=this.value;if(k==='period')lensState.bucket='';lensState.page='1';renderLens();writeAtlasHash();};});
  document.getElementById('lens-query').oninput=function(){lensState.q=this.value;lensState.page='1';renderLens();writeAtlasHash('replace');};
- document.getElementById('lens-reset').onclick=function(){Object.assign(lensState,{period:'recent',geo:'',context:'',track:'',bucket:'',q:'',page:'1'});renderLens();writeAtlasHash();};
+ document.getElementById('lens-reset').onclick=function(){Object.assign(lensState,{period:lensState.view==='courts'?'all':'recent',geo:'',context:'',track:'',bucket:'',q:'',page:'1'});renderLens();writeAtlasHash();};
  document.getElementById('lens-clear').onclick=function(){lensState.track='';lensState.bucket='';lensState.page='1';renderLens();writeAtlasHash();};
  renderLens();
 }
@@ -86,6 +88,8 @@ function lensOutcomeLabel(e){
   worker_productivity:['Производительность работников','Worker productivity'],public_research_resource:['Открытый исследовательский ресурс','Public research resource'],research_tool_access:['Доступ к инструменту','Research tool access'],mathematical_benchmark:['Математическое испытание','Mathematical benchmark'],reported_operational_result:['Заявленный операционный результат','Reported operational result'],physical_validation:['Физическая проверка','Physical validation'],research_workflow:['Исследовательский процесс','Research workflow'],institutional_practice:['Институциональная практика','Institutional practice'],clinical_screening_endpoint:['Клинический скрининг','Clinical screening endpoint'],patient_vascular_outcome:['Сосудистые исходы пациентов','Patient vascular outcomes'],early_clinical_translation:['Ранняя клиническая проверка','Early clinical translation'],care_access:['Доступ к помощи','Care access'],patient_outcome_null:['Нулевой эффект на исходы','Null patient-outcome effect'],patient_experience:['Опыт пациентов','Patient experience'],clinical_workflow:['Клинический процесс','Clinical workflow'],patient_reported_symptoms:['Симптомы со слов пациентов','Patient-reported symptoms'],employment_hiring_distribution:['Занятость и найм','Employment and hiring'],earnings_hours_null:['Нулевой эффект на заработок и часы','Null earnings and hours effect'],team_task_performance:['Результаты командной задачи','Team task performance'],exposure_not_realized_effect:['Оценка подверженности','Estimated exposure'],reported_firm_effects_and_expectations:['Опрос: эффекты и ожидания','Survey: effects and expectations'],statistical_validation:['Статистическая проверка','Statistical validation'],candidate_catalog_not_confirmed_discoveries:['Каталог кандидатов','Candidate catalogue'],expert_reviewed_catalog_with_candidate_classes:['Каталог с экспертной проверкой','Expert-reviewed catalogue'],expert_assistance_evaluation:['Оценка помощи экспертам','Expert-assistance evaluation'],physical_source_text_recovery:['Чтение физического источника','Physical source-text recovery'],probabilistic_historical_dating:['Вероятностная датировка','Probabilistic historical dating'],historical_text_reconstruction:['Реконструкция текста','Text reconstruction'],field_validated_discovery:['Проверка в полевых условиях','Field-validated discovery'],operational_service:['Действующий сервис','Operational service'],research_validation:['Исследовательская проверка','Research validation'],forecast_validation_and_operational_service:['Прогноз и действующий сервис','Forecast validation and service'],reported_large_scale_deployment:['Заявленное масштабное внедрение','Reported large-scale deployment'],physical_lab_validation:['Лабораторный эксперимент','Physical lab validation'],experimental_control:['Экспериментальное управление','Experimental control'],computational_validation:['Вычислительная проверка','Computational validation'],computational_discovery_with_subset_lab_validation:['Поиск и частичная лабораторная проверка','Discovery and subset lab validation'],computational_validation_against_field_inventories:['Сверка с полевыми измерениями','Validation against field inventories'],retrospective_signal_detection:['Ретроспективное обнаружение','Retrospective detection'],measured_learning_outcomes:['Измеренные результаты обучения','Measured learning outcomes'],bibliometric_association:['Библиометрическая связь','Bibliometric association'],engineering_workflow:['Инженерный процесс','Engineering workflow'],reported_workload_equivalent:['Заявленный эквивалент нагрузки','Reported workload equivalent']
  };
  Object.assign(labels,{
+  formal_proof_released:['Формальное доказательство опубликовано','Formal proof released'],
+  formal_proof_checked:['Независимая формальная проверка','Independent formal verification'],
   reported_realized_cash_flows_and_debt_stock:['Денежные потоки и долг','Cash flows and debt'],
   tariff_approval_and_reported_effectiveness:['Тариф и условия подключения','Tariff and connection terms'],
   self_reported_firm_performance:['Показатели бизнеса со слов участников','Self-reported business outcomes'],
@@ -103,7 +107,7 @@ function lensOutcomeLabel(e){
 }
 function lensCard(e,v){
  var tracks=lensTracks(e,v),stage=lensOutcomeLabel(e),contexts=alist(e.evidence_context).map(lensContextLabel).join(' · ');
- var geo=lensGeos(e).join(' · '),caveat=lf(e,'caveat')||alist(lf(e,'caveats')).join(' ');
+ var geo=lensGeos(e,v).join(' · '),caveat=lf(e,'caveat')||alist(lf(e,'caveats')).join(' ');
  return '<article class="lens-record" style="--track-color:'+tracks[0].color+'"><div class="lens-record-meta"><time>'+esc(e.date)+'</time><span>'+esc(geo||tx('География не указана','Geography unspecified'))+'</span></div>'+
  '<h4><button type="button" data-kind="event" data-id="'+esc(e.id)+'">'+esc(e.title)+'</button></h4><p>'+esc(lf(e,'safe_wording')||lf(e,'summary'))+'</p>'+
  '<div class="lens-evidence">'+esc(e.legal_proceeding?legalPhaseLabel(e.legal_proceeding.phase):stage||contexts||tx('Тип не указан','Type unspecified'))+' · '+esc(atlasStatusLabel(e.status))+'</div>'+
@@ -116,9 +120,10 @@ function renderLens(){
  if(!v.tracks.some(function(t){return t.id===lensState.track;}))lensState.track='';
  if(!['all','recent','latest'].includes(lensState.period))lensState.period='recent';
  var buckets=lensBuckets(v);if(!buckets.includes(lensState.bucket))lensState.bucket='';
- var all=lensViews().flatMap(lensAllEvents),geos=Array.from(new Set(all.flatMap(lensGeos))).sort(),contexts=Array.from(new Set(all.flatMap(function(e){return alist(e.evidence_context);}))).sort();
+ var all=lensAllEvents(v),geos=Array.from(new Set(all.flatMap(function(e){return lensGeos(e,v);}))).sort(),contexts=Array.from(new Set(all.flatMap(function(e){return alist(e.evidence_context);}))).sort();
  if(lensState.geo&&!geos.includes(lensState.geo))lensState.geo='';
  if(lensState.context&&!contexts.includes(lensState.context))lensState.context='';
+ document.getElementById('lens-geo-label').textContent=v.id==='courts'?tx('Юрисдикция суда','Court jurisdiction'):tx('География события','Event geography');
  document.getElementById('lens-geo').innerHTML=lensOptions(geos.map(function(g){return[g,g];}),tx('Все территории','All territories'));
  document.getElementById('lens-context').innerHTML=lensOptions(contexts.map(function(c){return[c,lensContextLabel(c)];}),tx('Все свидетельства','All evidence'));
  ['period','geo','context'].forEach(function(k){document.getElementById('lens-'+k).value=lensState[k];});

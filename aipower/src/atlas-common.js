@@ -265,11 +265,13 @@ function researchMetadata(e){
 }
 function legalPhaseLabel(phase){
  var labels={complaint_filed:['Иск подан; решение по требованиям в проверенных источниках не установлено','Complaint filed; no grant of relief established in reviewed sources'],remedies_order:['Судебные меры предписаны','Remedies ordered'],implementation_report:['Отчёт об исполнении','Implementation report'],district_court_ruling:['Решение окружного суда','District court ruling'],appellate_ruling:['Апелляционное решение','Appellate ruling'],first_instance_nonfinal:['Первая инстанция; решение не окончательное','First instance; judgment not final'],appeal_pending:['Обжалование продолжается','Appeal pending'],historical_ruling:['Историческое решение; полный ход дела не отслежен','Historical ruling; full case history not tracked'],historical_order_vacated:['Исторический приказ отменён','Historical order vacated']};
+ Object.assign(labels,{upheld:['Решение оставлено в силе','Judgment upheld'],effective_judgment:['Решение вступило в силу','Judgment in force'],cassation_refusal:['Кассация сохранила отказ в иске','Dismissal upheld on cassation'],approved_settlement:['Мировое соглашение утверждено','Settlement approved'],interim_refused:['В обеспечительной мере отказано','Interim relief denied'],interim_order:['Временный судебный приказ','Interim order'],judicial_guidance:['Руководство для судов, не решение по делу','Judicial guidance, not a case ruling'],regional_rights_judgment:['Решение международного суда','International court judgment']});
  var value=labels[phase];return value?tx(value[0],value[1]):tx('Стадия не установлена','Stage not established');
 }
 function legalMetadata(e){
  var p=e.legal_proceeding;if(!p)return '';
- return '<section class="block legal-metadata"><h3>'+tx('Судебное производство','Legal proceedings')+'</h3><p><b>'+esc(legalPhaseLabel(p.phase))+'</b></p><p>'+esc([p.court,p.case_number].filter(Boolean).join(' · '))+'</p><dl><dt>'+tx('Требования','Requested relief')+'</dt><dd>'+esc(lf(p,'relief_requested'))+'</dd><dt>'+tx('Установленный результат','Established outcome')+'</dt><dd>'+esc(lf(p,'outcome'))+'</dd></dl><p class="small">'+tx('Срез источников: ','Sources reviewed as of: ')+esc(p.status_as_of)+'. '+tx('Фактическое исполнение независимо не установлено.','Implementation not independently established.')+'</p></section>';
+ if(p.phase==='judicial_guidance')return '<section class="block legal-metadata"><h3>'+esc(legalPhaseLabel(p.phase))+'</h3><p>'+esc(p.court)+'</p><p>'+esc(lf(p,'outcome'))+'</p></section>';
+ return '<section class="block legal-metadata"><h3>'+tx('Судебное производство','Legal proceedings')+'</h3><p><b>'+esc(legalPhaseLabel(p.phase))+'</b></p><p>'+esc([p.court,p.case_number].filter(Boolean).join(' · '))+'</p><dl><dt>'+tx('Требования','Requested relief')+'</dt><dd>'+esc(lf(p,'relief_requested'))+'</dd><dt>'+tx('Установленный результат','Established outcome')+'</dt><dd>'+esc(lf(p,'outcome'))+'</dd></dl><p class="small">'+tx('Срез источников: ','Sources reviewed as of: ')+esc(p.status_as_of)+'. '+(p.implementation_evidence==='not_applicable'?tx('Предписания об исполнении нет.','No implementation order.'):p.implementation_evidence==='not_independently_established'?tx('Фактическое исполнение независимо не установлено.','Implementation not independently established.'):esc(lf(p,'implementation_note')||''))+'</p></section>';
 }
 function metadataBlock(e){
  var html=legalMetadata(e)+researchMetadata(e);
@@ -378,6 +380,7 @@ function restoreAtlasHash(event){
  var tab=p.get('tab')||atlasDefaults.tab,saved=history.state&&history.state.atlasNavigation;
  if(!document.getElementById('view-'+tab))tab=atlasDefaults.tab;
  atlasStateGroups().forEach(function(pair){var defaults=atlasDefaults.states[pair[0]];Object.keys(defaults).forEach(function(k){var key=pair[0]+k,v=p.has(key)?p.get(key):defaults[k];pair[1][k]=typeof defaults[k]==='boolean'?(p.has(key)?v==='true':v):v;});});
+ if(!p.has('s.period')&&lensState.view==='courts')lensState.period='all';
  if(!p.has('s.active')&&p.has('s.view'))lensState.active='lenses';
  var map=filterMap(),f=activeFacts();Object.keys(map).forEach(function(id){var n=document.getElementById(id);if(n)n.value=f[map[id]]||'';});
  var search=document.getElementById('search');if(search)search.value=f.q||'';

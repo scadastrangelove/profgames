@@ -1,9 +1,17 @@
-# AI Power Atlas — v0.60
+# AI Power Atlas — v0.61
 
-**Двуязычный исследовательский атлас структурной власти и киберустойчивости ИИ. Сборка: 17 ноября 2026 года.**
+**Двуязычный исследовательский атлас структурной власти и киберустойчивости ИИ. Сборка: 21 ноября 2026 года.**
 Суды и границы власти в ИИ: испытания, конкуренция, закупки, права на знания и доступ пользовательских агентов.
 
-В JSON сохранены **650 записей событий, 79 тезисов и 32 проверяемых утверждения, 30 сюжетных арок, 1608 связей и 997 уникальных URL источников**. На экране 649 событий: один дублирующий ID сохранён как совместимая ссылка. Статусы тезисов: 50 подтверждены, 27 подтверждены частично, 2 спорны.
+В JSON сохранены **664 записи событий, 79 тезисов и 32 проверяемых утверждения, 30 сюжетных арок, 1638 связей и 1027 уникальных URL источников**. На экране 663 события: один дублирующий ID сохранён как совместимая ссылка. Статусы тезисов: 50 подтверждены, 27 подтверждены частично, 2 спорны.
+
+## Что изменено в v0.61
+
+Семь судебных дел Китая, России и Индии; отдельная дорожка для руководства судам. Судебный фильтр показывает юрисдикцию суда: дело Глухина открывается по ЕСПЧ. Проверка доказательства гипотезы Римана отделена от публикации; публичное и частное размещения Anthropic разграничены. Добавлены правило BIS, учения CIDeX и банковский эксперимент Hyundai Card. Правительственный отчёт Австралии добавлен к прежней карточке Medicare без второго инцидента.
+
+English: 14 new events, 30 explicit links and 30 additional source URLs. Search courts by judicial jurisdiction across the full chronology. The dated Australian government review remains on the original Medicare event.
+
+[Исследовательский пакет и сравнение с v0.60](review/global-courts-stack-2026-11-21/README.md).
 
 ## Что изменено в v0.60
 
@@ -13,7 +21,7 @@ English: nine new judicial events and a twelve-record court lens separate reques
 
 [Источники, ограничения и проверки v0.60](review/judicial-power-2026-11-17/README.md).
 
-Текущие команды: `python3 -B scripts/build.py`, `python3 -B scripts/validate.py`, `python3 -B tests/judicial_power_test.py`, `node --test tests/lenses_test.js tests/audit_navigation_test.js tests/audit_visuals_test.js`. Версионные тесты прежних выпусков запускаются на их снимках.
+Текущие команды: `python3 -B scripts/build.py`, `python3 -B scripts/validate.py`, `python3 -B scripts/migrate_global_courts.py`, `node --test tests/global_courts_test.js`, `node --test tests/lenses_test.js tests/audit_navigation_test.js tests/audit_visuals_test.js`. Версионные тесты прежних выпусков запускаются на их снимках.
 
 ## Что изменено в v0.59
 
