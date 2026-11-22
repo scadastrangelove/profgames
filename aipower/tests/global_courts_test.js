@@ -36,7 +36,8 @@ for(const lang of ['en','ru']){
   const m=lookup.get(a.candidate_to_event_id.AU_RAPID_REVIEW_MEDICARE);
   assert.equal(m.id,'SIG_2026_OPENAI_AU_MEDICARE_STATISTICS_UNAUTHORIZED_ACCESS');assert.equal(m.date,'2026-06-18');
   assert.equal(m.current_state.observed_at,'2026-11-20');assert.ok(m.current_state['summary_'+lang]);
-  assert.equal(d.events.length-b.events.length,14);assert.equal(d.events.filter(e=>e.sources?.some(s=>s.url===m.current_state.source_urls[1])).length,1);
+  const priorIds=new Set(b.events.map(e=>e.id));
+  assert.equal(new Set(Object.values(a.candidate_to_event_id).filter(id=>!priorIds.has(id)&&lookup.has(id))).size,14);assert.equal(d.events.filter(e=>e.sources?.some(s=>s.url===m.current_state.source_urls[1])).length,1);
   const {RH_ALPOGE_CLAUDE_RELEASE:x,RH_LEAN_MATHLIB_VERIFICATION:y,ANTHROPIC_IPO_CLOSE:z}=a.candidate_to_event_id;
   assert.ok(d.edges.some(e=>e.source===x&&e.target===y));assert.ok(!d.edges.some(e=>[x,y].includes(e.source)&&e.target===z||[x,y].includes(e.target)&&e.source===z));
  });

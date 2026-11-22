@@ -1,9 +1,15 @@
-# AI Power Atlas — v0.61
+# AI Power Atlas — v0.62
 
-**Двуязычный исследовательский атлас структурной власти и киберустойчивости ИИ. Сборка: 21 ноября 2026 года.**
-Суды и границы власти в ИИ: испытания, конкуренция, закупки, права на знания и доступ пользовательских агентов.
+**Двуязычный исследовательский атлас структурной власти и киберустойчивости ИИ. Сборка: 22 ноября 2026 года.**
+США и Китай: диалог по рискам ИИ и заявление о совместных мерах безопасности.
 
-В JSON сохранены **664 записи событий, 79 тезисов и 32 проверяемых утверждения, 30 сюжетных арок, 1638 связей и 1027 уникальных URL источников**. На экране 663 события: один дублирующий ID сохранён как совместимая ссылка. Статусы тезисов: 50 подтверждены, 27 подтверждены частично, 2 спорны.
+В JSON сохранены **666 записей событий, 79 тезисов и 32 проверяемых утверждения, 30 сюжетных арок, 1643 связи и 1032 уникальных URL источников**. На экране 665 событий: один дублирующий ID сохранён как совместимая ссылка. Статусы тезисов: 50 подтверждены, 27 подтверждены частично, 2 спорны.
+
+## Что изменено в v0.62
+
+25 сентября США и Китай учредили диалог по ИИ и договорились создать канал для связи при инцидентах. 20 ноября Трамп сообщил о намерении выработать совместные меры безопасности. Публичные заявления не устанавливают двусторонних ограничений на обучение или выпуск моделей. Правило BIS сохранено отдельной карточкой: связь с переговорами контекстная.
+
+English: the September dialogue and Trump's November remarks are separate dated records. Neither establishes binding joint limits. Both link to the frontier pacing arc and the existing U.S. compute licensing rule. [Sources and bilingual evidence notes](review/us-china-dialogue-2026-11-22/packet.json).
 
 ## Что изменено в v0.61
 
@@ -21,7 +27,7 @@ English: nine new judicial events and a twelve-record court lens separate reques
 
 [Источники, ограничения и проверки v0.60](review/judicial-power-2026-11-17/README.md).
 
-Текущие команды: `python3 -B scripts/build.py`, `python3 -B scripts/validate.py`, `python3 -B scripts/migrate_global_courts.py`, `node --test tests/global_courts_test.js`, `node --test tests/lenses_test.js tests/audit_navigation_test.js tests/audit_visuals_test.js`. Версионные тесты прежних выпусков запускаются на их снимках.
+Текущие команды: `python3 -B scripts/build.py`, `python3 -B scripts/validate.py`, `python3 -B scripts/migrate_us_china_dialogue.py`, `node --test tests/global_courts_test.js`, `node --test tests/lenses_test.js tests/audit_navigation_test.js tests/audit_visuals_test.js`. Версионные тесты прежних выпусков запускаются на их снимках.
 
 ## Что изменено в v0.59
 

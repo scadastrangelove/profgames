@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "ИИ-стек как структурная власть — Combined Master Pack",
-    "version": "0.61",
+    "version": "0.62",
     "created_at": "2026-06-28",
-    "updated_at": "2026-11-21",
+    "updated_at": "2026-11-22",
     "schema_version": "ai_stack_structural_power.v0.39.0-2026-09-14",
     "display_title_ru": "ИИ-стек: четыре структуры власти на одном КПП",
     "display_title_en": "AI stack: four structures of power at one checkpoint",
@@ -12,6 +12,15 @@
     "source_pack": "ai_power_storygraph_ru.json",
     "method": "ProfGames-style layered organization. Merge of: (a) v0.4 operational pack (evidence/timeline/claim_checks/country_cards/cyber_pack/cognitive_security/critical_decision_use/palantir_case/weekly_memo/gaps), (b) v0.2 factcheck layer (claims with recommended_phrasing_ru/counterarguments/recommendations), (c) new v0.3 research closing the Stanford-tables and chip-license gaps and adding model-layer export-control claims.",
     "changelog": [
+      {
+        "version": "0.62",
+        "date": "2026-11-22",
+        "added_evidence": 2,
+        "added_claims": 0,
+        "added_story_arcs": 0,
+        "added_story_edges": 5,
+        "description": "U.S.-China AI dialogue and attributed remarks on joint guardrails."
+      },
       {
         "version": "0.61",
         "date": "2026-11-21",
@@ -1445,26 +1454,26 @@
         "EU GenAI4EU"
       ]
     },
-    "total_evidence_items": 664,
-    "total_timeline_items": 664,
+    "total_evidence_items": 666,
+    "total_timeline_items": 666,
     "total_story_arcs": 30,
-    "total_story_edges": 1638,
+    "total_story_edges": 1643,
     "cyber_framework_version": "2.2",
     "cyber_framework_event_count": 260,
-    "total_events": 664,
+    "total_events": 666,
     "total_claims": 79,
     "total_claim_checks": 32,
     "total_arcs": 30,
-    "total_edges": 1638,
+    "total_edges": 1643,
     "total_thesis_nodes": 5,
-    "source_count": 1027,
+    "source_count": 1032,
     "by_status": {
       "verified": 153,
       "partially_verified": 33,
       "needs_correction": 1,
       "verified_as_reported_not_primary_order": 1,
       "reported_unconfirmed": 3,
-      "verified_as_reported": 275,
+      "verified_as_reported": 277,
       "disputed_capability_claim": 1,
       "verified_as_speech_not_as_fact": 6,
       "verified_preprint": 18,
@@ -1589,7 +1598,7 @@
       "disputed": 1
     },
     "by_confidence": {
-      "A": 243,
+      "A": 245,
       "B": 326,
       "C": 39,
       "D_for_capability_claim_B_for_speech_event": 1,
@@ -1626,7 +1635,7 @@
       "needs_correction": 1,
       "verified_as_reported_not_primary_order": 1,
       "reported_unconfirmed": 3,
-      "verified_as_reported": 275,
+      "verified_as_reported": 277,
       "disputed_capability_claim": 1,
       "verified_as_speech_not_as_fact": 6,
       "verified_preprint": 18,
@@ -144562,11 +144571,14 @@
       "edgeIds": [
         "EDGE_V061_013",
         "EDGE_V061_014",
-        "EDGE_V061_026"
+        "EDGE_V061_026",
+        "EDGE_V062_004",
+        "EDGE_V062_005"
       ],
       "arcIds": [
         "ARC_EXPORT_CHIPS_TO_MODELS",
-        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN"
+        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN",
+        "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL"
       ],
       "arcFamilyIds": [
         "ARC_FAMILY_ACCESS_CONTROL",
@@ -144574,7 +144586,8 @@
       ],
       "relationTypes": [
         "part_of_arc",
-        "refines"
+        "refines",
+        "context_for"
       ],
       "research_updates": [
         "global-courts-stack-2026-11-21"
@@ -144652,7 +144665,9 @@
         "ARC_EXPORT_CHIPS_TO_MODELS",
         "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN"
       ],
-      "context_arc_ids": [],
+      "context_arc_ids": [
+        "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL"
+      ],
       "research_evidence_kind": "regulatory_rule",
       "date_precision": "day",
       "lens_tags": []
@@ -145286,6 +145301,436 @@
         "outcome_en": "The Supreme People's Court issued guidance on personality rights, public personal data in training, open-source licences and the assessment of model-generated evidence.",
         "implementation_evidence": "not_applicable"
       }
+    },
+    {
+      "id": "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+      "kind": "event",
+      "date": "2026-09-25",
+      "year": 2026,
+      "source_date": "2026-09-25",
+      "date_basis": "first_official_public_announcement",
+      "date_status": "source_backed",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/",
+      "source_name": "The White House",
+      "source_type_raw": "official readout",
+      "source_type": "Primary source",
+      "primary_or_secondary": "primary",
+      "actor": "US Government, China Government",
+      "actor_raw": "US Government, China Government",
+      "actors_raw": [
+        "US Government",
+        "China Government"
+      ],
+      "actors": [
+        "US Government",
+        "China Government"
+      ],
+      "actor_facets_legacy": [
+        "US Government",
+        "China Government"
+      ],
+      "actor_facets": [
+        "US Government",
+        "China Government"
+      ],
+      "actor_entities": [
+        "US Government",
+        "China Government"
+      ],
+      "actor_types": [
+        "government"
+      ],
+      "actor_jurisdictions": [],
+      "geography_raw": [
+        "US",
+        "China"
+      ],
+      "geography": [
+        "US",
+        "China"
+      ],
+      "jurisdictions": [
+        "US",
+        "China"
+      ],
+      "regions": [],
+      "locations": [],
+      "institutional_scopes": [],
+      "geo_context": [],
+      "geographic_scopes": [
+        "Cross-border"
+      ],
+      "geography_unclassified": [],
+      "actor_unclassified": [],
+      "actor_classification_status": "resolved",
+      "geography_classification_status": "resolved",
+      "evidence_context": [
+        "governance_document"
+      ],
+      "evidence_method": "document_review",
+      "stack_layer": [
+        "governance_law"
+      ],
+      "stack_layers": [
+        "governance_law"
+      ],
+      "strange_structure": [
+        "security"
+      ],
+      "strange_structures": [
+        "security"
+      ],
+      "research_question": [],
+      "exact_quote_short": "",
+      "numbers": {},
+      "money_status": "",
+      "confidence": "A",
+      "evidence_level": "A",
+      "status": "verified_as_reported",
+      "cyber_domain_ids": [],
+      "cyber_subdomain_ids": [],
+      "cyber_role_ids": [],
+      "cyber_access_principal": false,
+      "primary_domain_id": null,
+      "artifact_kind": "cooperative_program",
+      "normative_force": "not_applicable",
+      "implementation_stage": "announced",
+      "delegated_authority": "not_applicable",
+      "editorial_priority": 2,
+      "sources": [
+        {
+          "name": "The White House",
+          "title": "State visit fact sheet: bilateral SI dialogue",
+          "date": "2026-09-25",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "official readout",
+          "checked_at": "2026-11-22"
+        },
+        {
+          "name": "Ministry of Foreign Affairs of China",
+          "title": "China and the United States Reach Eight Deliverables and Understandings",
+          "date": "2026-09-26",
+          "url": "https://www.mfa.gov.cn/mfa_eng/zy/jj/xjpdmgjxgsfw/202609/t20260926_12031663.html",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "official readout",
+          "checked_at": "2026-11-22"
+        }
+      ],
+      "edgeIds": [
+        "EDGE_V062_001",
+        "EDGE_V062_003",
+        "EDGE_V062_004"
+      ],
+      "arcIds": [
+        "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL"
+      ],
+      "arcFamilyIds": [
+        "ARC_FAMILY_ACCESS_CONTROL"
+      ],
+      "relationTypes": [
+        "part_of_arc",
+        "context_for"
+      ],
+      "research_updates": [
+        "us-china-dialogue-2026-11-22"
+      ],
+      "classification_review": {
+        "date": "2026-11-22",
+        "independent_replication": false,
+        "source_content_reviewed": true
+      },
+      "governance_scale": "bilateral",
+      "behavioral_mechanism_ids": [],
+      "behavioral_status": [],
+      "agent_population_scope": "not_applicable",
+      "shared_writable_state": "unknown",
+      "oversight_target": [
+        "institutional_process"
+      ],
+      "motivation_basis": "no_motivation_claim",
+      "behavior_track_ids": [],
+      "behavior_origin": "not_applicable",
+      "concealment_targets": [
+        "none"
+      ],
+      "persistence_media": [
+        "not_established"
+      ],
+      "goal_source": "not_applicable",
+      "candidate_evidence_tier": "primary_source_reviewed",
+      "title_ru": "США и Китай учредили двусторонний диалог о рисках и возможностях ИИ",
+      "title_en": "United States and China establish a bilateral dialogue on AI risks and benefits",
+      "title": "США и Китай учредили двусторонний диалог о рисках и возможностях ИИ",
+      "summary_ru": "25 сентября Белый дом сообщил об учреждении диалога США и Китая по ИИ. Обе стороны также договорились создать канал связи на случай инцидентов с ИИ. МИД КНР подтвердил обе договорённости 26 сентября.",
+      "summary_en": "On 25 September the White House announced a bilateral dialogue on AI risks and benefits. The two countries also agreed to establish a communication channel for AI incidents. China’s foreign ministry confirmed both points on 26 September.",
+      "summary": "25 сентября Белый дом сообщил об учреждении диалога США и Китая по ИИ. Обе стороны также договорились создать канал связи на случай инцидентов с ИИ. МИД КНР подтвердил обе договорённости 26 сентября.",
+      "claim_supported_ru": "25 сентября Белый дом сообщил об учреждении диалога США и Китая по ИИ. Обе стороны также договорились создать канал связи на случай инцидентов с ИИ. МИД КНР подтвердил обе договорённости 26 сентября.",
+      "claim_supported_en": "On 25 September the White House announced a bilateral dialogue on AI risks and benefits. The two countries also agreed to establish a communication channel for AI incidents. China’s foreign ministry confirmed both points on 26 September.",
+      "claim_supported": "25 сентября Белый дом сообщил об учреждении диалога США и Китая по ИИ. Обе стороны также договорились создать канал связи на случай инцидентов с ИИ. МИД КНР подтвердил обе договорённости 26 сентября.",
+      "notes_ru": "",
+      "notes_en": "",
+      "notes": "",
+      "caveat_ru": "Учреждение диалога подтверждено. Договорённость создать канал не устанавливает дату его запуска, перечень обязательных уведомлений или ограничения на обучение и выпуск моделей.",
+      "caveat_en": "Both governments confirmed the dialogue. The agreement to create a channel does not establish a go-live date, mandatory notifications or restrictions on training or releasing models.",
+      "caveat": "Учреждение диалога подтверждено. Договорённость создать канал не устанавливает дату его запуска, перечень обязательных уведомлений или ограничения на обучение и выпуск моделей.",
+      "corroboration_needed_ru": "",
+      "corroboration_needed_en": "",
+      "corroboration_needed": "",
+      "claim_challenged_ru": "",
+      "claim_challenged_en": "",
+      "claim_challenged": "",
+      "scope_ru": "США и Китай учредили двусторонний диалог о рисках и возможностях ИИ",
+      "scope_en": "United States and China establish a bilateral dialogue on AI risks and benefits",
+      "scope": "США и Китай учредили двусторонний диалог о рисках и возможностях ИИ",
+      "caveats_ru": [
+        "Учреждение диалога подтверждено. Договорённость создать канал не устанавливает дату его запуска, перечень обязательных уведомлений или ограничения на обучение и выпуск моделей."
+      ],
+      "caveats_en": [
+        "Both governments confirmed the dialogue. The agreement to create a channel does not establish a go-live date, mandatory notifications or restrictions on training or releasing models."
+      ],
+      "caveats": [
+        "Учреждение диалога подтверждено. Договорённость создать канал не устанавливает дату его запуска, перечень обязательных уведомлений или ограничения на обучение и выпуск моделей."
+      ],
+      "safe_wording_ru": "25 сентября Белый дом сообщил об учреждении диалога США и Китая по ИИ. Обе стороны также договорились создать канал связи на случай инцидентов с ИИ. МИД КНР подтвердил обе договорённости 26 сентября.",
+      "safe_wording_en": "On 25 September the White House announced a bilateral dialogue on AI risks and benefits. The two countries also agreed to establish a communication channel for AI incidents. China’s foreign ministry confirmed both points on 26 September.",
+      "safe_wording": "25 сентября Белый дом сообщил об учреждении диалога США и Китая по ИИ. Обе стороны также договорились создать канал связи на случай инцидентов с ИИ. МИД КНР подтвердил обе договорённости 26 сентября.",
+      "role_basis_ru": "",
+      "role_basis_en": "",
+      "role_basis": "",
+      "editorial_rationale_ru": "Учреждение диалога подтверждено. Договорённость создать канал не устанавливает дату его запуска, перечень обязательных уведомлений или ограничения на обучение и выпуск моделей.",
+      "editorial_rationale_en": "Both governments confirmed the dialogue. The agreement to create a channel does not establish a go-live date, mandatory notifications or restrictions on training or releasing models.",
+      "editorial_rationale": "Учреждение диалога подтверждено. Договорённость создать канал не устанавливает дату его запуска, перечень обязательных уведомлений или ограничения на обучение и выпуск моделей.",
+      "date_precision": "day",
+      "story_primary_arc_id": "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+      "story_secondary_arc_ids": [],
+      "route_eligible_arc_ids": [
+        "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL"
+      ],
+      "context_arc_ids": [],
+      "evidence_scope": "dialogue_established_channel_agreed"
+    },
+    {
+      "id": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+      "kind": "event",
+      "date": "2026-11-20",
+      "year": 2026,
+      "source_date": "2026-11-20",
+      "date_basis": "public_statement_date_not_meeting_date",
+      "date_status": "source_backed",
+      "url": "https://www.wyomingpublicmedia.org/2026-11-20/the-latest-from-trumps-press-conference",
+      "source_name": "NPR",
+      "source_type_raw": "recorded presidential remarks",
+      "source_type": "Primary source",
+      "primary_or_secondary": "primary",
+      "actor": "Donald Trump, Xi Jinping",
+      "actor_raw": "Donald Trump, Xi Jinping",
+      "actors_raw": [
+        "Donald Trump",
+        "Xi Jinping"
+      ],
+      "actors": [
+        "Donald Trump",
+        "Xi Jinping"
+      ],
+      "actor_facets_legacy": [
+        "Donald Trump",
+        "Xi Jinping"
+      ],
+      "actor_facets": [
+        "Donald Trump",
+        "Xi Jinping"
+      ],
+      "actor_entities": [
+        "Donald Trump",
+        "Xi Jinping"
+      ],
+      "actor_types": [
+        "public_official"
+      ],
+      "actor_jurisdictions": [],
+      "geography_raw": [
+        "US",
+        "China"
+      ],
+      "geography": [
+        "US",
+        "China"
+      ],
+      "jurisdictions": [
+        "US",
+        "China"
+      ],
+      "regions": [],
+      "locations": [],
+      "institutional_scopes": [],
+      "geo_context": [],
+      "geographic_scopes": [
+        "Cross-border"
+      ],
+      "geography_unclassified": [],
+      "actor_unclassified": [],
+      "actor_classification_status": "resolved",
+      "geography_classification_status": "resolved",
+      "evidence_context": [
+        "governance_document"
+      ],
+      "evidence_method": "document_review",
+      "stack_layer": [
+        "governance_law"
+      ],
+      "stack_layers": [
+        "governance_law"
+      ],
+      "strange_structure": [
+        "security"
+      ],
+      "strange_structures": [
+        "security"
+      ],
+      "research_question": [],
+      "exact_quote_short": "do some joint guardrails",
+      "numbers": {},
+      "money_status": "",
+      "confidence": "A",
+      "evidence_level": "A",
+      "status": "verified_as_reported",
+      "cyber_domain_ids": [],
+      "cyber_subdomain_ids": [],
+      "cyber_role_ids": [],
+      "cyber_access_principal": false,
+      "primary_domain_id": null,
+      "artifact_kind": "political_declaration",
+      "normative_force": "not_applicable",
+      "implementation_stage": "reported",
+      "delegated_authority": "not_applicable",
+      "editorial_priority": 2,
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Trump press conference: audio excerpt and transcript",
+          "date": "2026-11-20",
+          "url": "https://www.wyomingpublicmedia.org/2026-11-20/the-latest-from-trumps-press-conference",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "recorded presidential remarks",
+          "checked_at": "2026-11-22"
+        },
+        {
+          "name": "Ministry of Foreign Affairs of China",
+          "title": "President Xi Jinping Meets with U.S. President Donald J. Trump",
+          "date": "2026-11-19",
+          "url": "https://www.mfa.gov.cn/eng./xw/zyxw/202611/t20261119_12063139.html",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "official readout",
+          "checked_at": "2026-11-22"
+        },
+        {
+          "name": "Associated Press",
+          "title": "Trump discusses AI safeguards after meeting Xi",
+          "date": "2026-11-20",
+          "url": "https://apnews.com/article/286391edaacc7e8544dc0dc023e253fb",
+          "primary_or_secondary": "secondary",
+          "type": "Secondary source",
+          "source_class": "press coverage",
+          "checked_at": "2026-11-22"
+        }
+      ],
+      "edgeIds": [
+        "EDGE_V062_002",
+        "EDGE_V062_003",
+        "EDGE_V062_005"
+      ],
+      "arcIds": [
+        "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL"
+      ],
+      "arcFamilyIds": [
+        "ARC_FAMILY_ACCESS_CONTROL"
+      ],
+      "relationTypes": [
+        "part_of_arc",
+        "context_for"
+      ],
+      "research_updates": [
+        "us-china-dialogue-2026-11-22"
+      ],
+      "classification_review": {
+        "date": "2026-11-22",
+        "independent_replication": false,
+        "source_content_reviewed": true
+      },
+      "governance_scale": "bilateral",
+      "behavioral_mechanism_ids": [],
+      "behavioral_status": [],
+      "agent_population_scope": "not_applicable",
+      "shared_writable_state": "unknown",
+      "oversight_target": [
+        "institutional_process"
+      ],
+      "motivation_basis": "no_motivation_claim",
+      "behavior_track_ids": [],
+      "behavior_origin": "not_applicable",
+      "concealment_targets": [
+        "none"
+      ],
+      "persistence_media": [
+        "not_established"
+      ],
+      "goal_source": "not_applicable",
+      "candidate_evidence_tier": "primary_source_reviewed",
+      "title_ru": "Трамп заявил о намерении США и Китая выработать общие меры безопасности ИИ",
+      "title_en": "Trump says he and Xi agreed to work on joint AI guardrails",
+      "title": "Трамп заявил о намерении США и Китая выработать общие меры безопасности ИИ",
+      "summary_ru": "На пресс-конференции 20 ноября Трамп заявил, что они с Си договорились выработать совместные меры безопасности ИИ. В сообщении о встрече в Шэньчжэне 19 ноября МИД КНР передал слова Си о координации для снижения рисков и сохранении человеческого контроля над ИИ.",
+      "summary_en": "At his 20 November press conference, Trump said he and Xi had agreed to work on joint AI guardrails. China’s readout of their 19 November Shenzhen meeting attributed to Xi a call for coordination on AI risks and for keeping AI under human control.",
+      "summary": "На пресс-конференции 20 ноября Трамп заявил, что они с Си договорились выработать совместные меры безопасности ИИ. В сообщении о встрече в Шэньчжэне 19 ноября МИД КНР передал слова Си о координации для снижения рисков и сохранении человеческого контроля над ИИ.",
+      "claim_supported_ru": "На пресс-конференции 20 ноября Трамп заявил, что они с Си договорились выработать совместные меры безопасности ИИ. В сообщении о встрече в Шэньчжэне 19 ноября МИД КНР передал слова Си о координации для снижения рисков и сохранении человеческого контроля над ИИ.",
+      "claim_supported_en": "At his 20 November press conference, Trump said he and Xi had agreed to work on joint AI guardrails. China’s readout of their 19 November Shenzhen meeting attributed to Xi a call for coordination on AI risks and for keeping AI under human control.",
+      "claim_supported": "На пресс-конференции 20 ноября Трамп заявил, что они с Си договорились выработать совместные меры безопасности ИИ. В сообщении о встрече в Шэньчжэне 19 ноября МИД КНР передал слова Си о координации для снижения рисков и сохранении человеческого контроля над ИИ.",
+      "notes_ru": "",
+      "notes_en": "",
+      "notes": "",
+      "caveat_ru": "Формулировка о совместных мерах принадлежит Трампу. Ни его выступление, ни сообщение МИД КНР не устанавливают общего порога возможностей, порядка проверок, обязанности приостановить обучение или даты вступления ограничений в силу.",
+      "caveat_en": "The joint-guardrails wording is Trump’s. Neither his remarks nor the Chinese readout specifies a shared capability threshold, an inspection regime, a duty to pause training or an effective date for restrictions.",
+      "caveat": "Формулировка о совместных мерах принадлежит Трампу. Ни его выступление, ни сообщение МИД КНР не устанавливают общего порога возможностей, порядка проверок, обязанности приостановить обучение или даты вступления ограничений в силу.",
+      "corroboration_needed_ru": "",
+      "corroboration_needed_en": "",
+      "corroboration_needed": "",
+      "claim_challenged_ru": "",
+      "claim_challenged_en": "",
+      "claim_challenged": "",
+      "scope_ru": "Трамп заявил о намерении США и Китая выработать общие меры безопасности ИИ",
+      "scope_en": "Trump says he and Xi agreed to work on joint AI guardrails",
+      "scope": "Трамп заявил о намерении США и Китая выработать общие меры безопасности ИИ",
+      "caveats_ru": [
+        "Формулировка о совместных мерах принадлежит Трампу. Ни его выступление, ни сообщение МИД КНР не устанавливают общего порога возможностей, порядка проверок, обязанности приостановить обучение или даты вступления ограничений в силу."
+      ],
+      "caveats_en": [
+        "The joint-guardrails wording is Trump’s. Neither his remarks nor the Chinese readout specifies a shared capability threshold, an inspection regime, a duty to pause training or an effective date for restrictions."
+      ],
+      "caveats": [
+        "Формулировка о совместных мерах принадлежит Трампу. Ни его выступление, ни сообщение МИД КНР не устанавливают общего порога возможностей, порядка проверок, обязанности приостановить обучение или даты вступления ограничений в силу."
+      ],
+      "safe_wording_ru": "На пресс-конференции 20 ноября Трамп заявил, что они с Си договорились выработать совместные меры безопасности ИИ. В сообщении о встрече в Шэньчжэне 19 ноября МИД КНР передал слова Си о координации для снижения рисков и сохранении человеческого контроля над ИИ.",
+      "safe_wording_en": "At his 20 November press conference, Trump said he and Xi had agreed to work on joint AI guardrails. China’s readout of their 19 November Shenzhen meeting attributed to Xi a call for coordination on AI risks and for keeping AI under human control.",
+      "safe_wording": "На пресс-конференции 20 ноября Трамп заявил, что они с Си договорились выработать совместные меры безопасности ИИ. В сообщении о встрече в Шэньчжэне 19 ноября МИД КНР передал слова Си о координации для снижения рисков и сохранении человеческого контроля над ИИ.",
+      "role_basis_ru": "",
+      "role_basis_en": "",
+      "role_basis": "",
+      "editorial_rationale_ru": "Формулировка о совместных мерах принадлежит Трампу. Ни его выступление, ни сообщение МИД КНР не устанавливают общего порога возможностей, порядка проверок, обязанности приостановить обучение или даты вступления ограничений в силу.",
+      "editorial_rationale_en": "The joint-guardrails wording is Trump’s. Neither his remarks nor the Chinese readout specifies a shared capability threshold, an inspection regime, a duty to pause training or an effective date for restrictions.",
+      "editorial_rationale": "Формулировка о совместных мерах принадлежит Трампу. Ни его выступление, ни сообщение МИД КНР не устанавливают общего порога возможностей, порядка проверок, обязанности приостановить обучение или даты вступления ограничений в силу.",
+      "date_precision": "day",
+      "story_primary_arc_id": "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+      "story_secondary_arc_ids": [],
+      "route_eligible_arc_ids": [
+        "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL"
+      ],
+      "context_arc_ids": [],
+      "evidence_scope": "attributed_statement_not_binding_rule"
     }
   ],
   "claims": [
@@ -160993,7 +161438,7 @@
       "arc_type": "tempo_and_access_governance",
       "status": "verified_mixed_voluntary_binding_evaluation_procurement_and_rhetoric",
       "start_date": "2023-07-13",
-      "end_date": "2026-11-16",
+      "end_date": "2026-11-20",
       "visual_lanes": [
         "governance_law",
         "model_weights",
@@ -161026,6 +161471,7 @@
         "SIG_2026_AU_AGENT_INCIDENT_TASKFORCE_NOTIFICATION_REVIEW",
         "SIG_2026_ANTHROPIC_SUPPLY_CHAIN_4713_APPEAL",
         "SIG_2026_GATES_MANDATORY_AI_OVERSIGHT_INTERVIEW",
+        "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
         "SIG_2026_ANTHROPIC_GLM53_CAPABILITY_ACCESS_POLICY",
         "SIG_2026_US_PROJECT_MERIDIAN_ANNOUNCEMENT",
         "SIG_2026_OPENAI_FRONTIER_RL_RESUMPTION_OFFLINE",
@@ -161039,7 +161485,8 @@
         "SIG_2026_AI_FUTURES_TIMELINE_REVISION",
         "SIG_2026_ANTHROPIC_EXPECTED_RD_THRESHOLD",
         "SIG_2026_NGOS_FRONTIER_DEVELOPMENT_FREEZE_COMPLAINT",
-        "SIG_2026_CALIFORNIA_OPENAI_AGENT_TESTING_LAWSUIT"
+        "SIG_2026_CALIFORNIA_OPENAI_AGENT_TESTING_LAWSUIT",
+        "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS"
       ],
       "family_id": "ARC_FAMILY_ACCESS_CONTROL",
       "arc_kind": "mechanism",
@@ -161081,7 +161528,9 @@
         "EDGE_V060_004",
         "EDGE_V060_006",
         "EDGE_V060_014",
-        "EDGE_V060_017"
+        "EDGE_V060_017",
+        "EDGE_V062_001",
+        "EDGE_V062_002"
       ],
       "arcIds": [
         "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL"
@@ -193456,6 +193905,106 @@
       "summary_ru": "Мера к конкретным адаптерам отлична от решения о статусе самой модели.",
       "summary_en": "Relief against specified adapters differs from a ruling on the status of a model itself.",
       "summary": "Мера к конкретным адаптерам отлична от решения о статусе самой модели."
+    },
+    {
+      "id": "EDGE_V062_001",
+      "kind": "edge",
+      "source": "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+      "target": "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+      "relation": "part_of_arc",
+      "source_kind": "evidence",
+      "target_kind": "arc",
+      "arc_id": "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+      "arc_family_id": "ARC_FAMILY_ACCESS_CONTROL",
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "relationship_class": "thematic",
+      "visual_lane": "governance_law",
+      "style": "dashed",
+      "summary_ru": "Двусторонний диалог о рисках передовых моделей.",
+      "summary_en": "Bilateral discussion of risks from advanced models.",
+      "summary": "Двусторонний диалог о рисках передовых моделей."
+    },
+    {
+      "id": "EDGE_V062_002",
+      "kind": "edge",
+      "source": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+      "target": "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+      "relation": "part_of_arc",
+      "source_kind": "evidence",
+      "target_kind": "arc",
+      "arc_id": "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+      "arc_family_id": "ARC_FAMILY_ACCESS_CONTROL",
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "relationship_class": "thematic",
+      "visual_lane": "governance_law",
+      "style": "dashed",
+      "summary_ru": "Позиция президента США о совместных мерах безопасности.",
+      "summary_en": "The U.S. president’s position on joint safeguards.",
+      "summary": "Позиция президента США о совместных мерах безопасности."
+    },
+    {
+      "id": "EDGE_V062_003",
+      "kind": "edge",
+      "source": "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+      "target": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+      "relation": "context_for",
+      "source_kind": "evidence",
+      "target_kind": "evidence",
+      "arc_id": "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+      "arc_family_id": "ARC_FAMILY_ACCESS_CONTROL",
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "relationship_class": "editorial_relationship",
+      "visual_lane": "governance_law",
+      "style": "dashed",
+      "summary_ru": "Сентябрьская договорённость даёт контекст ноябрьским словам Трампа; выполнение договорённости из них не следует.",
+      "summary_en": "The September understanding gives context to Trump’s November remarks; the remarks do not establish implementation.",
+      "summary": "Сентябрьская договорённость даёт контекст ноябрьским словам Трампа; выполнение договорённости из них не следует."
+    },
+    {
+      "id": "EDGE_V062_004",
+      "kind": "edge",
+      "source": "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+      "target": "SIG_2026_BIS_REMOTE_COMPUTE_RULE",
+      "relation": "context_for",
+      "source_kind": "evidence",
+      "target_kind": "evidence",
+      "arc_id": "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+      "arc_family_id": "ARC_FAMILY_ACCESS_CONTROL",
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "relationship_class": "editorial_relationship",
+      "visual_lane": "governance_law",
+      "style": "dashed",
+      "summary_ru": "Дипломатический канал по рискам ИИ и американское лицензирование вычислений представляют разные механизмы.",
+      "summary_en": "Bilateral risk communication and U.S. compute licensing are distinct mechanisms.",
+      "summary": "Дипломатический канал по рискам ИИ и американское лицензирование вычислений представляют разные механизмы."
+    },
+    {
+      "id": "EDGE_V062_005",
+      "kind": "edge",
+      "source": "SIG_2026_BIS_REMOTE_COMPUTE_RULE",
+      "target": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+      "relation": "context_for",
+      "source_kind": "evidence",
+      "target_kind": "evidence",
+      "arc_id": "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+      "arc_family_id": "ARC_FAMILY_ACCESS_CONTROL",
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "relationship_class": "editorial_relationship",
+      "visual_lane": "governance_law",
+      "style": "dashed",
+      "summary_ru": "Правило BIS вступило в силу 19 ноября. Заявление Трампа 20 ноября не отменяло его и не делало двусторонние ограничения обязательными.",
+      "summary_en": "The BIS rule took effect on 19 November. Trump’s remarks the next day neither rescinded the rule nor imposed joint restrictions.",
+      "summary": "Правило BIS вступило в силу 19 ноября. Заявление Трампа 20 ноября не отменяло его и не делало двусторонние ограничения обязательными."
     }
   ],
   "thesisNodes": [
@@ -194272,25 +194821,25 @@
   ],
   "referenceIntegrity": {
     "valid": true,
-    "checked_references": 18117,
+    "checked_references": 18164,
     "checked_by_field": {
-      "arc.key_nodes": 1116,
+      "arc.key_nodes": 1118,
       "arc.family_id": 30,
       "arc.parent_arc_id": 10,
       "arc.context_nodes": 1,
-      "event.route_eligible_arc_ids": 1068,
-      "event.story_primary_arc_id": 624,
+      "event.route_eligible_arc_ids": 1070,
+      "event.story_primary_arc_id": 626,
       "event.story_secondary_arc_ids": 444,
-      "event.context_arc_ids": 62,
+      "event.context_arc_ids": 63,
       "event.canonical_event_id": 2,
       "event.alias_event_ids": 1,
       "event.canonical_provenance_event_ids": 2,
       "event.canonical_edge_ids": 4,
       "arcHierarchy.family_order": 6,
-      "edge.source": 1638,
-      "edge.target": 1638,
-      "edge.arc_id": 1638,
-      "edge.arc_family_id": 1550,
+      "edge.source": 1643,
+      "edge.target": 1643,
+      "edge.arc_id": 1643,
+      "edge.arc_family_id": 1555,
       "edge.canonical_source": 1,
       "edge.polarity_basis_edge_ids": 6,
       "claim.supporting_evidence": 73,
@@ -194309,9 +194858,9 @@
       "auditCompletion.research_editorial_ids": 52,
       "recipe.recommended_filters.hide_arc_ids": 2,
       "recipe.recommended_arc_ids": 22,
-      "event.arcIds": 1151,
-      "event.arcFamilyIds": 865,
-      "event.edgeIds": 1686,
+      "event.arcIds": 1154,
+      "event.arcFamilyIds": 867,
+      "event.edgeIds": 1694,
       "claim.arcIds": 67,
       "claim.arcFamilyIds": 58,
       "claim.edgeIds": 180,
@@ -194320,7 +194869,7 @@
       "claimCheck.arcFamilyIds": 31,
       "arc.arcIds": 28,
       "arc.arcFamilyIds": 25,
-      "arc.edgeIds": 1013,
+      "arc.edgeIds": 1015,
       "thesis.arcIds": 15,
       "thesis.arcFamilyIds": 9,
       "thesis.edgeIds": 150,
@@ -194328,7 +194877,7 @@
       "gap.edgeIds": 6,
       "gap.arcIds": 1,
       "gap.arcFamilyIds": 1,
-      "source.used_by": 1338,
+      "source.used_by": 1343,
       "resilience_track.event_ids": 88,
       "resilience_track.claim_ids": 2,
       "crosscutting_view.arc_ids": 33,
@@ -194396,7 +194945,7 @@
       "ARC_CAPITAL_MIX_PUBLIC_PRIVATE",
       "ARC_CORPORATE_DECISION_SUPPORT_ADOPTION"
     ],
-    "edge_count": 1638,
+    "edge_count": 1643,
     "v0_13_added_evidence": 6,
     "v0_13_added_edges": 6,
     "v0_14_added_evidence": 11,
@@ -194459,8 +195008,8 @@
     "v0_28_added_edges": 27,
     "v0_28_added_arcs": [],
     "story_arcs": 30,
-    "story_edges": 1638,
-    "last_recomputed": "2026-11-21",
+    "story_edges": 1643,
+    "last_recomputed": "2026-11-22",
     "note": "Generator recomputes reference integrity and arc-to-thesis connectivity.",
     "computed_arc_count": 30,
     "computed_arc_to_thesis_counts": {
@@ -213425,6 +213974,91 @@
           "kind": "event"
         }
       ]
+    },
+    {
+      "name": "Associated Press",
+      "title": "Trump discusses AI safeguards after meeting Xi",
+      "date": "2026-11-20",
+      "url": "https://apnews.com/article/286391edaacc7e8544dc0dc023e253fb",
+      "primary_or_secondary": "secondary",
+      "type": "Secondary source",
+      "source_class": "press coverage",
+      "checked_at": "2026-11-22",
+      "id": "src-1028",
+      "used_by": [
+        {
+          "id": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "Ministry of Foreign Affairs of China",
+      "title": "President Xi Jinping Meets with U.S. President Donald J. Trump",
+      "date": "2026-11-19",
+      "url": "https://www.mfa.gov.cn/eng./xw/zyxw/202611/t20261119_12063139.html",
+      "primary_or_secondary": "primary",
+      "type": "Primary source",
+      "source_class": "official readout",
+      "checked_at": "2026-11-22",
+      "id": "src-1029",
+      "used_by": [
+        {
+          "id": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "Ministry of Foreign Affairs of China",
+      "title": "China and the United States Reach Eight Deliverables and Understandings",
+      "date": "2026-09-26",
+      "url": "https://www.mfa.gov.cn/mfa_eng/zy/jj/xjpdmgjxgsfw/202609/t20260926_12031663.html",
+      "primary_or_secondary": "primary",
+      "type": "Primary source",
+      "source_class": "official readout",
+      "checked_at": "2026-11-22",
+      "id": "src-1030",
+      "used_by": [
+        {
+          "id": "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "The White House",
+      "title": "State visit fact sheet: bilateral SI dialogue",
+      "date": "2026-09-25",
+      "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/",
+      "primary_or_secondary": "primary",
+      "type": "Primary source",
+      "source_class": "official readout",
+      "checked_at": "2026-11-22",
+      "id": "src-1031",
+      "used_by": [
+        {
+          "id": "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "NPR",
+      "title": "Trump press conference: audio excerpt and transcript",
+      "date": "2026-11-20",
+      "url": "https://www.wyomingpublicmedia.org/2026-11-20/the-latest-from-trumps-press-conference",
+      "primary_or_secondary": "primary",
+      "type": "Primary source",
+      "source_class": "recorded presidential remarks",
+      "checked_at": "2026-11-22",
+      "id": "src-1032",
+      "used_by": [
+        {
+          "id": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+          "kind": "event"
+        }
+      ]
     }
   ],
   "sourceGroups": [
@@ -215888,6 +216522,23 @@
               "kind": "event"
             }
           ]
+        },
+        {
+          "name": "Associated Press",
+          "title": "Trump discusses AI safeguards after meeting Xi",
+          "date": "2026-11-20",
+          "url": "https://apnews.com/article/286391edaacc7e8544dc0dc023e253fb",
+          "primary_or_secondary": "secondary",
+          "type": "Secondary source",
+          "source_class": "press coverage",
+          "checked_at": "2026-11-22",
+          "id": "src-1028",
+          "used_by": [
+            {
+              "id": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+              "kind": "event"
+            }
+          ]
         }
       ],
       "used_by": [
@@ -215933,6 +216584,10 @@
         },
         {
           "id": "SIG_2026_ANTHROPIC_IPO_CLOSE",
+          "kind": "event"
+        },
+        {
+          "id": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
           "kind": "event"
         }
       ],
@@ -230997,16 +231652,59 @@
               "kind": "event"
             }
           ]
+        },
+        {
+          "name": "Ministry of Foreign Affairs of China",
+          "title": "President Xi Jinping Meets with U.S. President Donald J. Trump",
+          "date": "2026-11-19",
+          "url": "https://www.mfa.gov.cn/eng./xw/zyxw/202611/t20261119_12063139.html",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "official readout",
+          "checked_at": "2026-11-22",
+          "id": "src-1029",
+          "used_by": [
+            {
+              "id": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+              "kind": "event"
+            }
+          ]
+        },
+        {
+          "name": "Ministry of Foreign Affairs of China",
+          "title": "China and the United States Reach Eight Deliverables and Understandings",
+          "date": "2026-09-26",
+          "url": "https://www.mfa.gov.cn/mfa_eng/zy/jj/xjpdmgjxgsfw/202609/t20260926_12031663.html",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "official readout",
+          "checked_at": "2026-11-22",
+          "id": "src-1030",
+          "used_by": [
+            {
+              "id": "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+              "kind": "event"
+            }
+          ]
         }
       ],
       "used_by": [
         {
           "id": "SIG_2026_XI_WAIC_OPEN_AI_GLOBAL_SOUTH_PLEDGE",
           "kind": "event"
+        },
+        {
+          "id": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+          "kind": "event"
+        },
+        {
+          "id": "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+          "kind": "event"
         }
       ],
       "types": [
-        "Government / policy"
+        "Government / policy",
+        "Primary source"
       ]
     },
     {
@@ -240690,6 +241388,23 @@
               "kind": "event"
             }
           ]
+        },
+        {
+          "name": "The White House",
+          "title": "State visit fact sheet: bilateral SI dialogue",
+          "date": "2026-09-25",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "official readout",
+          "checked_at": "2026-11-22",
+          "id": "src-1031",
+          "used_by": [
+            {
+              "id": "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+              "kind": "event"
+            }
+          ]
         }
       ],
       "used_by": [
@@ -240739,6 +241454,10 @@
         },
         {
           "id": "SIG_ECON_US_AI_EXPORT_FINANCING_POLICY",
+          "kind": "event"
+        },
+        {
+          "id": "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
           "kind": "event"
         }
       ],
@@ -241083,6 +241802,38 @@
       ],
       "types": [
         "Secondary source"
+      ]
+    },
+    {
+      "id": "source-group-478",
+      "family": "wyomingpublicmedia.org",
+      "sources": [
+        {
+          "name": "NPR",
+          "title": "Trump press conference: audio excerpt and transcript",
+          "date": "2026-11-20",
+          "url": "https://www.wyomingpublicmedia.org/2026-11-20/the-latest-from-trumps-press-conference",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "recorded presidential remarks",
+          "checked_at": "2026-11-22",
+          "id": "src-1032",
+          "used_by": [
+            {
+              "id": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+              "kind": "event"
+            }
+          ]
+        }
+      ],
+      "used_by": [
+        {
+          "id": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+          "kind": "event"
+        }
+      ],
+      "types": [
+        "Primary source"
       ]
     },
     {
@@ -245697,8 +246448,8 @@
   },
   "counts": {
     "geographies": {
-      "US": 308,
-      "China": 86,
+      "US": 310,
+      "China": 88,
       "Macau": 3,
       "UAE": 9,
       "Japan": 6,
@@ -245748,8 +246499,8 @@
       "Mexico": 2
     },
     "geographies_raw": {
-      "US": 306,
-      "China": 85,
+      "US": 308,
+      "China": 87,
       "global": 62,
       "Macau": 3,
       "UAE": 9,
@@ -245830,8 +246581,8 @@
       "Mexico": 2
     },
     "jurisdictions": {
-      "US": 308,
-      "China": 86,
+      "US": 310,
+      "China": 88,
       "Macau": 3,
       "UAE": 9,
       "Japan": 6,
@@ -245910,12 +246661,12 @@
       "Global": 245,
       "National": 100,
       "International": 22,
-      "Cross-border": 23,
+      "Cross-border": 25,
       "Bilateral": 2
     },
     "actors": {
       "US Commerce / BIS": 17,
-      "US Government": 6,
+      "US Government": 7,
       "NVIDIA": 18,
       "G42": 4,
       "Microsoft": 32,
@@ -246038,7 +246789,7 @@
       "Censys": 1,
       "Hunt.io": 1,
       "World Artificial Intelligence Cooperation Organization": 1,
-      "Xi Jinping": 1,
+      "Xi Jinping": 2,
       "Deutsche Telekom": 1,
       "Fraunhofer": 1,
       "German AI Association": 1,
@@ -246131,7 +246882,7 @@
       "Sam Altman": 1,
       "Elon Musk": 3,
       "Demis Hassabis": 1,
-      "Donald Trump": 3,
+      "Donald Trump": 4,
       "Chief Digital and Artificial Intelligence Office": 2,
       "U.S. Central Command": 2,
       "U.S. Marine Corps": 1,
@@ -246215,7 +246966,7 @@
       "GitBook": 1,
       "eMudhra": 1,
       "China Ministry of Science and Technology": 1,
-      "China Government": 1,
+      "China Government": 2,
       "Gina Hinojosa": 1,
       "Texas State Government": 1,
       "ASML": 1,
@@ -246407,7 +247158,7 @@
     },
     "actor_entities": {
       "US Commerce / BIS": 17,
-      "US Government": 6,
+      "US Government": 7,
       "NVIDIA": 18,
       "G42": 4,
       "Microsoft": 32,
@@ -246530,7 +247281,7 @@
       "Censys": 1,
       "Hunt.io": 1,
       "World Artificial Intelligence Cooperation Organization": 1,
-      "Xi Jinping": 1,
+      "Xi Jinping": 2,
       "Deutsche Telekom": 1,
       "Fraunhofer": 1,
       "German AI Association": 1,
@@ -246623,7 +247374,7 @@
       "Sam Altman": 1,
       "Elon Musk": 3,
       "Demis Hassabis": 1,
-      "Donald Trump": 3,
+      "Donald Trump": 4,
       "Chief Digital and Artificial Intelligence Office": 2,
       "U.S. Central Command": 2,
       "U.S. Marine Corps": 1,
@@ -246707,7 +247458,7 @@
       "GitBook": 1,
       "eMudhra": 1,
       "China Ministry of Science and Technology": 1,
-      "China Government": 1,
+      "China Government": 2,
       "Gina Hinojosa": 1,
       "Texas State Government": 1,
       "ASML": 1,
@@ -246898,7 +247649,7 @@
       "Supreme People's Court of China": 1
     },
     "actor_types": {
-      "government": 171,
+      "government": 172,
       "regulator": 76,
       "company": 349,
       "financial_institution": 39,
@@ -246915,7 +247666,7 @@
       "state_security": 1,
       "organization": 7,
       "person": 1,
-      "public_official": 1
+      "public_official": 2
     },
     "actor_jurisdictions": {
       "US": 188,
@@ -247036,7 +247787,7 @@
       "Censys": 1,
       "Hunt.io": 1,
       "World Artificial Intelligence Cooperation Organization": 1,
-      "Xi Jinping": 1,
+      "Xi Jinping": 2,
       "Deutsche Telekom": 1,
       "Fraunhofer": 1,
       "German AI Association": 1,
@@ -247125,7 +247876,7 @@
       "Sam Altman": 1,
       "Elon Musk": 3,
       "Demis Hassabis": 1,
-      "Donald Trump": 3,
+      "Donald Trump": 4,
       "Chief Digital and Artificial Intelligence Office": 2,
       "U.S. Central Command": 2,
       "U.S. Marine Corps": 1,
@@ -247154,7 +247905,7 @@
       "Scottish Government": 1,
       "UK Ministry of Defence": 2,
       "Rowden": 1,
-      "US Government": 4,
+      "US Government": 5,
       "US Department of Energy": 3,
       "TechWerx": 1,
       "RTI International": 1,
@@ -247214,7 +247965,7 @@
       "GitBook": 1,
       "eMudhra": 1,
       "China Ministry of Science and Technology": 1,
-      "China Government": 1,
+      "China Government": 2,
       "Gina Hinojosa": 1,
       "Texas State Government": 1,
       "ASML": 1,
@@ -247393,7 +248144,7 @@
       "Supreme People's Court of China": 1
     },
     "stack_layers": {
-      "governance_law": 298,
+      "governance_law": 300,
       "energy_compute_chips": 122,
       "cloud_inference": 186,
       "finance_rent": 132,
@@ -247406,7 +248157,7 @@
       "Government / policy": 146,
       "Press / wire": 71,
       "Research / preprint": 65,
-      "Primary source": 120,
+      "Primary source": 122,
       "Investigative reporting": 2,
       "Industry / think tank": 6,
       "Company / vendor": 94,
@@ -247457,11 +248208,11 @@
       "triggers_capital_and_cloud_lockin": 1,
       "accelerates_governance": 3,
       "early_countermeasure": 2,
-      "part_of_arc": 832,
+      "part_of_arc": 834,
       "institutionalizes": 23,
       "routes_around": 1,
       "materially_updates": 2,
-      "context_for": 100,
+      "context_for": 103,
       "precedes_and_qualifies": 4,
       "updated_by": 12,
       "supports_with_legal_caveat": 1
@@ -247494,14 +248245,14 @@
       "ARC_2021_STATE_INSTITUTIONALIZATION": 14,
       "ARC_RUSSIA_SELECTIVE_SOVEREIGNTY": 33,
       "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK": 203,
-      "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL": 80,
+      "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL": 85,
       "ARC_KNOWLEDGE_PRODUCTION_VALIDATION": 71,
       "ARC_MEDICAL_AI_TRANSLATION": 13,
       "ARC_WORK_COMPETENCE_DISTRIBUTION": 37,
       "ARC_EDUCATION_COMPETENCE": 5
     },
     "arc_families": {
-      "ARC_FAMILY_ACCESS_CONTROL": 313,
+      "ARC_FAMILY_ACCESS_CONTROL": 318,
       "ARC_FAMILY_COUNTERSTACK_SOVEREIGNTY": 123,
       "ARC_FAMILY_CYBER_COGNITION_WAR": 486,
       "ARC_FAMILY_DECISION_DATA_FINANCE": 394,
@@ -247548,11 +248299,11 @@
     ],
     "release_notes": [
       {
-        "title": "Суды и доступ",
-        "text": "Китай, Россия, Индия и пределы судебных мер."
+        "title": "Диалог США и Китая",
+        "text": "Договорённость о канале связи и последующее заявление Трампа."
       }
     ],
-    "editorial_version": "0.61",
+    "editorial_version": "0.62",
     "graph_legend_ru": "Общая сюжетная дуга — не доказательство причинности. Отдельные карточки показывают, чей контроль над каким действием усиливается, ослабляется или остаётся условным.",
     "graph_legend_en": "Shared arcs do not prove causality. Individual cards describe whose control over which action strengthens, weakens or remains conditional."
   },
@@ -253024,6 +253775,26 @@
         "https://www.wipo.int/wipolex/en/text/600755",
         "https://wxb.xzdw.gov.cn/wlzl/202502/t20250212_549955.html"
       ]
+    },
+    "v062_us_china_dialogue": {
+      "added_event_ids": [
+        "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+        "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS"
+      ],
+      "added_edge_ids": [
+        "EDGE_V062_001",
+        "EDGE_V062_002",
+        "EDGE_V062_003",
+        "EDGE_V062_004",
+        "EDGE_V062_005"
+      ],
+      "added_source_urls": [
+        "https://apnews.com/article/286391edaacc7e8544dc0dc023e253fb",
+        "https://www.mfa.gov.cn/eng./xw/zyxw/202611/t20261119_12063139.html",
+        "https://www.mfa.gov.cn/mfa_eng/zy/jj/xjpdmgjxgsfw/202609/t20260926_12031663.html",
+        "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/",
+        "https://www.wyomingpublicmedia.org/2026-11-20/the-latest-from-trumps-press-conference"
+      ]
     }
   },
   "relationLabels": {
@@ -253235,7 +254006,7 @@
     ],
     "method_note_ru": "Иерархия определяет маршрут чтения, а не силу доказательства. Один факт получает основную позицию для показа; все прежние тематические и доказательные связи сохраняются.",
     "method_note_en": "The hierarchy defines a reading route, not evidentiary strength. Each classified fact receives one primary display position while all previous thematic and evidentiary links remain.",
-    "primary_event_assignments": 624,
+    "primary_event_assignments": 626,
     "events_with_secondary_arcs": 330
   },
   "record_aliases": {
@@ -253260,8 +254031,8 @@
       "SIG_2026_OPENAI_GPT56_STAGED_RELEASE": "SIG_2026_OPENAI_GPT56_VETTED_PARTNERS"
     },
     "presentation_counts": {
-      "events": 663,
-      "stored_events": 664,
+      "events": 665,
+      "stored_events": 666,
       "preserved_aliases": 1
     },
     "actor_type_review_queue": []

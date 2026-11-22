@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-22",
+  "base": "a1574f84ced49fbf16943ba827fe13875b2e08c9",
+  "arc": "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+  "sources": {
+    "sep_us": [
+      "The White House",
+      "State visit fact sheet: bilateral SI dialogue",
+      "2026-09-25",
+      "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/",
+      "primary"
+    ],
+    "sep_cn": [
+      "Ministry of Foreign Affairs of China",
+      "China and the United States Reach Eight Deliverables and Understandings",
+      "2026-09-26",
+      "https://www.mfa.gov.cn/mfa_eng/zy/jj/xjpdmgjxgsfw/202609/t20260926_12031663.html",
+      "primary"
+    ],
+    "nov_speech": [
+      "NPR",
+      "Trump press conference: audio excerpt and transcript",
+      "2026-11-20",
+      "https://www.wyomingpublicmedia.org/2026-11-20/the-latest-from-trumps-press-conference",
+      "primary"
+    ],
+    "nov_cn": [
+      "Ministry of Foreign Affairs of China",
+      "President Xi Jinping Meets with U.S. President Donald J. Trump",
+      "2026-11-19",
+      "https://www.mfa.gov.cn/eng./xw/zyxw/202611/t20261119_12063139.html",
+      "primary"
+    ],
+    "nov_ap": [
+      "Associated Press",
+      "Trump discusses AI safeguards after meeting Xi",
+      "2026-11-20",
+      "https://apnews.com/article/286391edaacc7e8544dc0dc023e253fb",
+      "secondary"
+    ]
+  },
+  "events": [
+    {
+      "id": "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+      "date": "2026-09-25",
+      "title_ru": "США и Китай учредили двусторонний диалог о рисках и возможностях ИИ",
+      "title_en": "United States and China establish a bilateral dialogue on AI risks and benefits",
+      "summary_ru": "25 сентября Белый дом сообщил об учреждении диалога США и Китая по ИИ. Обе стороны также договорились создать канал связи на случай инцидентов с ИИ. МИД КНР подтвердил обе договорённости 26 сентября.",
+      "summary_en": "On 25 September the White House announced a bilateral dialogue on AI risks and benefits. The two countries also agreed to establish a communication channel for AI incidents. China’s foreign ministry confirmed both points on 26 September.",
+      "caveat_ru": "Учреждение диалога подтверждено. Договорённость создать канал не устанавливает дату его запуска, перечень обязательных уведомлений или ограничения на обучение и выпуск моделей.",
+      "caveat_en": "Both governments confirmed the dialogue. The agreement to create a channel does not establish a go-live date, mandatory notifications or restrictions on training or releasing models.",
+      "actors": [
+        "US Government",
+        "China Government"
+      ],
+      "actor_types": [
+        "government"
+      ],
+      "artifact": "cooperative_program",
+      "stage": "announced",
+      "source_ids": [
+        "sep_us",
+        "sep_cn"
+      ],
+      "date_basis": "first_official_public_announcement",
+      "evidence_scope": "dialogue_established_channel_agreed",
+      "sources_note": "government readouts"
+    },
+    {
+      "id": "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+      "date": "2026-11-20",
+      "title_ru": "Трамп заявил о намерении США и Китая выработать общие меры безопасности ИИ",
+      "title_en": "Trump says he and Xi agreed to work on joint AI guardrails",
+      "summary_ru": "На пресс-конференции 20 ноября Трамп заявил, что они с Си договорились выработать совместные меры безопасности ИИ. В сообщении о встрече в Шэньчжэне 19 ноября МИД КНР передал слова Си о координации для снижения рисков и сохранении человеческого контроля над ИИ.",
+      "summary_en": "At his 20 November press conference, Trump said he and Xi had agreed to work on joint AI guardrails. China’s readout of their 19 November Shenzhen meeting attributed to Xi a call for coordination on AI risks and for keeping AI under human control.",
+      "caveat_ru": "Формулировка о совместных мерах принадлежит Трампу. Ни его выступление, ни сообщение МИД КНР не устанавливают общего порога возможностей, порядка проверок, обязанности приостановить обучение или даты вступления ограничений в силу.",
+      "caveat_en": "The joint-guardrails wording is Trump’s. Neither his remarks nor the Chinese readout specifies a shared capability threshold, an inspection regime, a duty to pause training or an effective date for restrictions.",
+      "actors": [
+        "Donald Trump",
+        "Xi Jinping"
+      ],
+      "actor_types": [
+        "public_official"
+      ],
+      "artifact": "political_declaration",
+      "stage": "reported",
+      "source_ids": [
+        "nov_speech",
+        "nov_cn",
+        "nov_ap"
+      ],
+      "date_basis": "public_statement_date_not_meeting_date",
+      "evidence_scope": "attributed_statement_not_binding_rule",
+      "exact_quote_short": "do some joint guardrails"
+    }
+  ],
+  "links": [
+    [
+      "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+      "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+      "part_of_arc",
+      "Двусторонний диалог о рисках передовых моделей.",
+      "Bilateral discussion of risks from advanced models."
+    ],
+    [
+      "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+      "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+      "part_of_arc",
+      "Позиция президента США о совместных мерах безопасности.",
+      "The U.S. president’s position on joint safeguards."
+    ],
+    [
+      "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+      "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+      "context_for",
+      "Сентябрьская договорённость даёт контекст ноябрьским словам Трампа; выполнение договорённости из них не следует.",
+      "The September understanding gives context to Trump’s November remarks; the remarks do not establish implementation."
+    ],
+    [
+      "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+      "SIG_2026_BIS_REMOTE_COMPUTE_RULE",
+      "context_for",
+      "Дипломатический канал по рискам ИИ и американское лицензирование вычислений представляют разные механизмы.",
+      "Bilateral risk communication and U.S. compute licensing are distinct mechanisms."
+    ],
+    [
+      "SIG_2026_BIS_REMOTE_COMPUTE_RULE",
+      "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS",
+      "context_for",
+      "Правило BIS вступило в силу 19 ноября. Заявление Трампа 20 ноября не отменяло его и не делало двусторонние ограничения обязательными.",
+      "The BIS rule took effect on 19 November. Trump’s remarks the next day neither rescinded the rule nor imposed joint restrictions."
+    ]
+  ]
+}
