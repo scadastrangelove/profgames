@@ -15,7 +15,16 @@ for(const lang of ['en','ru']){
    for(const id of old.arcIds||[])assert.ok(e.arcIds.includes(id));
   }
   assert.deepEqual(d.edges.slice(0,b.edges.length),b.edges);
-  assert.deepEqual(d.claims,b.claims); assert.deepEqual(d.claimChecks,b.claimChecks);
+  assert.deepEqual(d.claims,b.claims);
+  const annotations=new Set(d.migrationAudit.v063_structural_evidence.added_edge_ids);
+  const additions=d.edges.filter(e=>annotations.has(e.id));
+  assert.deepEqual(d.claimChecks.map(c=>c.id),b.claimChecks.map(c=>c.id));
+  for(const old of b.claimChecks){
+   const current=d.claimChecks.find(x=>x.id===old.id);
+   const links=additions.filter(e=>e.source===old.id||e.target===old.id);
+   assert.deepEqual(current,{...old,edgeIds:[...old.edgeIds,...links.map(e=>e.id)],
+    relationTypes:[...new Set([...old.relationTypes,...links.map(e=>e.relation)])]});
+  }
   const urls=new Map(d.sourceIndex.map(s=>[s.url,s.id]));for(const s of b.sourceIndex)assert.equal(urls.get(s.url),s.id);
   const signatures=d.edges.map(e=>JSON.stringify([e.source,e.target,e.relation,e.arc_id]));
   for(const e of d.edges.slice(b.edges.length))assert.equal(signatures.filter(k=>k===JSON.stringify([e.source,e.target,e.relation,e.arc_id])).length,1);

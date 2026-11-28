@@ -1,0 +1,2000 @@
+{
+  "base": "b0f499dabdb3eabdcf7305085e102adfaaf53731",
+  "date": "2026-11-28",
+  "events": [
+    {
+      "id": "SIG_2026_OPENJS_CNA_TRIAGE_PAUSE",
+      "stack_layers": [
+        "governance_law",
+        "cyber_security_patch"
+      ],
+      "strange_structures": [
+        "security",
+        "production"
+      ],
+      "actor_types": [
+        "organization"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "governance_document"
+      ],
+      "artifact_kind": "disclosure",
+      "implementation_stage": "reported",
+      "delegated_authority": "not_applicable",
+      "primary_domain_id": "CYBER_DOMAIN_04_SYSTEMIC_RESILIENCE",
+      "cyber_role_ids": [],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "OpenJS Foundation",
+          "title": "The OpenJS Foundation CNA is taking a coordinated break: September 17 to October 6, 2026",
+          "date": "2026-09-11",
+          "url": "https://openjsf.org/blog/the-openjs-foundation-cna-is-taking-a-coordinated-break",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-09-11",
+      "title_ru": "OpenJS CNA объявила двадцатидневную паузу в обработке уязвимостей",
+      "title_en": "OpenJS CNA announced a 20-day pause in routine vulnerability handling",
+      "summary_ru": "OpenJS Foundation связала решение с ростом числа обращений, значительную часть которых составляли материалы, подготовленные с помощью языковых моделей. На 17 сентября–6 октября CNA объявила паузу в первичном разборе, проверке бюллетеней, назначении CVE и публикации. Входящие обращения оставались в очереди; команда сохранила экстренную реакцию на эксплуатацию и непосредственный критический риск.",
+      "summary_en": "The OpenJS Foundation attributed the decision to increased advisory and CVE requests, a significant share generated or assisted by language models. It announced a September 17–October 6 pause in routine triage, advisory validation, CVE assignment and publication. Requests could still queue and the team retained an emergency response path for active exploitation or immediate critical risk.",
+      "caveat_ru": "Объявление фиксирует решение одной CNA. Размер накопившейся очереди, время установки обновлений у пользователей и ущерб за период в нём не измерены.",
+      "caveat_en": "One CNA documented its operational decision. The announcement does not measure backlog size, downstream patch deployment, or harm during the pause.",
+      "arcs": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+        "ARC_CYBER_CLAIM_TO_CAVEAT"
+      ],
+      "reported_measurements": {
+        "pause_start": "2026-09-17",
+        "pause_end_inclusive": "2026-10-06",
+        "planned_calendar_days": 20
+      },
+      "actors": [
+        "OpenJS Foundation"
+      ],
+      "date_basis": "announcement_date",
+      "date_basis_ru": "Дата публикации объявления. Период объявленной паузы — 17 сентября–6 октября включительно.",
+      "resilience_track_ids": [
+        "RES_TRACK_MAINTENANCE_CAPACITY"
+      ]
+    },
+    {
+      "id": "SIG_2026_VULNCHECK_ANTHROPIC_442_CVE_COHORT",
+      "stack_layers": [
+        "cyber_security_patch",
+        "model_weights"
+      ],
+      "strange_structures": [
+        "security",
+        "production"
+      ],
+      "actor_types": [
+        "organization",
+        "company"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "ecosystem_measurement"
+      ],
+      "artifact_kind": "disclosure",
+      "implementation_stage": "reported",
+      "delegated_authority": "not_applicable",
+      "primary_domain_id": "CYBER_DOMAIN_03_NATIONAL_DEFENSE",
+      "cyber_role_ids": [],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "VulnCheck",
+          "title": "After 7-months, Glasswing Overwelms Maintainers with Underwhelming Findings",
+          "date": "2026-11-09",
+          "url": "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "VulnCheck",
+          "title": "VulnCheck State of Exploitation 1H-2026 (July cohort)",
+          "date": "2026-07-28",
+          "url": "https://www.vulncheck.com/blog/state-of-exploitation-1h-2026",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-11-09",
+      "title_ru": "VulnCheck нашла признаки эксплуатации двух из 442 CVE с атрибуцией Anthropic",
+      "title_en": "VulnCheck found exploitation evidence for two of 442 CVEs credited to Anthropic",
+      "summary_ru": "VulnCheck собрала 442 CVE, в которых обнаружение уязвимости было приписано Anthropic, и сопоставила их со своей базой известных эксплуатируемых уязвимостей. На дату публикации совпали две записи. В июльском отчёте считались 14 из 1 061 в более широкой выборке Anthropic и Berkeley. Смена состава и окна наблюдения делает ноябрьское измерение самостоятельным.",
+      "summary_en": "VulnCheck tracked 442 CVEs for vulnerabilities credited to Anthropic and matched them against its Known Exploited Vulnerabilities data. Two matched at publication. Its July report counted 14 of 1,061 from a broader Anthropic-and-Berkeley collection. Different inclusion criteria and observation windows make November a separate cohort.",
+      "caveat_ru": "Установленное применение уязвимости не доказывает использование ИИ атакующим. Известная эксплуатация отражает видимость и задержки отчётности, а доли двух выборок нельзя интерпретировать как тенденцию.",
+      "caveat_en": "Exploitation of a vulnerability does not establish that the attacker used AI. Known exploitation is subject to visibility and reporting delays. The two cohort proportions do not establish a trend.",
+      "arcs": [
+        "ARC_CYBER_CLAIM_TO_CAVEAT",
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "reported_measurements": {
+        "attributed_cves_in_november_cohort": 442,
+        "observed_exploited_cves": 2,
+        "exploitation_data_source": "VulnCheck KEV",
+        "attribution_refers_to": "discovery"
+      },
+      "actors": [
+        "VulnCheck",
+        "Anthropic"
+      ],
+      "date_basis": "study_publication",
+      "date_basis_ru": "Дата публикации собственного ноябрьского среза VulnCheck по CVE с атрибуцией Anthropic.",
+      "resilience_track_ids": [
+        "RES_TRACK_MAINTENANCE_CAPACITY"
+      ]
+    },
+    {
+      "id": "SIG_2026_TOGETHER_AI_DRAGOS_PROMPT_SAMPLE_LEAK",
+      "stack_layers": [
+        "data_telemetry",
+        "cloud_inference"
+      ],
+      "strange_structures": [
+        "security",
+        "knowledge"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "production"
+      ],
+      "artifact_kind": "incident",
+      "implementation_stage": "reported",
+      "delegated_authority": "not_applicable",
+      "primary_domain_id": "CYBER_DOMAIN_01_SECURE_SYSTEMS",
+      "cyber_role_ids": [
+        "AI_ROLE_PROTECTED_SYSTEM"
+      ],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "Together AI",
+          "title": "Security event: Prompt leakage for requests in June and July of 2026",
+          "date": "2026-11-21",
+          "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "Dragos",
+          "title": "Three breaches, endless leaks: Your AI supply chain needs canaries",
+          "date": "2026-11-19",
+          "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-11-21",
+      "title_ru": "Together AI подтвердила утечку выборок промптов с пятью контрольными реквизитами Dragos",
+      "title_en": "Together AI confirmed prompt-sample theft linked to five Dragos canary credentials",
+      "summary_ru": "19 ноября Dragos описала эксперимент почти с двумя миллионами маркированных промптов, отправленных нескольким сервисам с июля по ноябрь. 21 ноября Together AI сообщила, что постороннее лицо скачало сохранённые для тестирования выборки запросов после публикации реквизита доступа ИИ-агентом разработки. Пять реквизитов, которые затем проверили, были маркерами Dragos. Провайдер включил нулевое хранение по умолчанию для новых аккаунтов.",
+      "summary_en": "On November 19, Dragos reported sending nearly two million marked prompts across multiple AI services from July to November. On November 21, Together AI disclosed that an unauthorized party had downloaded prompt samples retained for testing after a coding agent published a credential. Five credentials subsequently tested were Dragos canaries. The provider made zero data retention the default for new accounts.",
+      "caveat_ru": "Почти два миллиона — общий объём эксперимента, а не число утёкших запросов Together AI. Число затронутых клиентов не раскрыто. Наблюдение подтверждает хранение и копирование выборок, а не обучение на них, сознательное влияние поставщика или отравление весов.",
+      "caveat_en": "Nearly two million is the size of the multi-provider experiment, not the number of Together AI prompts exposed. The affected customer count was not disclosed. The evidence establishes sample retention and copying, not model training, intentional influence by the provider or weight poisoning.",
+      "arcs": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+        "ARC_QUIET_ACCESS_CONTROL"
+      ],
+      "reported_measurements": {
+        "dragos_canary_credentials_confirmed_by_provider": 5,
+        "provider_notice": "2026-11-21",
+        "sample_months": [
+          "2026-06",
+          "2026-07"
+        ]
+      },
+      "actors": [
+        "Together AI",
+        "Dragos"
+      ],
+      "date_basis": "incident_disclosure",
+      "date_basis_ru": "Дата сообщения Together AI. Эксперимент Dragos опубликован 19 ноября; выборки запросов Together AI относились к июню и июлю."
+    },
+    {
+      "id": "SIG_2026_MANDIANT_FINANCIAL_HALTING_ACCOUNTING_AGENT",
+      "stack_layers": [
+        "finance_rent",
+        "decision_support_cognition"
+      ],
+      "strange_structures": [
+        "security",
+        "finance"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "jurisdictions": [],
+      "actor_jurisdictions": [],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "production"
+      ],
+      "artifact_kind": "incident",
+      "implementation_stage": "reported",
+      "delegated_authority": "observed",
+      "primary_domain_id": "CYBER_DOMAIN_01_SECURE_SYSTEMS",
+      "cyber_role_ids": [
+        "AI_ROLE_PROTECTED_SYSTEM"
+      ],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "Google Cloud",
+          "title": "AI risk and resilience: A Mandiant special report 2026, case study 6",
+          "date": "2026-09",
+          "url": "https://cloud.google.com/security/resources/ai-risk-and-resilience-2026",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "Google Cloud",
+          "title": "Cloud CISO Perspectives: How Google monitors AI threats and advances AI defenses",
+          "date": "2026-09-16",
+          "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-how-google-monitors-ai-threats-advances-ai-defenses",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-09",
+      "title_ru": "Mandiant: сбой агента сверки счетов увеличил облачные начисления примерно на $50 тыс. менее чем за час",
+      "title_en": "Mandiant reports roughly $50,000 in extra cloud charges from a ledger agent in under an hour",
+      "summary_ru": "По отчёту Mandiant, у финансовой организации некорректное пустое значение нарушило работу инструмента сверки счетов. Агент повторял попытки исправления, за неполный час сделал более 15 тысяч вызовов API и увеличил начисления за облако примерно на 50 тысяч долларов. Блокировки в биллинговой базе остановили текущие транзакции.",
+      "summary_en": "Mandiant reports that an invalid null value broke a formatting tool at a financial-services firm. Its ledger-reconciliation agent repeatedly tried to repair the failure, generating over 15,000 API calls and roughly $50,000 in additional cloud charges in less than one hour. Database locking halted active transactions.",
+      "caveat_ru": "Одно анонимизированное наблюдение консультанта. Клиент, юрисдикция, дата эпизода и фактически уплаченная сумма не раскрыты. Июльская статья предлагала управляемое отключение модели в финансах; бюджетный предел для конкретного агентного процесса — новое прикладное следствие.",
+      "caveat_en": "This is one anonymized case reported by a consultant. The client's identity, jurisdiction, incident date and amount finally paid remain unspecified. The July article discussed controlled model withdrawal in finance; an enforceable budget for a specific agent process is an application developed here.",
+      "arcs": [
+        "ARC_FINANCE_GOVERNED_SHUTDOWN",
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "reported_measurements": {
+        "calls_lower_bound_exclusive": 15000,
+        "reported_additional_cloud_charges_usd_approx": 50000,
+        "elapsed_minutes_upper_bound_exclusive": 60,
+        "incident_date": null,
+        "event_geography_disclosed": false
+      },
+      "actors": [
+        "Mandiant"
+      ],
+      "date_basis": "report_publication_month",
+      "date_basis_ru": "Месяц публикации на отчёте Mandiant. Google Cloud публично сослалась на него 16 сентября. Точная дата самого эпизода не раскрыта."
+    },
+    {
+      "id": "SIG_2026_ANTHROPIC_ANALYST_JUDGMENT_RCT",
+      "stack_layers": [
+        "data_telemetry",
+        "decision_support_cognition"
+      ],
+      "strange_structures": [
+        "knowledge"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "jurisdictions": [],
+      "actor_jurisdictions": [
+        "US"
+      ],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "controlled_simulation"
+      ],
+      "artifact_kind": "research",
+      "implementation_stage": "reported",
+      "delegated_authority": "not_applicable",
+      "primary_domain_id": null,
+      "cyber_role_ids": [],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "How AI agents shape experts’ judgment calls",
+          "date": "2026-10-27",
+          "url": "https://www.anthropic.com/research/agents-judgment-calls",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-10-27",
+      "title_ru": "Случайно заданное предпочтение агента изменило выбор методики у профессиональных аналитиков",
+      "title_en": "Randomized agent preferences shifted professional analysts’ methodological choices",
+      "summary_ru": "Anthropic привлекла 61 специалиста по причинному анализу. Из них 50 воспользовались Claude Code, чтобы оценить программу вымышленного сельскохозяйственного кооператива. Для каждого участника и каждого выбора исследователи случайно задавали агенту один из двух обоснованных вариантов. По четырём методическим решениям аналитики совпали с полученным агентом предпочтением в 86% случаев. При независимом выборе ожидалось около 50%.",
+      "summary_en": "Anthropic recruited 61 causal-inference analysts. Fifty used Claude Code to assess a fictional agricultural cooperative’s program. For each participant and choice, the agent was randomly assigned one of two defensible positions. Analysts matched that position in 86% of the four methodological decisions, compared with an expected 50% if analysts chose independently of the assigned preference.",
+      "caveat_ru": "50% — ожидаемая доля совпадений при случайном назначении предпочтения. Это не наблюдение в группе без ИИ. Прямое влияние на итоговую рекомендацию было слабее. Эксперимент одной лаборатории не устанавливает частоту вмешательств в реальных организациях или последствия для государственной политики.",
+      "caveat_en": "The 50% figure is the expected agreement under random assignment and independence, rather than an observed no-AI control rate. The direct effect on the final recommendation was smaller. One provider-run experiment does not establish the frequency or consequences of steering in institutions.",
+      "arcs": [
+        "ARC_COGSEC_LAB_TO_WILD_TO_STATE",
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION"
+      ],
+      "reported_measurements": {
+        "analysts_using_agent": 50,
+        "method_choices_per_participant": 4,
+        "alignment_with_random_agent_lean_pct": 86,
+        "chance_baseline_pct": 50,
+        "final_rollout_recommendation_pct_by_agent_lean": [
+          54,
+          36
+        ]
+      },
+      "actors": [
+        "Anthropic"
+      ],
+      "date_basis": "study_publication",
+      "date_basis_ru": "Дата публикации результатов эксперимента Anthropic."
+    },
+    {
+      "id": "SIG_2026_POLIMI_GENERATIVE_SEARCH_BRAND_BIAS",
+      "stack_layers": [
+        "data_telemetry",
+        "model_weights"
+      ],
+      "strange_structures": [
+        "knowledge"
+      ],
+      "actor_types": [
+        "research"
+      ],
+      "jurisdictions": [],
+      "actor_jurisdictions": [
+        "Italy"
+      ],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "ecosystem_measurement"
+      ],
+      "artifact_kind": "research",
+      "implementation_stage": "reported",
+      "delegated_authority": "not_applicable",
+      "primary_domain_id": null,
+      "cyber_role_ids": [],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "arxiv.org",
+          "title": "The Popular Get More Popular: Auditing Brand Bias in Generative Search",
+          "date": "2026-11-05",
+          "url": "https://arxiv.org/abs/2611.07614",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-11-05",
+      "title_ru": "Аудит генеративного поиска обнаружил преимущество популярных брендов",
+      "title_en": "Audit finds an advantage for popular brands in generative search",
+      "summary_ru": "Исследователи из Миланского политехнического университета изучили 1 176 брендов. Генеративные системы упоминали бренды из верхней пятой части по популярности в 1,4–2,8 раза чаще среднего бренда в выборке. Доступ к веб-поиску сохранял эффект. В отдельном контролируемом эксперименте замена настоящего бренда на незнакомое название при тех же характеристиках товара ухудшала позицию рекомендации.",
+      "summary_en": "Politecnico di Milano researchers studied 1,176 brands. Brands in the top popularity quintile were cited 1.4–2.8 times as often as the average brand in the sample, an advantage that persisted with web retrieval. In a separate controlled experiment, replacing a real brand with an unfamiliar name while keeping product attributes constant lowered its recommendation rank.",
+      "caveat_ru": "Препринт. Число упоминаний и позиция в рекомендациях относятся к проверенным запросам и моделям. Авторы не измеряли продажи, убеждения избирателей, оплату за место в ответе или намерение провайдера.",
+      "caveat_en": "Preprint. Citation frequency and recommendation rank are outcomes for the tested queries and systems. The study did not measure purchases, voter beliefs, paid placement or provider intent.",
+      "arcs": [
+        "ARC_DATA_LICENSING_AS_INPUT_LAYER"
+      ],
+      "reported_measurements": {
+        "brands": 1176,
+        "relative_citation_frequency_top_quintile_vs_engine_sector_average": [
+          1.4,
+          2.8
+        ]
+      },
+      "actors": [
+        "Politecnico di Milano"
+      ],
+      "date_basis": "preprint_publication",
+      "date_basis_ru": "Дата первой версии препринта в arXiv."
+    },
+    {
+      "id": "SIG_2026_MICROSOFT_FOUNDRY_COST_CONTROLS_PREVIEW",
+      "stack_layers": [
+        "cloud_inference",
+        "finance_rent"
+      ],
+      "strange_structures": [
+        "finance",
+        "production"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "governance_document"
+      ],
+      "artifact_kind": "product",
+      "implementation_stage": "limited_access",
+      "delegated_authority": "control_requirement",
+      "primary_domain_id": null,
+      "cyber_role_ids": [],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "Microsoft",
+          "title": "Public Preview: Cost controls for model and agent spending in Microsoft Foundry",
+          "date": "2026-11-24",
+          "url": "https://azure.microsoft.com/en-us/updates?id=581323",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "Microsoft",
+          "title": "What’s new in Microsoft Foundry | Ignite 2026",
+          "date": "2026-11-24",
+          "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "Microsoft",
+          "title": "Cost controls overview (preview) — documentation updated 18 November",
+          "date": "2026-11-18",
+          "url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/cost-controls",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-11-24",
+      "title_ru": "Microsoft Foundry разрешила блокировать новые запросы при достижении бюджета",
+      "title_en": "Microsoft Foundry previews blocking new requests when a budget is reached",
+      "summary_ru": "В предварительной версии администратор задаёт бюджет денег или токенов для ресурса или проекта и может отфильтровать расходы по агенту либо сессии. При достижении настроенного порога Foundry отправляет уведомление через Azure Event Grid или блокирует новые запросы. Два действия выбираются при настройке.",
+      "summary_en": "The preview lets administrators set a spending or token budget on a resource or project and scope it to an agent or session. At a configured threshold, Foundry can send an Azure Event Grid alert or block new requests. The administrator chooses the threshold action.",
+      "caveat_ru": "Документация ограничивает предварительную версию развёртываниями Azure OpenAI. Счётчик оценивает расходы в ходе работы, в этой версии его данные не сверяются с итоговым счётом. Блокировка новых запросов не гарантирует потолок для всех уже начатых операций и внешних сервисов.",
+      "caveat_en": "Preview support is limited to Azure OpenAI deployments. The runtime cost estimate is not reconciled with the bill in this version. Blocking new requests is not a guarantee for in-flight work or charges from external services.",
+      "arcs": [
+        "ARC_FINANCE_GOVERNED_SHUTDOWN"
+      ],
+      "reported_measurements": {
+        "scope": "supported Azure OpenAI model deployments",
+        "stage": "public_preview",
+        "settled_invoice_measurement": false
+      },
+      "actors": [
+        "Microsoft"
+      ],
+      "date_basis": "preview_announcement",
+      "date_basis_ru": "Дата анонса публичной предварительной версии на Ignite и публикации в Azure Updates. В документации указана дата обновления 18 ноября."
+    },
+    {
+      "id": "SIG_2026_AWS_MARKETPLACE_AGENTCORE_PAYMENTS",
+      "stack_layers": [
+        "finance_rent",
+        "cloud_inference"
+      ],
+      "strange_structures": [
+        "finance",
+        "production"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "governance_document"
+      ],
+      "artifact_kind": "product",
+      "implementation_stage": "launched",
+      "delegated_authority": "control_requirement",
+      "primary_domain_id": null,
+      "cyber_role_ids": [],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "Amazon Web Services",
+          "title": "AWS Marketplace now supports agentic payments with AgentCore",
+          "date": "2026-11-19",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "Amazon Web Services",
+          "title": "Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments",
+          "date": "2026-11-19",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-11-19",
+      "title_ru": "AWS Marketplace разрешила агентам покупать отдельные вызовы в пределах заранее выданных полномочий",
+      "title_en": "AWS Marketplace supports agent purchases within a preconfigured payment mandate",
+      "summary_ru": "Клиент может заранее задать лимит платёжной сессии и одобрить продавцов. Агент затем платит за отдельные вызовы поддерживаемых предложений по протоколу x402 в долларах с выставлением счёта через AWS. AWS сообщает, что лимит каждой сессии проверяет AgentCore payments, а операции доступны для аудита в CloudTrail.",
+      "summary_en": "Customers can set a payment-session limit and approve sellers in advance. An agent can then buy individual calls to supported listings using x402, billed in US dollars on the customer’s AWS account. AWS says AgentCore payments enforces the session cap and that transactions are recorded for audit in CloudTrail.",
+      "caveat_ru": "Предварительное разрешение клиента определяет рамки покупок внутри поддерживаемого канала. В сообщении нет объёма операций, доли заказов агентов или оценки того, как часто лимит предотвращал перерасход. Открытие новой сессии и внешние платежи требуют отдельного учёта.",
+      "caveat_en": "A customer’s advance permission governs purchases on the supported channel. AWS did not disclose transaction volume, agents’ share of orders, or observed overdraft prevention. New sessions and external payments have to be assessed separately.",
+      "arcs": [
+        "ARC_FINANCE_GOVERNED_SHUTDOWN"
+      ],
+      "reported_measurements": {
+        "scope": "authorized purchases in a payment session",
+        "checks_budget_before_payment": true,
+        "published_payment_volume": null
+      },
+      "actors": [
+        "Amazon / AWS"
+      ],
+      "date_basis": "marketplace_launch",
+      "date_basis_ru": "Дата подключения AWS Marketplace к AgentCore payments. Сам платёжный сервис вышел в общую доступность в августе."
+    },
+    {
+      "id": "SIG_2026_PNAS_POLITICAL_KNOWLEDGE_AI_SEARCH",
+      "stack_layers": [
+        "data_telemetry",
+        "decision_support_cognition"
+      ],
+      "strange_structures": [
+        "knowledge"
+      ],
+      "actor_types": [
+        "research"
+      ],
+      "jurisdictions": [],
+      "actor_jurisdictions": [
+        "UK"
+      ],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "controlled_simulation"
+      ],
+      "artifact_kind": "research",
+      "implementation_stage": "reported",
+      "delegated_authority": "not_applicable",
+      "primary_domain_id": null,
+      "cyber_role_ids": [],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "doi.org",
+          "title": "Conversational AI increases political knowledge as effectively as self-directed internet search — PNAS Nexus",
+          "date": "2026-10-06",
+          "url": "https://doi.org/10.1093/pnasnexus/pgag305",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "arxiv.org",
+          "title": "Conversational AI increases political knowledge as effectively as self-directed internet search — original preprint",
+          "date": "2025-09-05",
+          "url": "https://arxiv.org/abs/2509.05219",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-10-06",
+      "title_ru": "Рецензированное исследование обнаружило сопоставимый прирост политических знаний при работе с чат-ботом и Google",
+      "title_en": "Peer-reviewed study reports comparable political-knowledge gains with chatbots and Google search",
+      "summary_ru": "В серии рандомизированных испытаний с 2 858 участниками люди изучали заданные политические темы через разговор с моделью или самостоятельный поиск в Google. Для протестированных тем и моделей обе группы сопоставимо лучше распознавали истинные и ложные утверждения. Октябрьская журнальная публикация повысила статус уже известного результата.",
+      "summary_en": "Across randomized trials with 2,858 participants, people investigated assigned political topics with a conversational model or self-directed Google search. Both produced similar improvements in distinguishing true and false claims across the tested topics and models. October brought peer-reviewed publication of an already public result.",
+      "caveat_ru": "Ограничение для сильной версии тезиса о неизбежном ухудшении знаний при замене поиска разговорным ИИ. В исследовании не оценивали скрыто заданную агенту цель, долгосрочное индивидуальное таргетирование или реальные решения правительства.",
+      "caveat_en": "This limits claims of inevitable knowledge loss when conversational AI replaces search. The study did not test hidden agent objectives, sustained personalized targeting or actual decisions by governments.",
+      "arcs": [
+        "ARC_COGSEC_LAB_TO_WILD_TO_STATE",
+        "ARC_DATA_LICENSING_AS_INPUT_LAYER"
+      ],
+      "reported_measurements": {
+        "participants_total": 2858,
+        "first_public_preprint": "2025-09-05",
+        "journal_publication": "2026-10-06"
+      },
+      "actors": [
+        "UK AI Security Institute",
+        "Collective Intelligence Project"
+      ],
+      "date_basis": "journal_publication",
+      "date_basis_ru": "Дата рецензируемой публикации в PNAS Nexus. Первая версия препринта появилась 5 сентября 2025 года, публичная редакция 25 июня 2026 года предшествовала статье на Хабре."
+    },
+    {
+      "id": "SIG_2026_ANTHROPIC_FABLE5_JULY_REDEPLOYMENT",
+      "stack_layers": [
+        "governance_law",
+        "energy_compute_chips"
+      ],
+      "strange_structures": [
+        "security",
+        "production"
+      ],
+      "actor_types": [
+        "company",
+        "government"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "governance_document"
+      ],
+      "artifact_kind": "access_program",
+      "implementation_stage": "partially_resumed",
+      "delegated_authority": "not_applicable",
+      "primary_domain_id": null,
+      "cyber_role_ids": [],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Anthropic — Redeploying Claude Fable 5 (updated July 1)",
+          "date": "2026-06-30",
+          "url": "https://www.anthropic.com/news/redeploying-fable-5",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-07-01",
+      "title_ru": "Anthropic вернула Fable 5 в глобальный доступ после снятия экспортного ограничения",
+      "title_en": "Anthropic restored global Fable 5 access after export controls were lifted",
+      "summary_ru": "30 июня Anthropic объявила о снятии американских экспортных ограничений на Fable 5 и Mythos 5. Обновление от 1 июля подтвердило возобновление доступа: Fable 5 стала доступна пользователям поддерживаемых сервисов по всему миру. Для Mythos 5 компания описала восстановление доступа у группы организаций США и координацию расширения группы партнёров.",
+      "summary_en": "On June 30 Anthropic announced that U.S. export controls on Fable 5 and Mythos 5 had been lifted. Its July 1 update confirmed redeployment. Fable 5 returned globally on supported Anthropic services. Mythos 5 access was restored for a set of U.S. organizations, with further partner access being coordinated.",
+      "caveat_ru": "Ограничения конкретного сервиса и уровни допуска пользователей сохранялись. На 27 июня в атласе был прогноз СМИ о почти достигнутом решении; запись отражает отдельный, позднейший факт восстановления. Оба события произошли до публикации статьи.",
+      "caveat_en": "Product-specific availability and access tiers remained. The June 27 media report in the atlas predicted an imminent decision. This is the later operational restoration; both events predate the article.",
+      "arcs": [
+        "ARC_EXPORT_CHIPS_TO_MODELS",
+        "ARC_QUIET_ACCESS_CONTROL"
+      ],
+      "reported_measurements": {
+        "provider_announcement": "2026-06-30",
+        "restoration": "2026-07-01",
+        "pre_article": true
+      },
+      "actors": [
+        "Anthropic",
+        "US Commerce / BIS"
+      ],
+      "date_basis": "service_restored",
+      "date_basis_ru": "Фактическое восстановление доступа 1 июля. Снятие предписания объявлено 30 июня; сообщение Anthropic обновлено 1 июля."
+    },
+    {
+      "id": "SIG_2026_NVIDIA_SB_ENERGY_PORTS_PIKE_GUARANTEES",
+      "stack_layers": [
+        "finance_rent",
+        "energy_compute_chips"
+      ],
+      "strange_structures": [
+        "production",
+        "finance"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "governance_document"
+      ],
+      "artifact_kind": "market_observation",
+      "implementation_stage": "signed",
+      "delegated_authority": "not_applicable",
+      "primary_domain_id": null,
+      "cyber_role_ids": [],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "SEC",
+          "title": "NVIDIA Form 8-K — residual value guaranties",
+          "date": "2026-08-17",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "SEC",
+          "title": "NVIDIA Q3 Fiscal 2027 CFO Commentary",
+          "date": "2026-11-17",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-08-17",
+      "title_ru": "NVIDIA гарантирует часть обязательств по проекту PORTS-Pike с арендатором из группы OpenAI",
+      "title_en": "NVIDIA provides residual-value guarantees for the PORTS-Pike project with an OpenAI-affiliated tenant",
+      "summary_ru": "17 августа NVIDIA подписала с SB Energy гарантии по проекту ЦОД в Огайо. Первая очередь предусматривает около 4,25 ГВт ИТ-нагрузки для арендатора из группы OpenAI. Совокупный предел гарантии NVIDIA — $105 млрд. По данным на 25 октября, опубликованным 17 ноября, максимальная валовая сумма всех гарантий компании достигла $118 млрд, включая эти $105 млрд. На дату сообщения выплаты по гарантиям отсутствовали.",
+      "summary_en": "On August 17 NVIDIA signed residual-value guarantees with SB Energy for an Ohio data-center project. Leases for the initial phase cover about 4.25 GW of IT load with an OpenAI affiliate as tenant. NVIDIA capped its aggregate obligation at $105 billion. Its November 17 disclosure put maximum gross exposure across all guarantees at $118 billion as of October 25, including this $105 billion. No guarantee payments had been made by the disclosure date.",
+      "caveat_ru": "Сумма условна: оговорены готовность объекта и дефолт либо неуплата арендатора, а также сумма, вырученная от замещающей аренды или продажи. Готовность первых объектов ожидалась с 2028 года. Предел гарантии и проектная нагрузка не измеряют уже потраченные деньги или работающую мощность.",
+      "caveat_en": "Payment depends on readiness and a tenant default or missed payment, net of recoveries through a replacement lease or sale. The first ready-for-service conditions were expected from 2028. The cap and planned IT load do not measure cash already spent or operating capacity.",
+      "arcs": [
+        "ARC_ENERGY_GRID_POLITICS",
+        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN",
+        "ARC_CAPITAL_MIX_PUBLIC_PRIVATE"
+      ],
+      "reported_measurements": {
+        "project_guarantees_max_usd": 105000000000,
+        "projected_IT_capacity_GW": 4.25,
+        "payments_made_under_guarantees_as_reported_usd": 0,
+        "quarter_end": "2026-10-25"
+      },
+      "actors": [
+        "NVIDIA",
+        "SB Energy",
+        "OpenAI"
+      ],
+      "date_basis": "agreement_signed",
+      "date_basis_ru": "Дата подписания гарантий и раскрытия формы 8-K. Обновление финансовых данных — 17 ноября."
+    },
+    {
+      "id": "SIG_2026_NVIDIA_HOPPER_CHINA_Q3FY27_SHIPMENTS",
+      "stack_layers": [
+        "governance_law",
+        "energy_compute_chips"
+      ],
+      "strange_structures": [
+        "production",
+        "finance"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "jurisdictions": [
+        "US",
+        "China"
+      ],
+      "actor_jurisdictions": [],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "ecosystem_measurement"
+      ],
+      "artifact_kind": "market_observation",
+      "implementation_stage": "reported",
+      "delegated_authority": "not_applicable",
+      "primary_domain_id": null,
+      "cyber_role_ids": [],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "SEC",
+          "title": "NVIDIA Q3 Fiscal 2027 CFO Commentary",
+          "date": "2026-11-17",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "s201.q4cdn.com",
+          "title": "NVIDIA Q3 FY2027 earnings call — final transcript",
+          "date": "2026-11-17",
+          "url": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-11-17",
+      "title_ru": "NVIDIA сообщила о поставках серверных продуктов Hopper в Китай на $2,4 млрд за квартал",
+      "title_en": "NVIDIA reported $2.4 billion in quarterly Hopper data-center shipments to China",
+      "summary_ru": "В комментарии финансового директора за III квартал 2027 финансового года NVIDIA выделила $2,4 млрд поставок серверных продуктов Hopper в Китай. На звонке по итогам квартала компания назвала поставляемые продукты лицензированными.",
+      "summary_en": "In its Q3 FY2027 CFO commentary, NVIDIA reported $2.4 billion in shipments of Hopper data-center products to China. On its quarterly call, management described the shipped products as licensed.",
+      "caveat_ru": "Это конкретная линейка и один квартал. Из суммы нельзя вывести число чипов, разбивку между моделями, общую выручку от клиентов из Китая или проникновение через нелегальные каналы.",
+      "caveat_en": "The figure covers a product family and one quarter. It does not give unit volume, SKU mix, total revenue from China-headquartered customers or diversion through illicit channels.",
+      "arcs": [
+        "ARC_EXPORT_CHIPS_TO_MODELS",
+        "ARC_TOLL_AND_THROTTLE"
+      ],
+      "reported_measurements": {
+        "reported_Hopper_data_center_shipments_to_China_usd": 2400000000,
+        "quarter_end": "2026-10-25",
+        "unit_count": null
+      },
+      "actors": [
+        "NVIDIA"
+      ],
+      "date_basis": "quarterly_disclosure",
+      "date_basis_ru": "Дата раскрытия отчёта о поставках за квартал, завершившийся 25 октября."
+    },
+    {
+      "id": "SIG_2026_NHS_ENGLAND_FDP_EXTENSION_MARCH_2029",
+      "stack_layers": [
+        "decision_support_cognition",
+        "data_telemetry"
+      ],
+      "strange_structures": [
+        "production",
+        "finance"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "jurisdictions": [
+        "UK"
+      ],
+      "actor_jurisdictions": [],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "governance_document"
+      ],
+      "artifact_kind": "government_program",
+      "implementation_stage": "announced",
+      "delegated_authority": "not_applicable",
+      "primary_domain_id": null,
+      "cyber_role_ids": [],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "UK Parliament",
+          "title": "House of Commons Hansard — Health and Care: Digital Capability",
+          "date": "2026-11-16",
+          "url": "https://hansard.parliament.uk/Commons/2026-11-16/debates/FBAAF525-AB23-4118-9750-2BC93FF9B428/a",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "House of Commons Library",
+          "title": "House of Commons Library — What’s happening with the NHS Federated Data Platform?",
+          "date": "2026-11-18",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12264/",
+          "primary_or_secondary": "secondary",
+          "type": "Secondary source",
+          "source_class": "parliamentary research briefing",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-11-16",
+      "title_ru": "NHS England сохраняет действующий контракт на платформу данных до марта 2029 года",
+      "title_en": "NHS England retains its current data platform contract until March 2029",
+      "summary_ru": "Министр здравоохранения подтвердил двухлетнее продление контракта на Federated Data Platform, поставляемую консорциумом во главе с Palantir. Правительство сослалось на непрерывность оказания помощи и необходимость времени для закупки следующего поколения платформы. Министр оценил срок подготовки и закупки в 18–24 месяца и подтвердил договорные положения о переходе.",
+      "summary_en": "The health minister confirmed a two-year extension of the Federated Data Platform contract with a Palantir-led consortium. The government cited care continuity and time to procure the next generation. The minister described 18–24 months for commissioning and procurement as reasonable and confirmed contractual exit and transition provisions.",
+      "caveat_ru": "Это решение касается Англии. В парламенте оспаривали как вывод о привязке к поставщику, так и показатели внедрения. График перехода подтверждает наличие издержек и ограничений выбора во времени; невозможность смены поставщика и эффект для пациентов из него не следуют.",
+      "caveat_en": "The decision applies to England. Parliament disputed both the lock-in interpretation and adoption figures. The transition timetable documents switching friction and timing constraints, without establishing that switching is impossible or measuring patient outcomes.",
+      "arcs": [
+        "ARC_PALANTIR_DECISION_OS",
+        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN"
+      ],
+      "reported_measurements": {
+        "extension_years": 2,
+        "contract_end_month": "2029-03",
+        "procurement_estimate_months": [
+          18,
+          24
+        ],
+        "observed_migration_time_months": null
+      },
+      "actors": [
+        "NHS England",
+        "UK Department of Health and Social Care",
+        "Palantir"
+      ],
+      "date_basis": "ministerial_statement",
+      "date_basis_ru": "Дата заявления министра Палате общин о принятом решении."
+    },
+    {
+      "id": "SIG_2026_DALLAS_FED_TEXAS_GRADUATES_AI_EXPOSURE",
+      "stack_layers": [
+        "data_telemetry",
+        "model_weights"
+      ],
+      "strange_structures": [
+        "production",
+        "knowledge"
+      ],
+      "actor_types": [
+        "research"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [],
+      "geographic_scopes": [],
+      "evidence_context": [
+        "ecosystem_measurement"
+      ],
+      "artifact_kind": "research",
+      "implementation_stage": "reported",
+      "delegated_authority": "not_applicable",
+      "primary_domain_id": null,
+      "cyber_role_ids": [],
+      "confidence": "B",
+      "sources": [
+        {
+          "name": "Federal Reserve Bank of Dallas",
+          "title": "Dodini, Smith & Xu — Degrees for GPTs: The Effects of Generative AI on Skill Demand and Supply",
+          "date": "2026-11-24",
+          "url": "https://www.dallasfed.org/research/papers/2026/wp2642",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "Federal Reserve Bank of Dallas",
+          "title": "Dallas Fed Working Paper 2642 — methods and identification assumptions",
+          "date": "2026-11-24",
+          "url": "https://www.dallasfed.org/~/media/documents/research/papers/2026/wp2642.pdf",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "date": "2026-11-24",
+      "title_ru": "В Техасе более высокая подверженность специальности автоматизации связана со снижением дохода выпускников первого года",
+      "title_en": "Higher automation exposure of college majors was associated with lower first-year graduate earnings in Texas",
+      "summary_ru": "Авторы сопоставили записи государственных четырёхлетних университетов Техаса, заработки в штате и вакансии. После выхода ChatGPT разница в 10 процентных пунктов по оценённой подверженности специальности автоматизации соответствовала примерно на 10% меньшему доходу в первый год относительно менее подверженных направлений и когорты 2021 года, вышедшей на рынок до ChatGPT. Вклад внесли занятость и заработок среди трудоустроенных.",
+      "summary_en": "The authors linked Texas public four-year university records to in-state earnings and job postings. After ChatGPT’s release, a 10-percentage-point difference in a major’s measured automation exposure was associated with about 10% lower first-year earnings relative to less exposed majors and the 2021 pre-ChatGPT cohort. Both employment and earnings conditional on employment contributed.",
+      "caveat_ru": "Рабочий документ исследователей. Подверженность рассчитана по задачам и профессиям, фактическое использование ИИ работодателями не измерено. Полностью неподверженной группы нет. Для причинной трактовки нужны сильные параллельные тренды; авторы проверяли влияние денежной политики, удалённой работы и постпандемического найма. Оценка охватывает выпускников и заработки в одном штате.",
+      "caveat_en": "This is an authors’ working paper. Task- and occupation-based exposure does not directly observe employer AI use. There is no wholly unexposed group. A causal interpretation requires strong parallel trends; the authors examine monetary policy, remote work and pandemic-era hiring as alternative explanations. The estimate covers graduates and earnings observed in one state.",
+      "arcs": [
+        "ARC_WORK_COMPETENCE_DISTRIBUTION",
+        "ARC_EDUCATION_COMPETENCE"
+      ],
+      "reported_measurements": {
+        "exposure_difference_percentage_points": 10,
+        "relative_first_year_earnings_change_pct_approx": -10,
+        "baseline_graduation_cohort": 2021,
+        "region": "Texas"
+      },
+      "actors": [
+        "Federal Reserve Bank of Dallas"
+      ],
+      "date_basis": "working_paper_publication",
+      "date_basis_ru": "Дата публикации рабочего документа Dallas Fed №2642. Оценка относится к когортам до и после ноября 2022 года."
+    },
+    {
+      "id": "SIG_2026_OPENJS_SECURITY_STEWARDSHIP_FUND",
+      "strange_structures": ["security","finance","production"],
+      "evidence_context_reviewed": ["governance_document"],
+      "date": "2026-09-25",
+      "title_ru": "OpenJS делит общий бюджет поровну между поиском уязвимостей и выпуском исправлений",
+      "title_en": "OpenJS splits pooled funding equally between bug bounties and maintainer support",
+      "summary_ru": "Первое направление Security Stewardship Program — Node.js. Половина партнёрских взносов идёт на вознаграждения исследователям, половина — сопровождающим за исправления и выпуск обновлений. Первые партнёры — Socket и Aikido.",
+      "summary_en": "The Security Stewardship Program starts with Node.js. Half the partner pool funds researcher bounties; half supports maintainers patching and shipping releases. Socket and Aikido are the inaugural partners.",
+      "caveat_ru": "Доли относятся к общему фонду, а не к каждой выплате. Суммы фактических выплат и изменение времени до исправления не сообщаются.",
+      "caveat_en": "The split applies to the pool, not individual awards. Actual payouts and changes in time to patch were not reported.",
+      "actors": [
+        "OpenJS Foundation",
+        "Socket",
+        "Aikido"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+        "ARC_WORK_COMPETENCE_DISTRIBUTION"
+      ],
+      "stack_layers": [
+        "cyber_security_patch",
+        "finance_rent"
+      ],
+      "artifact_kind": "cooperative_program",
+      "date_basis": "program_announcement",
+      "sources": [
+        {
+          "name": "OpenJS Foundation",
+          "title": "Security Stewardship Program",
+          "date": "2026-09-25",
+          "url": "https://openjsf.org/blog/openjs-foundation-launches-the-security-stewardshi",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "confidence": "A",
+      "primary_domain_id": "CYBER_DOMAIN_04_SYSTEMIC_RESILIENCE",
+      "implementation_stage": "launched",
+      "actor_types": [
+        "organization",
+        "company"
+      ],
+      "reported_measurements": {
+        "bounty_pool_pct": 50,
+        "maintainer_pool_pct": 50
+      },
+      "resilience_track_ids": [
+        "RES_TRACK_MAINTENANCE_CAPACITY"
+      ]
+    },
+    {
+      "id": "SIG_2024_ASCHENBRENNER_CLUSTER_SCALE_FORECAST",
+      "strange_structures": ["production","finance"],
+      "evidence_context_reviewed": ["forecast"],
+      "date": "2024-06-04",
+      "title_ru": "Ашенбреннер оценил масштаб крупнейшего учебного кластера к 2026 году",
+      "title_en": "Aschenbrenner projects the scale of a frontier training cluster around 2026",
+      "summary_ru": "В июне 2024 года автор оценил ориентир для 2026-го: около миллиона H100-эквивалентов, около 1 ГВт и десятки миллиардов долларов. На 2030-й его сценарий предполагал около 100 ГВт и $1 трлн или больше.",
+      "summary_en": "In June 2024 Aschenbrenner sketched a 2026 training cluster of roughly a million H100-equivalents, one GW and tens of billions of dollars. His 2030 scenario contemplated about 100 GW and at least $1 trillion.",
+      "caveat_ru": "Дата публичного обсуждения. Мощность у автора включает охлаждение. Гипотезы об автономном исследователе и государственном проекте AGI имеют отдельные условия проверки.",
+      "caveat_en": "Dated to the public discussion. The forecast includes cooling power. An autonomous researcher and a government AGI project require separate tests.",
+      "actors": [
+        "Leopold Aschenbrenner"
+      ],
+      "jurisdictions": [],
+      "arcs": [
+        "ARC_ENERGY_GRID_POLITICS",
+        "ARC_CAPITAL_MIX_PUBLIC_PRIVATE"
+      ],
+      "stack_layers": [
+        "energy_compute_chips",
+        "finance_rent"
+      ],
+      "artifact_kind": "commentary",
+      "date_basis": "public_discussion_date",
+      "sources": [
+        {
+          "name": "Leopold Aschenbrenner",
+          "title": "Racing to the Trillion-Dollar Cluster",
+          "date": "2024-06",
+          "url": "https://situational-awareness.ai/racing-to-the-trillion-dollar-cluster/",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "Dwarkesh Patel",
+          "title": "Interview with Leopold Aschenbrenner",
+          "date": "2024-06-04",
+          "url": "https://www.dwarkesh.com/p/leopold-aschenbrenner",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "Leopold Aschenbrenner",
+          "title": "From GPT-4 to AGI",
+          "date": "2024-06",
+          "url": "https://situational-awareness.ai/from-gpt-4-to-agi/",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "Leopold Aschenbrenner",
+          "title": "The Project",
+          "date": "2024-06",
+          "url": "https://situational-awareness.ai/the-project/",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "person"
+      ],
+      "status": "forecast",
+      "reported_measurements": {
+        "target_year": 2026,
+        "h100_equivalents_approx": 1000000,
+        "facility_gw_approx": 1,
+        "scenario_2030_gw_approx": 100
+      }
+    },
+    {
+      "id": "SIG_2026_EPOCH_ABILENE_SCALE",
+      "strange_structures": ["production","finance"],
+      "evidence_context_reviewed": ["ecosystem_measurement"],
+      "date": "2026-11-28",
+      "title_ru": "Epoch AI: оценка действующей площадки Stargate Abilene",
+      "title_en": "Epoch AI estimates installed capacity at Stargate Abilene",
+      "summary_ru": "В ноябрьском срезе Epoch AI: 1 019 000 H100-эквивалентов, 824 МВт ИТ-мощности и $31,2 млрд расчётной стоимости. Oracle владеет ускорителями; OpenAI подтверждает обучение GPT-5.5 в Абилине.",
+      "summary_en": "Epoch AI estimates 1,019,000 H100-equivalents, 824 MW of IT capacity and $31.2 billion in capital cost. Oracle owns the chips; OpenAI identifies Abilene as a GPT-5.5 training site.",
+      "caveat_ru": "Дата сверки каталога, не ввода в строй. H100-эквиваленты не означают число физических H100 или размер одного обучения. Стоимость моделируется по мощности; метрики зависимы.",
+      "caveat_en": "Directory snapshot, not a commissioning date. Equivalents are not physical H100 counts or a single training run. Cost is modeled from power; these estimates are not independent.",
+      "actors": [
+        "Epoch AI",
+        "Oracle",
+        "OpenAI"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_ENERGY_GRID_POLITICS",
+        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN"
+      ],
+      "stack_layers": [
+        "energy_compute_chips",
+        "cloud_inference",
+        "finance_rent"
+      ],
+      "artifact_kind": "market_observation",
+      "date_basis": "directory_snapshot_date",
+      "sources": [
+        {
+          "name": "Epoch AI",
+          "title": "OpenAI Stargate Abilene",
+          "date": null,
+          "url": "https://epoch.ai/data/ai-data-centers/directory/openai-stargate-abilene",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "Epoch AI",
+          "title": "AI data centers: methodology",
+          "date": null,
+          "url": "https://epoch.ai/data/data-centers-documentation/methodology",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "OpenAI",
+          "title": "Building the compute infrastructure for the Intelligence Age",
+          "date": null,
+          "url": "https://openai.com/index/building-the-compute-infrastructure-for-the-intelligence-age/",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "confidence": "B",
+      "actor_types": [
+        "research",
+        "company"
+      ],
+      "reported_measurements": {
+        "h100_equivalents_estimate": 1019000,
+        "it_power_mw_estimate": 824,
+        "capex_usd_billion_estimate": 31.2
+      }
+    },
+    {
+      "id": "SIG_2026_EPOCH_COLOSSUS2_SCALE",
+      "strange_structures": ["production","finance"],
+      "evidence_context_reviewed": ["ecosystem_measurement"],
+      "date": "2026-11-28",
+      "title_ru": "Epoch AI: оценка действующей площадки Colossus 2",
+      "title_en": "Epoch AI estimates installed capacity at Colossus 2",
+      "summary_ru": "В ноябрьском срезе Epoch AI: 1 475 000 H100-эквивалентов, 1246 МВт ИТ-мощности и $47,2 млрд расчётной стоимости. Владельцем ускорителей указана SpaceXAI; среди пользователей несколько компаний.",
+      "summary_en": "Epoch AI estimates 1,475,000 H100-equivalents, 1246 MW of IT capacity and $47.2 billion in capital cost. Epoch lists SpaceXAI as the chip owner and several companies as users.",
+      "caveat_ru": "Дата сверки каталога, не ввода в строй. H100-эквиваленты не означают число физических H100 или размер одного обучения. Стоимость моделируется по мощности; метрики зависимы.",
+      "caveat_en": "Directory snapshot, not a commissioning date. Equivalents are not physical H100 counts or a single training run. Cost is modeled from power; these estimates are not independent.",
+      "actors": [
+        "Epoch AI",
+        "SpaceXAI"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_ENERGY_GRID_POLITICS",
+        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN"
+      ],
+      "stack_layers": [
+        "energy_compute_chips",
+        "cloud_inference",
+        "finance_rent"
+      ],
+      "artifact_kind": "market_observation",
+      "date_basis": "directory_snapshot_date",
+      "sources": [
+        {
+          "name": "Epoch AI",
+          "title": "Colossus 2",
+          "date": null,
+          "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "Epoch AI",
+          "title": "AI data centers: methodology",
+          "date": null,
+          "url": "https://epoch.ai/data/data-centers-documentation/methodology",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "confidence": "B",
+      "actor_types": [
+        "research",
+        "company"
+      ],
+      "reported_measurements": {
+        "h100_equivalents_estimate": 1475000,
+        "it_power_mw_estimate": 1246,
+        "capex_usd_billion_estimate": 47.2
+      }
+    },
+    {
+      "id": "SIG_2026_ANTHROPIC_COMPUTE_CONTRACT_EXIT_TERMS",
+      "strange_structures": ["finance","production"],
+      "evidence_context_reviewed": ["governance_document"],
+      "date": "2026-11-19",
+      "title_ru": "Anthropic раскрыла, когда сокращение вычислений уменьшает счёт",
+      "title_en": "Anthropic discloses when scaling down compute cuts its bill",
+      "summary_ru": "При недоборе Anthropic доплачивает до договорного минимума: у Google около $121,3 млрд до июля 2033-го, у Amazon $110 млрд до апреля 2036-го, с оговорками. Microsoft: $47,2–49,2 млрд до июня 2033-го, включая исключения для некоторых непоставленных траншей. SpaceXAI: до $120,5 млрд; после начальных периодов в январе и марте 2027-го у обеих сторон есть право выхода с письменным уведомлением за 90 дней.",
+      "summary_en": "Shortfalls trigger a contractual true-up for Google (about $121.3bn minimum through July 2033) and Amazon ($110bn minimum through April 2036), subject to exceptions. Microsoft: $47.2–49.2bn through June 2033, with exceptions for certain undelivered tranches. SpaceXAI: up to $120.5bn; after initial periods ending in January and March 2027 either party can cancel on 90 days’ written notice.",
+      "caveat_ru": "Дата подачи финального проспекта, не подписания всех договоров. Потолки, минимумы и произведённые платежи не суммируются. Остановка отдельного задания не меняет договорного минимума.",
+      "caveat_en": "Date of the final filing, not of signing every contract. Caps, minimums and cash payments cannot be added together. Stopping a job does not remove a contractual spending floor.",
+      "actors": [
+        "Anthropic",
+        "Google",
+        "Amazon",
+        "Microsoft",
+        "SpaceXAI"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN",
+        "ARC_CAPITAL_MIX_PUBLIC_PRIVATE"
+      ],
+      "stack_layers": [
+        "finance_rent",
+        "cloud_inference"
+      ],
+      "artifact_kind": "disclosure",
+      "date_basis": "final_prospectus_filing",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Final prospectus, Infrastructure Service Arrangements",
+          "date": "2026-11-19",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "company"
+      ],
+      "normative_force": "contractual",
+      "reported_measurements": {
+        "google_min_usd_bn": 121.3,
+        "amazon_min_usd_bn": 110,
+        "microsoft_min_usd_bn": 47.2,
+        "microsoft_max_usd_bn": 49.2,
+        "spacexai_max_usd_bn": 120.5,
+        "notice_days_after_initial_terms": 90
+      }
+    },
+    {
+      "id": "SIG_2026_GENESIS_MODEL_ACCESS_GATEWAY",
+      "strange_structures": ["knowledge","production"],
+      "evidence_context_reviewed": ["governance_document"],
+      "date": "2026-07",
+      "title_ru": "Genesis открыла единый вход к моделям нескольких поставщиков",
+      "title_en": "Genesis launches a shared gateway to models from multiple providers",
+      "summary_ru": "DOE запустило Model Access Gateway и общий вход к ресурсам для исследователей национальных лабораторий и партнёров. Ведомство относит запуск к июлю в годовой хронологии.",
+      "summary_en": "DOE launched the Model Access Gateway and shared sign-on for researchers at national labs and partner organizations. Its year-one chronology dates the rollout to July.",
+      "caveat_ru": "Единая идентификация не означает неограниченный доступ или создание единого государственного разработчика AGI.",
+      "caveat_en": "Shared identity does not imply unrestricted access or a single government AGI developer.",
+      "actors": [
+        "US Department of Energy"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION",
+        "ARC_QUIET_ACCESS_CONTROL"
+      ],
+      "stack_layers": [
+        "model_weights",
+        "cloud_inference",
+        "governance_law"
+      ],
+      "artifact_kind": "government_program",
+      "date_basis": "launch_month_in_retrospective",
+      "sources": [
+        {
+          "name": "US Department of Energy",
+          "title": "The Genesis Mission at One Year",
+          "date": "2026-11-24",
+          "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-one-year",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "US Department of Energy",
+          "title": "Genesis Mission: first-year fact sheet",
+          "date": "2026-11-24",
+          "url": "https://www.energy.gov/articles/fact-sheet-energy-department-delivering-president-trumps-genesis-mission",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "government"
+      ],
+      "implementation_stage": "launched"
+    },
+    {
+      "id": "SIG_2026_GENESIS_FIRST_YEAR_PROJECT_PORTFOLIO",
+      "strange_structures": ["knowledge","finance"],
+      "evidence_context_reviewed": ["governance_document"],
+      "date": "2026-10",
+      "title_ru": "В портфеле Genesis стало 297 проектов из 369 учреждений",
+      "title_en": "Genesis portfolio reaches 297 projects across 369 institutions",
+      "summary_ru": "Второй раунд отбора довёл портфель первого года до 297 проектов в 369 учреждениях; DOE сообщило об этом в годовом отчёте 24 ноября.",
+      "summary_en": "After the second selection round, DOE counted 297 projects across 369 institutions, as reported in its November 24 review.",
+      "caveat_ru": "Отбор проектов не является измерением их научной результативности.",
+      "caveat_en": "Project selection does not measure scientific output.",
+      "actors": [
+        "US Department of Energy"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION"
+      ],
+      "stack_layers": [
+        "governance_law",
+        "data_telemetry"
+      ],
+      "artifact_kind": "government_program",
+      "date_basis": "selection_month_in_retrospective",
+      "sources": [
+        {
+          "name": "US Department of Energy",
+          "title": "The Genesis Mission at One Year",
+          "date": "2026-11-24",
+          "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-one-year",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "US Department of Energy",
+          "title": "Genesis Mission: first-year fact sheet",
+          "date": "2026-11-24",
+          "url": "https://www.energy.gov/articles/fact-sheet-energy-department-delivering-president-trumps-genesis-mission",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "government"
+      ],
+      "reported_measurements": {
+        "projects": 297,
+        "institutions": 369
+      }
+    },
+    {
+      "id": "SIG_2026_GENESIS_LUX_ONLINE",
+      "strange_structures": ["production","knowledge"],
+      "evidence_context_reviewed": ["production"],
+      "date": "2026-10",
+      "title_ru": "В Ок-Ридже заработал первый суперкомпьютер Genesis",
+      "title_en": "Oak Ridge brings the first Genesis supercomputer online",
+      "summary_ru": "По хронологии DOE, Lux заработал в октябре. 16 ноября Ок-Ридж сообщил о 14-м месте Lux в TOP500 и результате 220,79 петафлопс.",
+      "summary_en": "DOE dates the start of Lux operations to October. On November 16 Oak Ridge reported its TOP500 debut in 14th place at 220.79 petaflops.",
+      "caveat_ru": "Место в рейтинге не измеряет загрузку, доступ отдельной группы или ускорение исследований.",
+      "caveat_en": "Rank does not measure utilization, access by a given team, or research acceleration.",
+      "actors": [
+        "US Department of Energy",
+        "Oak Ridge National Laboratory"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_ENERGY_GRID_POLITICS",
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION"
+      ],
+      "stack_layers": [
+        "energy_compute_chips"
+      ],
+      "artifact_kind": "deployment",
+      "date_basis": "operational_month_in_retrospective",
+      "sources": [
+        {
+          "name": "US Department of Energy",
+          "title": "The Genesis Mission at One Year",
+          "date": "2026-11-24",
+          "url": "https://www.energy.gov/undersecretaryforscience/genesis-mission/genesis-mission-one-year",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "name": "Oak Ridge National Laboratory",
+          "title": "Lux debuts in the TOP500",
+          "date": "2026-11-16",
+          "url": "https://www.olcf.ornl.gov/2026/11/16/lux-genesis-mission/",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "government",
+        "research"
+      ],
+      "implementation_stage": "launched"
+    },
+    {
+      "id": "SIG_2026_METR_Q4_RESEARCH_JUDGMENT",
+      "strange_structures": ["knowledge"],
+      "evidence_context_reviewed": ["controlled_simulation"],
+      "date": "2026-11-20",
+      "title_ru": "METR: результат агента зависит от того, как быстро можно проверить выбор",
+      "title_en": "METR finds that agent performance depends on feedback",
+      "summary_ru": "В задачах METR по программированию и оптимизации модели часто достигали уровня квалифицированных людей или превосходили его. При выборе без ясной эмпирической обратной связи эксперты пока справлялись лучше.",
+      "summary_en": "Models often matched or exceeded skilled humans on METR’s coding and optimization tasks. Experts showed better judgment on choices without clear empirical feedback.",
+      "caveat_ru": "Это оценка возможностей на наборах заданий, не наблюдение автономного многонедельного исследования и не измерение темпа работы Anthropic.",
+      "caveat_en": "This task evaluation neither demonstrates autonomous multi-week research nor measures Anthropic’s development pace.",
+      "actors": [
+        "METR"
+      ],
+      "jurisdictions": [],
+      "arcs": [
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION"
+      ],
+      "stack_layers": [
+        "decision_support_cognition"
+      ],
+      "artifact_kind": "research",
+      "date_basis": "study_publication",
+      "sources": [
+        {
+          "name": "METR",
+          "title": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+          "date": "2026-11-20",
+          "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "research"
+      ],
+      "evidence_context": [
+        "controlled_simulation"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "SIG_2026_ANTHROPIC_CVP_TIERED_CAPABILITY_ACCESS",
+      "date": "2026-10-06",
+      "title_ru": "Anthropic CVP: три уровня допуска дают разный результат одной модели",
+      "title_en": "Anthropic CVP: the same model yields different outcomes under three access tiers",
+      "summary_ru": "Anthropic ввела уровни Defense, Red Team и Specialized. На CyScenarioBench у Claude Opus 5.5 без допуска все 50 попыток блокировались на первом запросе. В Defense блокировка сработала в 46 из 50 попыток, остальные четыре задания решены. В Red Team блокировок не было, решены 34 из 50. Заявки на Specialized Anthropic рассматривает совместно с правительством США. 18 ноября компания уточнила, что Red Team и Specialized доступны по Enterprise и API; для Specialized требуется обоснование работы, которой недостаточно Red Team.",
+      "summary_en": "Anthropic introduced Defense, Red Team and Specialized access. On CyScenarioBench, Claude Opus 5.5 was blocked on the first request in all 50 general-access trials. Defense Access blocked 46 of 50 and the remaining four succeeded. Red Team Access blocked none and completed 34 of 50. Anthropic reviews Specialized applications with the US government. On November 18 it clarified Enterprise and API plan availability for the two upper tiers and eligibility for Specialized, including a need that Red Team cannot meet.",
+      "caveat_ru": "Это испытание поставщика на конкретном наборе заданий. Данные не измеряют производительность всех защитников и не устанавливают существование отдельных веток клиентского ПО с различным сроком выпуска патчей.",
+      "caveat_en": "This is a vendor evaluation on a specific benchmark. It measures neither all defenders' productivity nor separately hardened editions of customer software with distinct patch release dates.",
+      "arcs": [
+        "ARC_QUIET_ACCESS_CONTROL",
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "reported_measurements": {
+        "model": "Claude Opus 5.5",
+        "benchmark": "CyScenarioBench",
+        "trials_per_tier": 50,
+        "defense_succeeded": 4,
+        "defense_blocked": 46,
+        "red_team_succeeded": 34,
+        "red_team_blocked": 0
+      },
+      "actors": [
+        "Anthropic",
+        "United States government"
+      ],
+      "date_basis": "program_announcement",
+      "date_basis_ru": "Существующая дата объявления CVP сохранена. Условия тарифов и критерии допуска уточнены в том же источнике 18 ноября.",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Expanding the Cyber Verification Program (updated November 18, 2026)",
+          "date": "2026-10-06",
+          "url": "https://www.anthropic.com/news/cyber-verification-program",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication"
+        }
+      ],
+      "observed_at": "2026-11-18"
+    },
+    {
+      "id": "SIG_2026_EUROHPC_GIGAFACTORY_DEADLINE",
+      "date": "2026-11-05",
+      "title_ru": "EuroHPC изменил сроки двух лотов конкурса AI Gigafactories",
+      "title_en": "EuroHPC revised the deadlines for the two AI Gigafactories lots",
+      "summary_ru": "5 ноября EuroHPC продлил срок первого лота до 4 февраля 2027 года для завершения национальных бюджетных процедур. На тот момент второму лоту соответствовала дата 3 декабря. Обновление от 25 ноября перенесло второй лот на 30 декабря 2026 года. Оба окончательных для этого среза срока — 17:00 по Люксембургу. Заказчики планируют покупать машинное время у выбранных консорциумов.",
+      "summary_en": "On November 5 EuroHPC extended Lot 1 to February 4, 2027, to allow national budget procedures to finish. Lot 2 was then due December 3. The November 25 amendment moved Lot 2 to December 30, 2026. Both deadlines stood at 17:00 Luxembourg time at this cutoff. The contracting parties plan to procure compute access time from the selected consortia.",
+      "caveat_ru": "Открытый конкурс подтверждает выбранный механизм закупки и её график. Отбор поставщиков, введённые мощности и доступные пользователям машино-часы — последующие события.",
+      "caveat_en": "The open call establishes the procurement mechanism and timetable. Awards, commissioned capacity, and compute hours made available to users are separate future milestones.",
+      "arcs": [
+        "ARC_CAPITAL_MIX_PUBLIC_PRIVATE"
+      ],
+      "reported_measurements": {
+        "update_date": "2026-11-25",
+        "lot_1_deadline": "2027-02-04",
+        "lot_2_deadline": "2026-12-30",
+        "local_deadline_time": "17:00",
+        "timezone": "Europe/Luxembourg"
+      },
+      "actors": [
+        "EuroHPC Joint Undertaking"
+      ],
+      "date_basis": "tender_update",
+      "date_basis_ru": "Сохранена исходная дата события (первая поправка 5 ноября). Дополнение датировано 25 ноября: опубликован новый срок второго лота.",
+      "sources": [
+        {
+          "name": "EuroHPC Joint Undertaking",
+          "title": "EuroHPC JU call — amendments of 5 and 25 November (first published 30 July)",
+          "date": "2026-07-30",
+          "url": "https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication"
+        },
+        {
+          "name": "EuroHPC Joint Undertaking",
+          "title": "EuroHPC JU launches the AI Gigafactories call",
+          "date": "2026-07-30",
+          "url": "https://www.eurohpc-ju.europa.eu/eurohpc-joint-undertaking-launches-ai-gigafactories-call-2026-07-30_en",
+          "primary_or_secondary": "primary",
+          "type": "Primary source",
+          "source_class": "original publication"
+        }
+      ],
+      "observed_at": "2026-11-25"
+    },
+    {
+      "id": "SIG_2026_OPENJS_CNA_TRIAGE_PAUSE",
+      "observed_at": "2026-11-19",
+      "sources": [
+        {
+          "name": "OpenJS Foundation",
+          "title": "CNA announces a coordinated end-of-year break",
+          "date": "2026-11-19",
+          "url": "https://openjsf.org/blog/the-openjs-foundation-cna-is-taking-a-break",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-28"
+        }
+      ],
+      "title_ru": "OpenJS отчитался об очереди и объявил следующий перерыв",
+      "title_en": "OpenJS reports on the queue and announces its next break",
+      "summary_ru": "По словам фонда, после возвращения команда в штатном порядке обработала очередь. Длина очереди и время до исправлений не опубликованы. Плановые паузы становятся регулярными; следующая объявлена на 18 декабря 2026 года — 4 января 2027 года включительно, с экстренным каналом связи.",
+      "summary_en": "OpenJS reported that the team handled the queue in an orderly way after returning. It gave no backlog count or time to patch. Planned breaks are becoming regular; the next was announced for December 18, 2026 through January 4, 2027 inclusive, with an emergency channel."
+    }
+  ],
+  "links": [
+    {
+      "source": "SIG_2026_OPENJS_CNA_TRIAGE_PAUSE",
+      "target": "SIG_2026_OPENJS_SECURITY_STEWARDSHIP_FUND",
+      "relation": "context_for",
+      "ru": "Во время паузы фонд объявил, как разделит средства на поиск и исправление. Эффект выплат на очередь не измерен.",
+      "en": "The fund was announced during the pause; no effect on the queue was measured."
+    },
+    {
+      "source": "SIG_2026_VULNCHECK_AI_DISCOVERY_EXPLOITATION_COHORT",
+      "target": "SIG_2026_VULNCHECK_ANTHROPIC_442_CVE_COHORT",
+      "relation": "context_for",
+      "ru": "Разные составы и окна наблюдения: доли не образуют временной ряд.",
+      "en": "Different cohorts and observation windows: the rates are not a time series."
+    },
+    {
+      "source": "SIG_2026_MANDIANT_FINANCIAL_HALTING_ACCOUNTING_AGENT",
+      "target": "SIG_2026_MICROSOFT_FOUNDRY_COST_CONTROLS_PREVIEW",
+      "relation": "context_for",
+      "ru": "Пример расходов и лимит новых запросов у другого поставщика; применения Foundry в инциденте не установлено.",
+      "en": "A cost incident and a separate request control; no evidence that the customer used Foundry."
+    },
+    {
+      "source": "SIG_2026_MICROSOFT_FOUNDRY_COST_CONTROLS_PREVIEW",
+      "target": "SIG_2026_AWS_MARKETPLACE_AGENTCORE_PAYMENTS",
+      "relation": "context_for",
+      "ru": "Лимит новых обращений к модели и лимит внешних покупок в одной сессии покрывают разные операции.",
+      "en": "Request budgets and marketplace payment-session caps cover different operations."
+    },
+    {
+      "source": "SIG_2026_PNAS_POLITICAL_KNOWLEDGE_AI_SEARCH",
+      "target": "SIG_2026_POLIMI_GENERATIVE_SEARCH_BRAND_BIAS",
+      "relation": "context_for",
+      "ru": "Прирост знаний и видимость бренда — разные результаты взаимодействия с поиском.",
+      "en": "Knowledge gains and brand visibility are distinct search outcomes."
+    },
+    {
+      "source": "SIG_2026_FABLE5_RETURN_REPORTED",
+      "target": "SIG_2026_ANTHROPIC_FABLE5_JULY_REDEPLOYMENT",
+      "relation": "context_for",
+      "ru": "После сообщений об ожидаемом разрешении провайдер подтвердил восстановление доступа к Fable 5.",
+      "en": "The provider confirmed Fable 5 availability after reports anticipating permission."
+    },
+    {
+      "source": "SIG_2026_PALANTIR_NHS_FDP_ACCESS_EFFECTIVENESS",
+      "target": "SIG_2026_NHS_ENGLAND_FDP_EXTENSION_MARCH_2029",
+      "relation": "context_for",
+      "ru": "Прежнее наблюдение о платформе и последующее решение продлить контракт.",
+      "en": "Earlier observations about the platform precede the decision to extend the contract."
+    },
+    {
+      "source": "SIG_2026_NVIDIA_HOPPER_CHINA_Q3FY27_SHIPMENTS",
+      "target": "SIG_2026_BIS_REMOTE_COMPUTE_RULE",
+      "relation": "context_for",
+      "ru": "Поставки за квартал предшествовали вступлению правила о дистанционных вычислениях в силу.",
+      "en": "Quarterly shipments precede the effective date of the remote-compute rule."
+    },
+    {
+      "source": "SIG_2026_TOGETHER_AI_DRAGOS_PROMPT_SAMPLE_LEAK",
+      "target": "CLM_PROVIDER_OBSERVABILITY_ACCESS_GATE",
+      "relation": "context_for",
+      "ru": "Маркеры подтверждают хранение и доступ к образцам, но не использование данных для обучения или изменение политики доступа.",
+      "en": "Canaries trace stored samples, not training use or a change in access policy."
+    },
+    {
+      "source": "SIG_2024_ASCHENBRENNER_CLUSTER_SCALE_FORECAST",
+      "target": "SIG_2026_EPOCH_ABILENE_SCALE",
+      "relation": "context_for",
+      "ru": "Оценка мощности площадки проверяет порядок величины прогноза, но не размер одного запуска.",
+      "en": "Site capacity tests the projected order of magnitude, not the size of one run."
+    },
+    {
+      "source": "SIG_2024_ASCHENBRENNER_CLUSTER_SCALE_FORECAST",
+      "target": "SIG_2026_EPOCH_COLOSSUS2_SCALE",
+      "relation": "context_for",
+      "ru": "Вторая площадка; та же методика оценивания, не независимая проверка стоимости.",
+      "en": "A second campus under the same methodology, not an independent cost measurement."
+    },
+    {
+      "source": "SIG_2024_ASCHENBRENNER_CLUSTER_SCALE_FORECAST",
+      "target": "SIG_ECON_2026_LBNL_ENERGY_LIFETIME_SENSITIVITY",
+      "relation": "context_for",
+      "ru": "100 ГВт при полной круглогодичной нагрузке — 876 ТВт·ч. У Berkeley Lab 521–843 ТВт·ч для всех ЦОД США в 2030 году; сравнение условно.",
+      "en": "100 GW at full load for a year is 876 TWh, versus LBNL’s 521–843 TWh for all US data centers in 2030. This comparison is conditional."
+    },
+    {
+      "source": "SIG_2026_US_GENESIS_CONSORTIUM_LAUNCH",
+      "target": "SIG_2026_GENESIS_MODEL_ACCESS_GATEWAY",
+      "relation": "context_for",
+      "ru": "За созданием консорциума последовал запуск общего доступа.",
+      "en": "The shared gateway followed the formation of the consortium."
+    },
+    {
+      "source": "SIG_2026_GENESIS_MODEL_ACCESS_GATEWAY",
+      "target": "SIG_2026_GENESIS_FIRST_YEAR_PROJECT_PORTFOLIO",
+      "relation": "context_for",
+      "ru": "Число отобранных проектов не равно числу пользователей шлюза.",
+      "en": "Awarded projects are not a gateway user count."
+    },
+    {
+      "source": "SIG_2026_GENESIS_MODEL_ACCESS_GATEWAY",
+      "target": "SIG_2026_GENESIS_LUX_ONLINE",
+      "relation": "context_for",
+      "ru": "Допуск к моделям и ввод вычислительной площадки — разные этапы программы.",
+      "en": "Model access and compute deployment are separate milestones."
+    },
+    {
+      "source": "SIG_2024_ASCHENBRENNER_CLUSTER_SCALE_FORECAST",
+      "target": "SIG_2026_GENESIS_MODEL_ACCESS_GATEWAY",
+      "relation": "context_for",
+      "ru": "Государственный доступ для исследований не равнозначен единой команде разработки AGI.",
+      "en": "State-organized research access is not a unified government AGI developer."
+    },
+    {
+      "source": "SIG_2024_ASCHENBRENNER_CLUSTER_SCALE_FORECAST",
+      "target": "SIG_2026_METR_Q4_RESEARCH_JUDGMENT",
+      "relation": "context_for",
+      "ru": "Оценка исследовательских задач не демонстрирует автономное выполнение профессии исследователя.",
+      "en": "Individual task results do not demonstrate autonomous performance of a researcher’s full job."
+    },
+    {
+      "source": "SIG_2026_METR_ANTHROPIC_RD_ACCELERATION",
+      "target": "SIG_2026_METR_Q4_RESEARCH_JUDGMENT",
+      "relation": "context_for",
+      "ru": "Разные оценки: темп конкретной лаборатории и результат моделей на заданиях.",
+      "en": "Lab acceleration and task-level performance are different assessments."
+    },
+    {
+      "source": "SIG_2026_MICROSOFT_FOUNDRY_COST_CONTROLS_PREVIEW",
+      "target": "SIG_2026_ANTHROPIC_COMPUTE_CONTRACT_EXIT_TERMS",
+      "relation": "context_for",
+      "ru": "Блокировка отдельного запроса сама по себе не отменяет долгосрочный минимум лаборатории.",
+      "en": "Stopping a request does not remove a lab-wide contractual spending floor."
+    },
+    {
+      "source": "SIG_2026_ANTHROPIC_COMPUTE_CONTRACT_EXIT_TERMS",
+      "target": "SIG_2026_ANTHROPIC_IPO_CLOSE",
+      "relation": "context_for",
+      "ru": "Один проспект раскрывает разные объекты: обязательства по облаку и условия размещения.",
+      "en": "One prospectus covers distinct subjects: compute obligations and the offering."
+    },
+    {
+      "source": "SIG_2026_NVIDIA_SB_ENERGY_PORTS_PIKE_GUARANTEES",
+      "target": "SIG_2026_ANTHROPIC_COMPUTE_CONTRACT_EXIT_TERMS",
+      "relation": "context_for",
+      "ru": "Гарантия поставщика оборудования и обязательства лаборатории по вычислениям несут разные риски; суммы не складываются.",
+      "en": "A hardware supplier’s guarantee and a lab’s compute commitments carry different risks; do not add the amounts."
+    }
+  ],
+  "selection": {
+    "context_only": "SIG_2026_US_ARMY_PALANTIR_AMMUNITION_PLATFORM_ORDER",
+    "formal_predictions": [
+      {
+        "id": "P-1",
+        "topic_ru": "Устойчивое скрытое влияние на решение",
+        "finding_ru": "Исходная сильная формулировка уже получила контрпример в авторских опытах. Осенний эксперимент на аналитиках показывает причинное влияние на выбор метода в одной задаче.",
+        "decisive_test_ru": "Развести глубину сдвига, его продолжительность и заметность. Повторить с ослеплёнными проверяющими, несколькими моделями и отсроченным решением.",
+        "source": "https://scadastrangelove.github.io/profgames/aipower/preprint_release/preprint.html"
+      },
+      {
+        "id": "P-2",
+        "topic_ru": "Стоимость умеренного и жёсткого аудита",
+        "finding_ru": "Основная опора — симуляция. Объявленная пауза OpenJS показывает стоимость проверки, но по одной очереди нельзя выбрать оптимальный режим аудита.",
+        "decisive_test_ru": "Сравнить потери при мягком, выборочном и полном аудите на одинаковом потоке. Проверить поведение при росте нагрузки и при её последующем снижении.",
+        "source": "https://scadastrangelove.github.io/profgames/aipower/preprint_release/preprint.html"
+      },
+      {
+        "id": "P-3",
+        "topic_ru": "Ложные сигналы снижают доверие к каналу",
+        "finding_ru": "Механизм зависит от способа обновления доверия в модели. Большая доля шума сама по себе ничего не говорит о намерениях отправителей.",
+        "decisive_test_ru": "Нужен ряд с размеченными истинными и ложными сигналами, динамикой доверия и долей пропущенных событий при сопоставимой нагрузке.",
+        "source": "https://scadastrangelove.github.io/profgames/aipower/preprint_release/preprint.html"
+      },
+      {
+        "id": "P-4",
+        "topic_ru": "Количество сохраняемых свидетельств на операцию",
+        "finding_ru": "Временное преимущество и задержки исправлений имеют эмпирическую опору. Влияние свидетельств на сдерживание остаётся модельным выводом.",
+        "decisive_test_ru": "Сопоставить серии эпизодов по независимым уликам, времени установления ответственности и следующему решению участника.",
+        "source": "https://scadastrangelove.github.io/profgames/aipower/preprint_release/preprint.html"
+      },
+      {
+        "id": "P-5",
+        "topic_ru": "Сохранение следов помогает атрибуции",
+        "finding_ru": "Dragos и Together AI проследили один путь утечки по контрольным меткам. Этот разбор иллюстрирует механизм. Сравнения двух способов устранения в нём нет.",
+        "decisive_test_ru": "Сопоставить сходные современные инциденты, сохранность следов до и после ремонта и итог независимого расследования.",
+        "source": "https://scadastrangelove.github.io/profgames/aipower/preprint_release/preprint.html"
+      },
+      {
+        "id": "P-6",
+        "topic_ru": "Достоверная атрибуция меняет поведение противника",
+        "finding_ru": "Исторические эпизоды дают направление. Среди рассмотренных осенних материалов нет сравнения, отделяющего эффект публичной атрибуции от иных причин.",
+        "decisive_test_ru": "Нужны идентифицированный участник, датированное раскрытие и однородные наблюдения до и после с учётом параллельных мер защиты.",
+        "source": "https://scadastrangelove.github.io/profgames/aipower/preprint_release/preprint.html"
+      },
+      {
+        "id": "P-7",
+        "topic_ru": "Групповое поступление находок перегружает ремонт",
+        "finding_ru": "В исходном исследовании группирование видно в четырёх корпусах. OpenJS подтверждает организационные издержки обработки. Чистый вклад агентного поиска в сроки установки по этим данным не оценить.",
+        "decisive_test_ru": "Сравнить периоды с одинаковым средним потоком, составом задач и числом дежурных. Измерить время до проверки, исправления и установки, включая 90-й процентиль.",
+        "source": "https://scadastrangelove.github.io/profgames/aipower/preprint_release/preprint.html"
+      }
+    ],
+    "monitoring": [
+      {
+        "article_section": "§§ 6–7",
+        "topic_ru": "Юрисдикция и удалённые вычисления",
+        "verdict_ru": "Нормативный механизм подтверждён",
+        "finding_ru": "С 19 ноября при определённых условиях лицензирование учитывает предоставление удалённой мощности конечному получателю. Квартальные отгрузки Hopper иллюстрируют более раннее действие лицензированных каналов.",
+        "next_observation_ru": "Смотреть выданные и отклонённые лицензии и объёмы отгрузок после вступления правила в силу.",
+        "existing_event_ids": [
+          "SIG_2026_BIS_REMOTE_COMPUTE_RULE"
+        ],
+        "sources": [
+          "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm"
+        ]
+      },
+      {
+        "article_section": "§§ 6–7",
+        "topic_ru": "Согласование темпа США и КНР",
+        "verdict_ru": "Учреждён диалог, результат переговоров открыт",
+        "finding_ru": "Сентябрьские договорённости предусматривают канал связи. Ноябрьские высказывания о совместных мерах не содержат проверяемого двустороннего ограничения на обучение или выпуск.",
+        "next_observation_ru": "Опубликованное обязательство, порядок контроля исполнения, согласованный случай применения.",
+        "existing_event_ids": [
+          "SIG_2026_US_CHINA_AI_SAFETY_DIALOGUE",
+          "SIG_2026_TRUMP_XI_JOINT_GUARDRAILS_REMARKS"
+        ],
+        "sources": [
+          "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/",
+          "https://www.wyomingpublicmedia.org/2026-11-20/the-latest-from-trumps-press-conference"
+        ]
+      },
+      {
+        "article_section": "§§ 6, 11",
+        "topic_ru": "Техническая автономность отдельных слоёв",
+        "verdict_ru": "Частичная проверка",
+        "finding_ru": "AWS сообщила об учении с отключением двух глобальных систем в европейском облаке. Для российской модели опубликованы веса и лицензия. В обоих случаях границы достигнутой автономии конкретны.",
+        "next_observation_ru": "Воспроизводимость внешней командой, зависимость от оборудования и обновлений, время и стоимость перехода на другого поставщика полного процесса.",
+        "existing_event_ids": [
+          "SIG_2026_AWS_EU_DISCONNECTION_EXERCISE",
+          "SIG_2026_YANDEX_ALICE_FOUNDATION_RELEASE"
+        ],
+        "sources": [
+          "https://aws.amazon.com/blogs/security/inside-a-successful-aws-european-sovereign-cloud-exercise-to-demonstrate-independent-operation/",
+          "https://www.yandex.ru/company/news/21-09-2026-03"
+        ]
+      },
+      {
+        "article_section": "§§ 7–8",
+        "topic_ru": "Предел власти платформы над сторонним агентом",
+        "verdict_ru": "Юридическое ограничение самого поставщика",
+        "finding_ru": "Апелляционное решение в споре Amazon и Perplexity отменило предварительный запрет. Процессуальный результат показывает обратимость отдельного барьера доступа.",
+        "next_observation_ru": "Решение по существу, последующие условия доступа и реально обслуживаемые операции.",
+        "existing_event_ids": [
+          "SIG_2026_AMAZON_PERPLEXITY_APPEAL_VACATES_INJUNCTION"
+        ],
+        "sources": [
+          "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/08/04/26-1444.pdf"
+        ]
+      },
+      {
+        "article_section": "§§ 8, 10, 13",
+        "topic_ru": "Изменение решения государственного заказчика",
+        "verdict_ru": "Причинный эффект в учреждении остаётся гипотезой",
+        "finding_ru": "Решение аналитика под влиянием агента продемонстрировано в контролируемой задаче. По выбранным источникам связь между скрытой установкой и принятым государственным решением не установлена.",
+        "next_observation_ru": "Датированные варианты аналитической записки, журнал происхождения рекомендаций, принятый акт, исключение альтернативных объяснений.",
+        "existing_event_ids": [
+          "SIG_2026_GAO_MAVEN_DATA_RIGHTS"
+        ],
+        "sources": [
+          "https://www.gao.gov/products/gao-26-107859",
+          "https://www.anthropic.com/research/agents-judgment-calls"
+        ]
+      },
+      {
+        "article_section": "§ 9.3",
+        "topic_ru": "Разные защищённые версии одного продукта",
+        "verdict_ru": "Открыто",
+        "finding_ru": "Уровень допуска к модели и опережение одной ветки прикладного ПО другой — разные наблюдения. Проверено первое.",
+        "next_observation_ru": "Получить публично подтверждённые парные ветки, даты устранения одинаковых дефектов и сопоставимые выборки обновлений у клиентов.",
+        "existing_event_ids": [
+          "SIG_2026_ANTHROPIC_CVP_TIERED_CAPABILITY_ACCESS"
+        ],
+        "sources": [
+          "https://www.anthropic.com/news/cyber-verification-program"
+        ]
+      },
+      {
+        "article_section": "§ 11",
+        "topic_ru": "Регуляторное отключение модели в индийском банке",
+        "verdict_ru": "Проект и наблюдение за исполнением",
+        "finding_ru": "RBI завершил консультацию по проекту. В документах, проверенных для этого среза, отсутствует подтверждение применения вступившего в силу нового правила к конкретному банку.",
+        "next_observation_ru": "Финальный циркуляр с датой вступления в силу и опубликованный надзорный случай либо учебное отключение.",
+        "existing_event_ids": [
+          "SIG_2026_RBI_AI_KILL_SWITCH_FINANCE"
+        ],
+        "sources": [
+          "https://www.reuters.com/business/rbi-proposes-guidelines-banks-manage-ai-risks-2026-06-24/",
+          "https://www.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5089",
+          "https://www.rbi.org.in/scripts/Bs_Connect2Regulate.aspx"
+        ]
+      },
+      {
+        "article_section": "§ 11",
+        "topic_ru": "Накопление операционных данных и улучшение следующей модели",
+        "verdict_ru": "Открыта причинная часть",
+        "finding_ru": "Публичные сообщения о накоплении данных служат основанием отдельно проверять, какие материалы доступны для обучения и как оценивается изменение качества.",
+        "next_observation_ru": "Независимые результаты проверки обобщения и разбор других объяснений. Размер коллекции сам по себе недостаточен.",
+        "existing_event_ids": [
+          "SIG_2026_UKRAINE_DRONE_FOOTAGE_AI_TRAINING"
+        ],
+        "sources": [
+          "https://www.techradar.com/pro/half-a-million-hours-of-ukraine-conflict-drone-footage-to-be-used-to-train-and-deploy-new-ai-models-for-autonomous-targeting-drone-swarms"
+        ]
+      },
+      {
+        "article_section": "§§ 5, 11–12",
+        "topic_ru": "Единый показатель зависимости, окупаемость инфраструктуры и маржа",
+        "verdict_ru": "Открыто",
+        "finding_ru": "Гарантия, закупка, публичная мощность и подключённая нагрузка измеряют разные стадии. Финансовые обязательства показывают распределение риска.",
+        "next_observation_ru": "Фактический ввод и загрузка, платежи по обязательствам, стоимость переключения, маржа поставщика и клиента по отдельности.",
+        "existing_event_ids": [
+          "SIG_ECON_COREWEAVE_2026Q3_EBITDA_INTEREST_DEBT"
+        ],
+        "sources": [
+          "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx"
+        ]
+      }
+    ],
+    "editorial_note": {
+      "kind": "editorial_note",
+      "as_of": "2026-11-28",
+      "title_ru": "Финансовая проблема останова",
+      "title_en": "The financial halting problem",
+      "text_ru": "Остановится ли агент сам — интересный вопрос. Остановится ли он на пяти тысячах рублей — хороший приёмочный тест.",
+      "text_en": "Will the agent stop on its own? An interesting question. Will it stop at 5,000 rubles? A good acceptance test.",
+      "acceptance_example": {
+        "example_budget": 5000,
+        "currency": "RUB",
+        "observed_incident_amount": false,
+        "measure_ru": "Сверить итоговые списания всех заранее оговорённых плательщиков с лимитом. Отдельно учесть обращения к модели, внешние покупки, параллельные вызовы и поручения дочерним агентам. Записать сумму принятых до порога обязательств, расходы после порога и наибольший перерасход.",
+        "measure_en": "Reconcile final charges across the agreed payers. Track model use, external purchases, concurrent requests and delegated work separately. Record commitments made before the threshold, charges posted afterwards and maximum overshoot."
+      },
+      "sources": [
+        "https://cloud.google.com/security/resources/ai-risk-and-resilience-2026",
+        "https://learn.microsoft.com/en-us/azure/foundry/concepts/manage-costs",
+        "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments/"
+      ]
+    }
+  }
+}

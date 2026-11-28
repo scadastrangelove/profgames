@@ -1,9 +1,15 @@
-# AI Power Atlas — v0.62
+# AI Power Atlas — v0.63
 
-**Двуязычный исследовательский атлас структурной власти и киберустойчивости ИИ. Сборка: 22 ноября 2026 года.**
-США и Китай: диалог по рискам ИИ и заявление о совместных мерах безопасности.
+**Двуязычный исследовательский атлас структурной власти и киберустойчивости ИИ. Сборка: 28 ноября 2026 года.**
+Оплата исправлений, условия выхода из облака и доступ исследователей к вычислениям.
 
-В JSON сохранены **666 записей событий, 79 тезисов и 32 проверяемых утверждения, 30 сюжетных арок, 1643 связи и 1032 уникальных URL источников**. На экране 665 событий: один дублирующий ID сохранён как совместимая ссылка. Статусы тезисов: 50 подтверждены, 27 подтверждены частично, 2 спорны.
+В JSON сохранены **689 записей событий, 79 тезисов и 32 проверяемых утверждения, 30 сюжетных арок, 1706 связей и 1070 уникальных URL источников**. На экране 688 событий: один дублирующий ID сохранён как совместимая ссылка. Статусы тезисов: 50 подтверждены, 27 подтверждены частично, 2 спорны.
+
+## Что изменено в v0.63
+
+OpenJS: отчёт об очереди от 19 ноября дополняет сентябрьскую паузу; программа 50/50 от 25 сентября имеет отдельную карточку. Оценки площадок Abilene и Colossus 2 привязаны к прогнозу Ашенбреннера 2024 года. Добавлены условия выхода Anthropic из договоров, этапы Genesis, исследования METR, срезы знаний, работы и закупок. У EuroHPC и Anthropic CVP обновлены исходные карточки.
+
+English: 23 records, 63 links and 38 additional source URLs. Follow-up observations keep the original event dates. Forecasts, estimates and contractual obligations are separate from deployments and actual spending. [Отбор / release notes](review/structural-evidence-2026-11-28/README.md).
 
 ## Что изменено в v0.62
 
@@ -27,7 +33,7 @@ English: nine new judicial events and a twelve-record court lens separate reques
 
 [Источники, ограничения и проверки v0.60](review/judicial-power-2026-11-17/README.md).
 
-Текущие команды: `python3 -B scripts/build.py`, `python3 -B scripts/validate.py`, `python3 -B scripts/migrate_us_china_dialogue.py`, `node --test tests/global_courts_test.js`, `node --test tests/lenses_test.js tests/audit_navigation_test.js tests/audit_visuals_test.js`. Версионные тесты прежних выпусков запускаются на их снимках.
+Текущие команды: `python3 -B scripts/build.py`, `python3 -B scripts/validate.py`, `python3 -B scripts/migrate_structural_evidence.py`, `node --test tests/global_courts_test.js`, `node --test tests/lenses_test.js tests/audit_navigation_test.js tests/audit_visuals_test.js`. Версионные тесты прежних выпусков запускаются на их снимках.
 
 ## Что изменено в v0.59
 
