@@ -52,7 +52,7 @@ for(const lang of ['en','ru']){
  });
  test(lang+' legal outcomes, institutions and regulated objects remain distinct',()=>{
   const court=c.lensViews().find(v=>v.id==='courts');c.lensState.period='all';
-  for(const [country,count] of Object.entries({China:4,India:2,Russia:2,ECtHR:1,US:10,Germany:1,UK:1})){
+  for(const [country,count] of Object.entries({China:4,India:2,Russia:2,ECtHR:1,EU:1,US:11,Germany:1,UK:1})){
     c.lensState.geo=country;assert.equal(c.lensFiltered(court,false).length,count,country);
   }
   const guidance=lookup.get(a.candidate_to_event_id.CN_SPC_AI_DISPUTES_GUIDANCE);

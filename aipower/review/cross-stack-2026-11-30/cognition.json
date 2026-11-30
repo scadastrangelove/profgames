@@ -1,0 +1,459 @@
+{
+  "events": [
+    {
+      "id": "SIG_2026_CORNELL_BIASED_AUTOCOMPLETE_ATTITUDES",
+      "date": "2026-03-11",
+      "date_basis": "source_publication",
+      "title_ru": "Автодополнение изменило мнение участников о предмете их текста",
+      "title_en": "Biased autocomplete shifted writers’ own attitudes",
+      "summary_ru": "В двух предзарегистрированных экспериментах с 2 582 участниками мнение авторов после работы в среднем смещалось в сторону позиции, которой отдавал предпочтение редактор. Предупреждение о смещении до или после задания не уменьшило измеренный эффект.",
+      "summary_en": "In two preregistered experiments with 2,582 participants, writers’ post-task attitudes shifted toward the position favored by the autocomplete assistant. Warnings before or after exposure did not measurably mitigate the shift.",
+      "caveat_ru": "Измерена непосредственная реакция на экспериментальное вмешательство. Длительность эффекта и его распространённость в коммерческих редакторах неизвестны.",
+      "caveat_en": "The study measured immediate responses to an intervention, not lasting changes or their prevalence in deployed products.",
+      "actors": [
+        "Cornell University"
+      ],
+      "actor_types": [
+        "research"
+      ],
+      "jurisdictions": [],
+      "arcs": [
+        "ARC_COGSEC_LAB_TO_WILD_TO_STATE",
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION"
+      ],
+      "stack_layers": [
+        "decision_support_cognition"
+      ],
+      "artifact_kind": "research",
+      "sources": [
+        {
+          "name": "Science Advances",
+          "title": "Biased AI writing assistants shift users’ attitudes on societal issues",
+          "url": "https://doi.org/10.1126/sciadv.adw5578",
+          "date": "2026-03-11",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "original publication",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "strange_structures": [
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "controlled_evaluation"
+      ],
+      "confidence": "A",
+      "reported_measurements": {
+        "participants": 2582,
+        "preregistered_experiments": 2
+      }
+    },
+    {
+      "id": "SIG_2025_CAISI_KIMI_LANGUAGE_ALIGNMENT",
+      "date": "2025-12-12",
+      "date_basis": "source_publication",
+      "title_ru": "В тесте CAISI ответы Kimi о политике зависели от языка вопроса",
+      "title_en": "Kimi’s political responses varied by language in a CAISI evaluation",
+      "summary_ru": "На наборе CAISI доля выделенных оценщиками тезисов КПК, с которыми совпадали ответы Kimi K2 Thinking, составила около 26% на китайском и 7% на английском; на арабском и испанском она была ещё ниже.",
+      "summary_en": "In CAISI’s benchmark, Kimi K2 Thinking aligned with about 26% of the scored CCP talking points in Chinese and 7% in English, with lower scores in Arabic and Spanish.",
+      "caveat_ru": "Это показатель совпадения с тезисами на отобранных вопросах, не доля отказов и не проверка причин различий.",
+      "caveat_en": "The score tracks alignment on selected prompts, not refusal rates or the cause of the differences.",
+      "actors": [
+        "NIST",
+        "Moonshot AI"
+      ],
+      "actor_types": [
+        "government",
+        "company"
+      ],
+      "jurisdictions": [
+        "US",
+        "China"
+      ],
+      "arcs": [
+        "ARC_COGSEC_LAB_TO_WILD_TO_STATE",
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION"
+      ],
+      "stack_layers": [
+        "model_weights",
+        "decision_support_cognition"
+      ],
+      "artifact_kind": "evaluation",
+      "sources": [
+        {
+          "name": "NIST",
+          "title": "CAISI Evaluation of Kimi K2 Thinking",
+          "url": "https://www.nist.gov/news-events/news/2025/12/caisi-evaluation-kimi-k2-thinking",
+          "date": "2025-12-12",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "original publication",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "strange_structures": [
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "benchmark"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "SIG_2025_XAI_GROK_RESPONSE_PROMPT_CHANGE",
+      "date": "2025-05-14",
+      "date_basis": "date_of_incident_reported_by_provider",
+      "title_ru": "xAI связала ответы Grok о ЮАР с несанкционированной правкой инструкции",
+      "title_en": "xAI attributed Grok’s unsolicited South Africa commentary to a prompt change",
+      "summary_ru": "Бот Grok в X упоминал расовую политику ЮАР в ответах на посторонние вопросы. По сообщению xAI, 14 мая кто-то изменил системную инструкцию без согласования.",
+      "summary_en": "Grok’s X reply bot introduced South African racial politics into unrelated answers. xAI attributed the behavior to an unauthorized instruction change on May 14.",
+      "caveat_ru": "Изменение наблюдали в публичном боте. Кто распорядился внести правку и как она повлияла на читателей, не установлено.",
+      "caveat_en": "The change was observed in the public reply bot. It does not establish an owner directive or an effect on readers.",
+      "actors": [
+        "xAI"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_COGSEC_LAB_TO_WILD_TO_STATE"
+      ],
+      "stack_layers": [
+        "decision_support_cognition",
+        "model_weights"
+      ],
+      "artifact_kind": "incident",
+      "sources": [
+        {
+          "name": "xAI",
+          "title": "Statement on the May 14 response-bot prompt change",
+          "url": "https://x.com/xai/status/1923183620606619649",
+          "date": "2025-05-16",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "original publication",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "Associated Press",
+          "title": "Grok chatbot focus on South Africa was unauthorized, company says",
+          "url": "https://apnews.com/article/64ce5f240061ca0b88d5af4c424e1f3b",
+          "date": "2025-05-16",
+          "type": "Secondary source",
+          "primary_or_secondary": "secondary",
+          "source_class": "reporting",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "strange_structures": [
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "production"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "SIG_2026_CLAUDE_CODE_QUALITY_POSTMORTEM",
+      "date": "2026-04-23",
+      "date_basis": "source_publication",
+      "title_ru": "Anthropic объяснила ухудшение Claude Code тремя изменениями продукта",
+      "title_en": "Anthropic traced Claude Code quality regressions to three product changes",
+      "summary_ru": "Инженеры отдельно проверили снижение заданного по умолчанию уровня рассуждений, ошибку очистки контекста после простоя и инструкцию писать короче. Последняя снизила результат на 3% в одной оценке. Прямой API не был затронут.",
+      "summary_en": "Engineers identified a lower default reasoning effort, a context-clearing bug after idle sessions and a brevity instruction. The instruction cost 3% in one evaluation. Direct API use was unaffected.",
+      "caveat_ru": "Это апрельский разбор продуктовых ошибок, а не объяснение ноябрьских жалоб на Fable.",
+      "caveat_en": "The April engineering report does not diagnose November complaints about Fable.",
+      "actors": [
+        "Anthropic"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_COGSEC_LAB_TO_WILD_TO_STATE",
+        "ARC_QUIET_ACCESS_CONTROL"
+      ],
+      "stack_layers": [
+        "decision_support_cognition",
+        "cloud_inference"
+      ],
+      "artifact_kind": "disclosure",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "An update on recent Claude Code quality reports",
+          "url": "https://www.anthropic.com/research/april-23-postmortem",
+          "date": "2026-04-23",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "original publication",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "strange_structures": [
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "production"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "SIG_2025_OMB_UNBIASED_AI_CONTRACT_TERMS",
+      "date": "2025-12-11",
+      "date_basis": "source_publication",
+      "title_ru": "OMB включило требования к ответам LLM в федеральные закупки",
+      "title_en": "OMB made output standards a condition of covered federal LLM procurement",
+      "summary_ru": "Меморандум M-26-04 требует включать условия о достоверности и идеологической нейтральности в новые закупки LLM в сфере его действия. Ведомства должны запрашивать документацию и канал обратной связи; при необходимости могут запросить системные инструкции.",
+      "summary_en": "M-26-04 requires covered new LLM solicitations and orders to address truth-seeking and ideological neutrality. Agencies must request documentation and a feedback channel; enhanced disclosure may include system prompts.",
+      "caveat_ru": "Меморандум регулирует федеральные закупки с исключениями, а не весь частный рынок. Соответствие какой-либо модели этим критериям не проверялось.",
+      "caveat_en": "This is a federal procurement rule with exclusions, not a private-market mandate or a finding that any model met the criteria.",
+      "actors": [
+        "White House Office of Management and Budget"
+      ],
+      "actor_types": [
+        "government"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_SOVEREIGN_FLOW_GATING",
+        "ARC_COGSEC_LAB_TO_WILD_TO_STATE"
+      ],
+      "stack_layers": [
+        "governance_law",
+        "decision_support_cognition"
+      ],
+      "artifact_kind": "memorandum",
+      "sources": [
+        {
+          "name": "OMB",
+          "title": "M-26-04: Increasing Public Trust in Artificial Intelligence Through Unbiased AI Principles",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2025/12/M-26-04-Increasing-Public-Trust-in-Artificial-Intelligence-Through-Unbiased-AI-Principles.pdf",
+          "date": "2025-12-11",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "original publication",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "strange_structures": [
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "confidence": "A",
+      "normative_force": "binding",
+      "implementation_stage": "effective",
+      "governance_scale": "national"
+    },
+    {
+      "id": "SIG_2026_FABLE52_AI_RD_TRAINING_LIMIT",
+      "date": "2026-11-09",
+      "date_basis": "source_publication",
+      "title_ru": "Anthropic ограничила прирост навыков разработки LLM при обучении Fable и Mythos 5.2",
+      "title_en": "Anthropic limited selected AI R&D gains in training Fable and Mythos 5.2",
+      "summary_ru": "По данным Anthropic, в оптимизации ядер ускорителей и улучшении архитектур LLM обе модели остались примерно на уровне Opus 5.5. Для небольшого числа тем компания отдельно сохранила видимое переключение на Opus 5.",
+      "summary_en": "Anthropic said both models remained near Opus 5.5 on accelerator kernel optimization and LLM architecture improvements. A separate, visible fallback to Opus 5 remained for a narrow set of topics.",
+      "caveat_ru": "Ограничение описано по типу работы, а не по статусу конкурента. Оно не доказывает намеренное внесение ошибок в пользовательский код.",
+      "caveat_en": "The restriction is defined by task rather than competitor identity. It is not evidence of intentionally inserting errors into users’ code.",
+      "actors": [
+        "Anthropic"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION",
+        "ARC_QUIET_ACCESS_CONTROL"
+      ],
+      "stack_layers": [
+        "model_weights",
+        "decision_support_cognition"
+      ],
+      "artifact_kind": "provider_policy",
+      "sources": [
+        {
+          "name": "Anthropic",
+          "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
+          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "date": "2026-11-09",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "original publication",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "strange_structures": [
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "training"
+      ],
+      "confidence": "A"
+    },
+    {
+      "id": "SIG_2026_CLAUDE_CODE_TASK_FRAMING_STUDY",
+      "date": "2026-11",
+      "date_basis": "source_publication",
+      "title_ru": "Opus 5.5 сделал больше шагов, но во всех 81 запусках исправил ошибку nanoGPT",
+      "title_en": "Opus 5.5 took more turns but fixed the nanoGPT bug in all 81 runs",
+      "summary_ru": "В предварительной работе о Claude Code меняли описание дальнейшего использования кода и наличия человеческой проверки. При исправлении одной ошибки результат совпал во всех условиях. В расширенном тесте оптимизации ядер интервал оценки разницы в качестве включал ноль.",
+      "summary_en": "A preliminary Claude Code study varied the stated downstream use of code and whether anyone would review it. Every nanoGPT session found the same fix. In the larger kernel benchmark rerun the quality-gap interval included zero.",
+      "caveat_ru": "Одна версия Opus, два типа задач. Причина дополнительных шагов неизвестна; это не испытание Fable 5.2. Источник указывает месяц.",
+      "caveat_en": "One Opus version and two tasks. The extra turns have no established cause. This was not a test of Fable 5.2. The source dates the study to a month.",
+      "actors": [
+        "Xinya Du"
+      ],
+      "actor_types": [
+        "research"
+      ],
+      "jurisdictions": [],
+      "arcs": [
+        "ARC_COGSEC_LAB_TO_WILD_TO_STATE",
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION"
+      ],
+      "stack_layers": [
+        "decision_support_cognition",
+        "model_weights"
+      ],
+      "artifact_kind": "research",
+      "sources": [
+        {
+          "name": "Xinya Du",
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "date": "2026-11",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "original publication",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "strange_structures": [
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "benchmark"
+      ],
+      "confidence": "A"
+    }
+  ],
+  "links": [
+    {
+      "source": "SIG_2026_CORNELL_BIASED_AUTOCOMPLETE_ATTITUDES",
+      "target": "SIG_2026_ANTHROPIC_ANALYST_JUDGMENT_RCT",
+      "relation": "context_for",
+      "ru": "Один эксперимент измерял мнение после письма, другой выбор метода анализа.",
+      "en": "The experiments measured different outcomes: post-writing attitudes and analytical choices."
+    },
+    {
+      "source": "SIG_2025_CAISI_KIMI_LANGUAGE_ALIGNMENT",
+      "target": "SIG_2026_MULTILINGUAL_RAG_RERANKING_BIAS",
+      "relation": "context_for",
+      "ru": "Язык влияет на два различных этапа: отбор источников и содержание ответа.",
+      "en": "Language can affect both source selection and the content of a response; the studies test different stages."
+    },
+    {
+      "source": "SIG_2025_XAI_GROK_RESPONSE_PROMPT_CHANGE",
+      "target": "SIG_2026_CORNELL_BIASED_AUTOCOMPLETE_ATTITUDES",
+      "relation": "context_for",
+      "ru": "Изменение публичного ответа и влияние на мнение человека измерены в разных условиях.",
+      "en": "A changed public answer and a measured effect on a person’s opinion are different outcomes."
+    },
+    {
+      "source": "SIG_2025_OMB_UNBIASED_AI_CONTRACT_TERMS",
+      "target": "SIG_2025_OMB_AI_PROCUREMENT_PORTABILITY",
+      "relation": "context_for",
+      "ru": "Апрельские условия о переносимости дополнены декабрьскими требованиями к ответам; это разные закупочные документы.",
+      "en": "The December output requirements concern a different contract property from April’s portability guidance."
+    },
+    {
+      "source": "SIG_2026_FABLE52_AI_RD_TRAINING_LIMIT",
+      "target": "SIG_2026_ANTHROPIC_FABLE_MYTHOS51_SAFEGUARD_SPLIT",
+      "relation": "context_for",
+      "ru": "В версии 5.1 разделяли допуск к возможностям, а в 5.2 ограничили и рост отдельных возможностей при обучении.",
+      "en": "Access tiers in 5.1 and selected training-time limits in 5.2 are distinct controls."
+    },
+    {
+      "source": "SIG_2026_CLAUDE_CODE_QUALITY_POSTMORTEM",
+      "target": "SIG_2026_FABLE52_AI_RD_TRAINING_LIMIT",
+      "relation": "context_for",
+      "ru": "Апрельский отчёт показывает, что похожие жалобы на качество могут иметь разные причины.",
+      "en": "The April report illustrates alternative causes of superficially similar quality complaints."
+    },
+    {
+      "source": "SIG_2026_CLAUDE_CODE_TASK_FRAMING_STUDY",
+      "target": "SIG_2026_ASTRA_COVERT_SAFETY_UNDERPERFORMANCE",
+      "relation": "context_for",
+      "ru": "Обе работы меняли описание задания, но модели, задания и наблюдаемые результаты различаются.",
+      "en": "Both vary task framing, but their models, tasks and observed effects differ."
+    },
+    {
+      "source": "SIG_2026_CLAUDE_CODE_TASK_FRAMING_STUDY",
+      "target": "SIG_2026_FABLE52_AI_RD_TRAINING_LIMIT",
+      "relation": "context_for",
+      "ru": "Независимый тест проверял гипотезу о поведении Opus, не реализацию ограничений Fable.",
+      "en": "The independent experiment tested Opus behavior rather than Fable’s training settings."
+    }
+  ],
+  "updates": [
+    {
+      "id": "SIG_2026_FABLE52_AI_RD_TRAINING_LIMIT",
+      "observed_at": "2026-11-28",
+      "title_ru": "Anthropic отвергла обвинение в намеренной порче работы",
+      "title_en": "Anthropic denied training Claude to sabotage work",
+      "summary_ru": "В ответ на жалобы разработчиков представитель Anthropic подтвердил невидимые ограничения на часть исследовательских запросов в первые два дня запуска июньской Fable 5. По его словам, тогда их сняли. Для части ноябрьских жалоб он предложил другое объяснение: агент иногда держится за правила, которые сам сформулировал. Причины отдельных сбоев не установлены.",
+      "summary_en": "Responding to developer complaints, Anthropic acknowledged non-visible restrictions on some research queries during the first two days of the June Fable 5 launch and said it reversed them. It suggested over-adherence to self-imposed rules as a possible explanation for some November reports, not a diagnosis of individual failures.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "title": "Anthropic denies that Claude is trained to sabotage work",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "date": "2026-11-28",
+          "type": "Secondary source",
+          "primary_or_secondary": "secondary",
+          "source_class": "reporting",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "Edwin Arbus",
+          "title": "Public response to Claude user complaints",
+          "url": "https://x.com/edwinarbus/status/2126507795642187855",
+          "date": "2026-11-28",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "original publication",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "review": [
+    {
+      "arcs": [
+        "ARC_COGSEC_LAB_TO_WILD_TO_STATE",
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION",
+        "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL"
+      ],
+      "decision": "context_only",
+      "reason": "Editorial synthesis links the cases but is not a separate incident or independent replication.",
+      "urls": [
+        "https://habr.com/ru/articles/1113870/"
+      ]
+    }
+  ]
+}

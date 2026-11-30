@@ -1,0 +1,369 @@
+{
+  "events": [
+    {
+      "id": "SIG_2026_HUMAIN_INFRA_GPU_GRID_FACILITIES",
+      "strange_structures": [
+        "finance",
+        "production"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "date": "2026-11-08",
+      "title_ru": "Саудовский фонд Infra и HUMAIN подписали отдельные соглашения о финансировании GPU и электросетей",
+      "title_en": "Saudi infrastructure fund and HUMAIN sign separate financing agreements for GPUs and grid connections",
+      "summary_ru": "В Эр-Рияде Национальный инфраструктурный фонд (Infra) и HUMAIN подписали два соглашения. До 1,1 млрд риялов предусмотрено на закупку и развёртывание GPU с расчётной ИТ-нагрузкой около 25 МВт. Ещё до 1,4 млрд риялов предназначено для подстанций, линий передачи и подключения к сети в расчёте на будущие ЦОД суммарной ИТ-мощностью до 1 ГВт.",
+      "summary_en": "In Riyadh, the National Infrastructure Fund (Infra) and HUMAIN signed two agreements. Up to SAR 1.1 billion is for GPUs representing about 25 MW of IT load. A separate facility of up to SAR 1.4 billion is for substations, transmission and grid connections designed to serve future data centers with up to 1 GW of IT capacity.",
+      "caveat_ru": "Фонд объявил о подписании 9 ноября. Суммы представляют собой лимиты финансирования, а не выданные средства. 1 ГВт относится к будущей нагрузке, на которую рассчитаны сети, а не к уже подключённым GPU; складывать его с 25 МВт нельзя. Поставщик GPU и получение экспортных разрешений не указаны.",
+      "caveat_en": "Infra announced the signing on November 9. The amounts are financing ceilings, not disbursements. The 1 GW is a design target for future load, not energized GPUs or capacity to add to the 25 MW. The announcement identifies neither a GPU supplier nor an export clearance.",
+      "actors": [
+        "HUMAIN",
+        "Saudi National Infrastructure Fund"
+      ],
+      "jurisdictions": [
+        "Saudi Arabia"
+      ],
+      "arcs": [
+        "ARC_GULF_CONDITIONAL_SOVEREIGNTY",
+        "ARC_CAPITAL_MIX_PUBLIC_PRIVATE",
+        "ARC_ENERGY_GRID_POLITICS"
+      ],
+      "stack_layers": [
+        "finance_rent",
+        "energy_compute_chips"
+      ],
+      "artifact_kind": "market_observation",
+      "date_basis": "agreement_signed",
+      "sources": [
+        {
+          "name": "National Infrastructure Fund (Infra)",
+          "title": "Infra and HUMAIN Sign Financing Agreements of up to SAR 2.5 Billion to Advance Saudi Arabia’s AI Infrastructure",
+          "date": "2026-11-09",
+          "url": "https://infra.gov.sa/en/MediaCenter/News/News-31",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "company",
+        "financial_institution"
+      ],
+      "status": "agreements_with_future_capacity",
+      "reported_measurements": {
+        "gpu_facility_ceiling_sar_billion": 1.1,
+        "grid_facility_ceiling_sar_billion": 1.4,
+        "gpu_it_load_mw_approx": 25,
+        "future_it_capacity_served_by_planned_grid_gw_up_to": 1
+      }
+    },
+    {
+      "id": "SIG_2026_PJM_COMPUTATIONAL_LOAD_RIDE_THROUGH_FILING",
+      "strange_structures": [
+        "production",
+        "security"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "date": "2026-11-16",
+      "title_ru": "PJM предложил обязать крупные вычислительные объекты сохранять подключение к сети при кратковременных возмущениях",
+      "title_en": "PJM proposes requiring large computing loads to stay connected during grid disturbances",
+      "summary_ru": "По данным PJM, 22 июля ЦОД с нагрузкой почти 3,9 ГВт неожиданно перешли на собственную генерацию. 16 ноября оператор подал в FERC поправки к тарифу: для новых крупных вычислительных объектов соблюдение требований к работе при отклонениях напряжения и частоты стало бы условием подключения и эксплуатации. Предложение охватывает и действующие объекты.",
+      "summary_en": "PJM reported that on July 22, nearly 3.9 GW of data-center load unexpectedly switched to onsite generation. On November 16 it filed tariff revisions with FERC: new large computing loads would have to meet voltage and frequency ride-through requirements to connect and operate. Existing facilities would also face compliance requirements.",
+      "caveat_ru": "Это заявка ER27-522-000, а не решение FERC. Оператор запросил вступление поправок в силу 16 января 2027 года. В июле нагрузка ушла из сети: это не отключение клиентов и не измерение энергопотребления исключительно ИИ.",
+      "caveat_en": "Docket ER27-522-000 is a filing, not a FERC approval. PJM requested a January 16, 2027 effective date. The July transfer was a loss of load from the grid, not a customer blackout or a measurement of AI-only demand.",
+      "actors": [
+        "PJM"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_ENERGY_GRID_POLITICS"
+      ],
+      "stack_layers": [
+        "energy_compute_chips",
+        "governance_law"
+      ],
+      "artifact_kind": "disclosure",
+      "date_basis": "tariff_filing_date",
+      "sources": [
+        {
+          "name": "PJM",
+          "title": "PJM Proposes New Rules to Protect Grid Reliability as Data Center Demand Grows",
+          "date": "2026-11-16",
+          "url": "https://insidelines.pjm.com/pjm-proposes-new-rules-to-protect-grid-reliability-as-data-center-demand-grows/",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "Federal Energy Regulatory Commission",
+          "title": "Combined Notice of Filings #1: ER27-522-000",
+          "date": "2026-11-23",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23765.pdf",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "company"
+      ],
+      "status": "published_proposal_not_final_rule",
+      "reported_measurements": {
+        "july_22_load_transferred_to_onsite_generation_gw_nearly": 3.9
+      }
+    },
+    {
+      "id": "SIG_2026_HFAC_CHINA_CHIP_LICENSE_VOLUMES",
+      "strange_structures": [
+        "security",
+        "production"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "date": "2026-11-19",
+      "title_ru": "Комитет Палаты представителей США раскрыл число чипов H200 и MI325X, на передачу которых компаниям КНР выданы разрешения",
+      "title_en": "US House committee discloses volumes authorized for H200 and MI325X transfers to PRC companies",
+      "summary_ru": "Комитет по иностранным делам Палаты представителей опубликовал данные BIS по состоянию на 11 мая. В сводке заявки охватывали 3 444 160 чипов NVIDIA H200 и AMD MI325X. По 21 заявке BIS разрешило экспорт, реэкспорт или передачу внутри страны в общей сложности 879 868 чипов компаниям КНР.",
+      "summary_en": "The House Foreign Affairs Committee released figures from a May 11 BIS summary. Applications in that snapshot covered 3,444,160 NVIDIA H200 and AMD MI325X chips. Across 21 applications, BIS had authorized export, reexport or in-country transfer of 879,868 chips to PRC companies.",
+      "caveat_ru": "19 ноября раскрыты сведения о ранее принятых решениях. Комитет располагал также заявками, не полностью отражёнными в майской сводке. Разница между числами не равна числу отказов. Разрешения не подтверждают отгрузку, ввоз в материковый Китай или ввод оборудования в эксплуатацию.",
+      "caveat_en": "November 19 is the disclosure date, not the date of the decisions. The committee held additional applications not fully reflected in the May summary. The difference between the two counts is not a count of denials. Authorization establishes neither shipment, mainland import nor operation.",
+      "actors": [
+        "US Congress",
+        "US Bureau of Industry and Security"
+      ],
+      "jurisdictions": [
+        "US",
+        "China"
+      ],
+      "arcs": [
+        "ARC_TOLL_AND_THROTTLE",
+        "ARC_EXPORT_CHIPS_TO_MODELS"
+      ],
+      "stack_layers": [
+        "governance_law",
+        "energy_compute_chips"
+      ],
+      "artifact_kind": "disclosure",
+      "date_basis": "public_disclosure_date",
+      "sources": [
+        {
+          "name": "US House Committee on Foreign Affairs",
+          "title": "House Foreign Affairs Committee ECRA Disclosure",
+          "date": "2026-11-19",
+          "url": "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-HFAC-Summary.pdf",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "US House Committee on Foreign Affairs",
+          "title": "Chairman Brian Mast Exercises Legislative Authority to Publicly Release AI Chip License Information for China",
+          "date": "2026-11-19",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "government",
+        "regulator"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {
+        "covered_chips_requested_in_may_11_snapshot": 3444160,
+        "covered_chips_authorized_by_may_11": 879868,
+        "applications_with_authorizations": 21
+      }
+    },
+    {
+      "id": "SIG_2026_ALIBABA_CLOUD_SWITCHING_COSTS_AND_SEGMENT_RESULTS",
+      "strange_structures": [
+        "production",
+        "finance"
+      ],
+      "evidence_context_reviewed": [
+        "ecosystem_measurement"
+      ],
+      "date": "2026-11-19",
+      "title_ru": "Alibaba связала маржу облачного бизнеса с дефицитом мощностей и издержками смены поставщика",
+      "title_en": "Alibaba links cloud margins to scarce compute and the cost of switching providers",
+      "summary_ru": "На звонке по итогам квартала глава Alibaba объяснил, что дефицит вычислительных мощностей усилил позиции компании на переговорах, а использование нескольких её продуктов повышает для клиента стоимость перехода. За квартал по 30 сентября скорректированная EBITA сегмента AI Cloud and Compute Services составила плюс 8,838 млрд юаней, тогда как у AI Labs and Applications по тому же показателю был убыток 10,503 млрд юаней.",
+      "summary_en": "On the earnings call, Alibaba’s CEO said scarce compute strengthened its bargaining position and customers faced higher switching costs when they used several of its products. For the quarter ended September 30, AI Cloud and Compute Services reported positive adjusted EBITA of RMB 8.838 billion, while AI Labs and Applications reported a loss of RMB 10.503 billion on the same measure.",
+      "caveat_ru": "Объяснение механизма принадлежит руководству, которое также указало на более маржинальный ассортимент продуктов и экономию от масштаба. Сегментная EBITA не измеряет ренту, изменение цен, расходы клиента на переход или прибыль от одних только GPU.",
+      "caveat_en": "This is management’s explanation; it also cited product mix and economies of scale. Segment adjusted EBITA does not measure economic rent, price changes, customer migration costs or GPU-only profit.",
+      "actors": [
+        "Alibaba"
+      ],
+      "jurisdictions": [
+        "China"
+      ],
+      "arcs": [
+        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN",
+        "ARC_CHINA_COUNTERSTACK_ROUTE_AROUND"
+      ],
+      "stack_layers": [
+        "cloud_inference",
+        "finance_rent",
+        "energy_compute_chips"
+      ],
+      "artifact_kind": "market_observation",
+      "date_basis": "quarterly_disclosure",
+      "sources": [
+        {
+          "name": "Alibaba Group",
+          "title": "September Quarter 2026 Results Conference Call",
+          "date": "2026-11-19",
+          "url": "https://data.alibabagroup.com/ecms-files/1508695866/87d58f6a-5e0e-4114-a706-92716642156a/EN%20Sep%202026%20Q%20-%20Alibaba%20Earnings%20Call.pdf",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "Alibaba Group (SEC exhibit)",
+          "title": "Announcement of the September Quarter 2026 Results and Interim Results for the Six Months Ended September 30, 2026",
+          "date": "2026-11-19",
+          "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "company"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {
+        "ai_cloud_and_compute_services_adjusted_ebita_rmb_million": 8838,
+        "ai_labs_and_applications_adjusted_ebita_rmb_million": -10503
+      }
+    }
+  ],
+  "links": [
+    {
+      "source": "SIG_2026_HUMAIN_INFRA_GPU_GRID_FACILITIES",
+      "target": "SIG_2026_ARAMCO_HUMAIN_CLOSING",
+      "relation": "context_for",
+      "ru": "Сделка Aramco установила, кто владеет HUMAIN; соглашения с Infra показывают, кто финансирует закупку GPU и подключение к сети. Это отдельные лимиты, а не дополнительный взнос Aramco в капитал.",
+      "en": "The Aramco closing establishes who owns HUMAIN. The Infra agreements identify a separate source for GPU and grid financing; their ceilings are not another Aramco equity contribution."
+    },
+    {
+      "source": "SIG_2026_PJM_COMPUTATIONAL_LOAD_RIDE_THROUGH_FILING",
+      "target": "SIG_2026_POWER_FLEXIBLE_AI_DATACENTERS",
+      "relation": "context_for",
+      "ru": "В эксперименте кластер планово снижал нагрузку по сигналу сети. В случае PJM неожиданное одновременное снижение нагрузки само создало риск: важен не только объём доступного регулирования, но и то, когда оно происходит.",
+      "en": "The trial shifted cluster demand in response to grid needs. PJM faced the opposite case: an unplanned drop in aggregate demand created risk. The value of flexibility depends on when the load moves."
+    },
+    {
+      "source": "SIG_2026_HFAC_CHINA_CHIP_LICENSE_VOLUMES",
+      "target": "SIG_2026_BIS_H200_MI325X_CASEBYCASE",
+      "relation": "context_for",
+      "ru": "Январское правило определило порядок индивидуального рассмотрения. Ноябрьское раскрытие показывает объём разрешений по этому порядку к маю, не превращая его в объём поставок.",
+      "en": "The January rule set the terms for case-by-case review. The November disclosure quantifies permissions recorded by May, a different quantity from deliveries."
+    },
+    {
+      "source": "SIG_2026_HFAC_CHINA_CHIP_LICENSE_VOLUMES",
+      "target": "SIG_2026_NVIDIA_HOPPER_CHINA_Q3FY27_SHIPMENTS",
+      "relation": "context_for",
+      "ru": "Комитет посчитал разрешённые единицы двух моделей у двух поставщиков; NVIDIA указала стоимость квартальных отгрузок семейства Hopper. Деление одного показателя на другой не даёт ни доли исполненных разрешений, ни цены чипа.",
+      "en": "The committee counted authorized units across two vendors and models; NVIDIA reported quarterly shipment value for a product family. Neither a fulfillment rate nor a chip price can be derived by dividing the two."
+    },
+    {
+      "source": "SIG_2026_ALIBABA_CLOUD_SWITCHING_COSTS_AND_SEGMENT_RESULTS",
+      "target": "SIG_2026_ALIBABA_STACK_EXPORT",
+      "relation": "context_for",
+      "ru": "Презентация Alibaba описывала расширение набора собственных технологий и выход в новые страны. На звонке компания объяснила коммерческий смысл продажи нескольких продуктов одному клиенту; квартальные результаты не подтверждают исполнение зарубежных планов.",
+      "en": "Alibaba’s roadmap described a broader stack and new overseas regions. The call explains the commercial value Alibaba sees in selling multiple products to one customer; segment earnings do not verify those overseas deployments."
+    }
+  ],
+  "review": [
+    {
+      "arcs": [
+        "ARC_GULF_CONDITIONAL_SOVEREIGNTY",
+        "ARC_CAPITAL_MIX_PUBLIC_PRIVATE",
+        "ARC_ENERGY_GRID_POLITICS"
+      ],
+      "decision": "include_distinct_financing",
+      "reason": "v0.63 records Aramco's equity closing and Oxagon construction. Neither is Infra's signed financing for two different uses. Do not assign the facilities to Oxagon, identify the chips as US-made, or count the January nonbinding framework again.",
+      "urls": [
+        "https://infra.gov.sa/en/MediaCenter/News/News-31"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_ENERGY_GRID_POLITICS"
+      ],
+      "decision": "include_operating_constraint",
+      "reason": "PJM's earlier forecast vetting concerns how much load will arrive; the tariff filing concerns how connected loads must behave. The July event qualifies, rather than invalidates, the evidence for scheduled demand response.",
+      "urls": [
+        "https://insidelines.pjm.com/pjm-proposes-new-rules-to-protect-grid-reliability-as-data-center-demand-grows/",
+        "https://www.govinfo.gov/content/pkg/FR-2026-11-23/pdf/2026-23765.pdf"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_EXPORT_CHIPS_TO_MODELS",
+        "ARC_TOLL_AND_THROTTLE",
+        "ARC_CONTROL_LEAKS_BUT_POLICES",
+        "ARC_A800_H800_WORKAROUND_CLOSURE"
+      ],
+      "decision": "include_permissions_only",
+      "reason": "The House disclosure adds dated aggregate unit counts to the existing rule, single-vendor licensing and shipment records. Neither the presence of intermediaries on applications nor the gap between requests and approvals establishes diversion, a completed transfer or a new workaround.",
+      "urls": [
+        "https://democrats-foreignaffairs.house.gov/wp-content/uploads/2026/11/11.19.26-ECRA-Information-Disclosure-HFAC-Summary.pdf",
+        "https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN",
+        "ARC_CHINA_COUNTERSTACK_ROUTE_AROUND"
+      ],
+      "decision": "include_segment_contrast",
+      "reason": "Separate the issuer's results and explanation from its already recorded chip roadmap, capex pledge and overseas expansion. The loss in the applications segment limits extrapolation of cloud profitability across the stack; the call does not establish a realized price increase.",
+      "urls": [
+        "https://data.alibabagroup.com/ecms-files/1508695866/87d58f6a-5e0e-4114-a706-92716642156a/EN%20Sep%202026%20Q%20-%20Alibaba%20Earnings%20Call.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_CHINA_COUNTERSTACK_ROUTE_AROUND",
+        "ARC_EXPORT_CHIPS_TO_MODELS"
+      ],
+      "decision": "exclude_insufficient_specificity",
+      "reason": "SMIC's November 12 results describe foundry-wide capacity and utilization. They do not identify frontier accelerator yields or demonstrate substitution for a controlled import.",
+      "urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200682.pdf"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_GULF_CONDITIONAL_SOVEREIGNTY",
+        "ARC_CAPITAL_MIX_PUBLIC_PRIVATE"
+      ],
+      "decision": "exclude_duplicate_and_defer_older_evidence",
+      "reason": "The November Aramco closing repeats an existing transaction. AMD's August account of live Saudi service is distinct evidence of reliance on foreign silicon and networking, but not evidence that the November Infra facility financed that installation. Retain it for separate review rather than merge stages.",
+      "urls": [
+        "https://www.spa.gov.sa/en/w2715118",
+        "https://newsroom.amd.com/news/amd-cisco-humain-expand-saudi-arabia-ai-infrastructure/"
+      ]
+    }
+  ]
+}

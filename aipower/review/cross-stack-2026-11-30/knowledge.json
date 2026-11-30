@@ -1,0 +1,315 @@
+{
+  "events": [
+    {
+      "id": "SIG_2026_ROSIE_MATERNAL_HEALTH_RCT",
+      "strange_structures": [
+        "knowledge",
+        "production"
+      ],
+      "evidence_context_reviewed": [
+        "controlled_evaluation"
+      ],
+      "date": "2026-11-04",
+      "title_ru": "Доступ к чат-боту Rosie не снизил показатели тревоги и депрессии через год",
+      "title_en": "Access to Rosie did not lower anxiety or depression scores at one year",
+      "summary_ru": "В США 400 участниц из расовых и этнических меньшинств во время беременности или после родов случайно распределили в две группы: одной дали доступ к информационному чат-боту, другой ежемесячно присылали детские книги. Через 12 месяцев скорректированная разница между группами составила +0,10 балла по шкале тревоги GAD-7 и −0,23 балла по шкале депрессии PHQ-9. Оба доверительных интервала включали ноль.",
+      "summary_en": "A US trial randomized 400 pregnant or postpartum participants from racial or ethnic minority groups to an informational chatbot or monthly children's books. At 12 months the adjusted differences, chatbot minus books, were +0.10 points for anxiety (GAD-7) and −0.23 for depression (PHQ-9). Both confidence intervals included zero.",
+      "caveat_ru": "Оценивали симптомы по самоотчётам, а не диагнозы. Исследование могло пропустить небольшой эффект. Контрольная группа тоже могла обратиться к сотрудникам; испытание не сравнивало бота с психотерапией или с отсутствием поддержки.",
+      "caveat_en": "The trial measured self-reported symptoms, not diagnoses, and could have missed small effects. Control participants could also contact study staff. Neither psychotherapy nor absence of support was the comparator.",
+      "actors": [
+        "University of Maryland"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_MEDICAL_AI_TRANSLATION"
+      ],
+      "stack_layers": [
+        "decision_support_cognition"
+      ],
+      "artifact_kind": "research",
+      "date_basis": "journal_online_publication",
+      "sources": [
+        {
+          "name": "Elizabeth M. Norell et al. / JAMA Network Open",
+          "title": "Generative Artificial Intelligence and Maternal Health Outcomes in Pregnant and Postpartum Individuals: A Randomized Clinical Trial",
+          "date": "2026-11-04",
+          "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856248",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "research"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {
+        "randomized_participants": 400,
+        "follow_up_months": 12,
+        "gad7_analytic_n": 361,
+        "gad7_adjusted_mean_difference_points": 0.1,
+        "gad7_95ci_points": [
+          -0.77,
+          0.96
+        ],
+        "phq9_analytic_n": 362,
+        "phq9_adjusted_mean_difference_points": -0.23,
+        "phq9_95ci_points": [
+          -1.05,
+          0.59
+        ]
+      },
+      "research_outcome_stage": "patient_outcome_null",
+      "research_evidence_kind": "published_research",
+      "implementation_stage": "published"
+    },
+    {
+      "id": "SIG_2026_ITALY_HOSPITALITY_AI_SHORTLIST_HIRING",
+      "strange_structures": [
+        "production",
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "ecosystem_measurement"
+      ],
+      "date": "2026-11-10",
+      "title_ru": "Италия: отбор с ИИ сократил разрыв по именам соискателей, но возрастной разрыв вернулся при найме",
+      "title_en": "Italian hiring platform: AI screening narrowed a name-based gap, but an age penalty returned at hiring",
+      "summary_ru": "На итальянской платформе вакансий в гостинично-ресторанном секторе авторы заново оценили те же заявки при неизменном числе мест в списке: модель сократила на 63% отставание кандидатов с именами, воспринимаемыми как иностранные. При внедрении гибридного отбора вместо решения рекрутера, которому уже была видна оценка ИИ, авторы обнаружили, что разрыв по именам при найме исчез. У соискателей старшего возраста неравенство исчезло при отборе, но вновь проявилось в решениях работодателей.",
+      "summary_en": "At an Italian hospitality jobs platform, the authors rescored the same applications while holding shortlist size fixed. The model reduced the shortlisting penalty for immigrant-sounding names by 63%. In the rollout, the authors found that the hiring gap by name closed when a hybrid screen replaced reviewers who could already see AI scores. Older applicants lost their screening penalty but faced it again when employers chose whom to hire.",
+      "caveat_ru": "Дата версии рабочей статьи, а не внедрения. Сравнение режимов отбора опирается на допущение о практически случайном распределении вакансий, а не на рандомизацию исследователями. Имя отражает предполагаемое происхождение, не гражданство; выводы относятся к одной платформе.",
+      "caveat_en": "Dated to the working-paper version, not the rollout. The rollout comparison assumes as-good-as-random assignment of vacancies; the researchers did not randomize them. Names proxy perceived origin, not citizenship. Results concern one platform.",
+      "actors": [
+        "University of California, Berkeley",
+        "Imperial College London",
+        "Tilburg University"
+      ],
+      "jurisdictions": [
+        "Italy"
+      ],
+      "arcs": [
+        "ARC_WORK_COMPETENCE_DISTRIBUTION",
+        "ARC_CORPORATE_DECISION_SUPPORT_ADOPTION"
+      ],
+      "stack_layers": [
+        "decision_support_cognition",
+        "data_telemetry"
+      ],
+      "artifact_kind": "research",
+      "date_basis": "working_paper_version_date",
+      "sources": [
+        {
+          "name": "Silvia Barbareschi, Angelica Bozzi and Francesca Miserocchi",
+          "title": "Humans, Generative AI, and Disparities in Access to Employment",
+          "date": "2026-11-10",
+          "url": "https://silviabarbareschi.github.io/Files/HumansGenerativeAIandDisparities.pdf",
+          "type": "Primary source",
+          "source_class": "working paper",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "B",
+      "actor_types": [
+        "research"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {
+        "equal_capacity_rescoring_relative_reduction_in_name_penalty_pct": 63,
+        "main_rollout_comparison_human_with_ai_scores_vacancies": 210,
+        "main_rollout_comparison_hybrid_screen_vacancies": 393
+      },
+      "research_outcome_stage": "reported_operational_result",
+      "research_evidence_kind": "working_paper"
+    },
+    {
+      "id": "SIG_2026_CSIRO_M87_RING_RECONSTRUCTION",
+      "strange_structures": [
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "ecosystem_measurement"
+      ],
+      "date": "2026-11-11",
+      "title_ru": "Независимая реконструкция данных EHT воспроизвела кольцо вокруг тени M87*",
+      "title_en": "An independent reconstruction of EHT data recovered the ring around the shadow of M87*",
+      "summary_ru": "Австралийская группа CSIRO проверила, не возникло ли кольцо из-за способа обработки разреженных измерений. Авторы обучили генеративную модель на неастрономических изображениях и применили её к комбинациям измерений EHT, нечувствительным к ошибкам калибровки отдельных станций. Анализ воспроизвёл кольцо; полученная в исследовании оценка его углового диаметра составила 42,2 ± 1,5 микросекунды дуги.",
+      "summary_en": "CSIRO researchers tested whether the ring could be an artifact of reconstructing an image from sparse measurements. They trained a generative model on nonastronomical images and applied it to combinations of EHT measurements unaffected by station calibration errors. The analysis recovered the ring; the study estimated its angular diameter at 42.2 ± 1.5 microarcseconds.",
+      "caveat_ru": "Независим метод реконструкции, а не наблюдения: использованы уже полученные данные EHT за 2017, 2018 и 2021 годы. Устойчивость формы кольца не подтверждает каждую мелкую деталь изображения или новое открытие чёрной дыры.",
+      "caveat_en": "The reconstruction method was independent, not the observations: it reused EHT data from 2017, 2018 and 2021. Agreement on the ring does not validate every fine feature or constitute a new black hole discovery.",
+      "actors": [
+        "Commonwealth Scientific and Industrial Research Organisation"
+      ],
+      "jurisdictions": [
+        "Australia"
+      ],
+      "arcs": [
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION"
+      ],
+      "stack_layers": [
+        "data_telemetry",
+        "model_weights"
+      ],
+      "artifact_kind": "research",
+      "date_basis": "journal_online_publication",
+      "sources": [
+        {
+          "name": "Samuel Lai et al. / Nature",
+          "title": "Independent interferometric observable confirms black hole shadow in M87*",
+          "date": "2026-11-11",
+          "url": "https://www.nature.com/articles/s41586-026-11241-9",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "research"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {
+        "ring_angular_diameter_microarcsec": 42.2,
+        "reported_diameter_uncertainty_microarcsec": 1.5
+      },
+      "research_outcome_stage": "statistical_validation",
+      "research_evidence_kind": "published_research"
+    },
+    {
+      "id": "SIG_2026_TORONTO_PROMPTING_SKILL_EXAM_TRANSFER",
+      "strange_structures": [
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "ecosystem_measurement"
+      ],
+      "date": "2026-11-28",
+      "title_ru": "Студенты научились просить ИИ о подсказке; различий в результатах экзамена не обнаружено",
+      "title_en": "Students learned to ask AI for guidance; final exam scores did not differ significantly",
+      "summary_ru": "На вводном курсе программирования в Миссиссоге сравнили четыре способа научить студентов просить ИИ помочь разобраться в задаче, а не решить её. Среди 431 студента, прошедшего все этапы, через шесть недель прирост оценки за составление такого запроса относительно исходного уровня составил 6 процентных пунктов после краткой памятки и 24 после выбора элементов и самостоятельного написания запроса. На экзамене по курсу статистически значимых различий между четырьмя группами не было (p = 0,339).",
+      "summary_en": "An introductory programming course at Toronto Mississauga compared four ways of teaching students to ask AI for help working through a problem rather than for its solution. Among 431 completers, prompting scores six weeks later were 6 percentage points above baseline after a brief reminder and 24 points above baseline after selecting components and writing a prompt. Course exam scores did not differ significantly across the four groups (p = 0.339).",
+      "caveat_ru": "Распределили по группам 1 024 студента; отсроченное задание давало дополнительные баллы и было добровольным. Все группы получили инструкцию: оценивались различия между форматами, а не эффект обучения по сравнению с его отсутствием. Небольшие различия в экзаменационных результатах не исключены.",
+      "caveat_en": "Of 1,024 students assigned, only completers entered the analysis; the delayed item was optional extra credit. All groups received instruction, so the comparison is between formats, not training versus no training. Small exam differences remain possible.",
+      "actors": [
+        "University of Toronto",
+        "Carnegie Mellon University"
+      ],
+      "jurisdictions": [
+        "Canada"
+      ],
+      "arcs": [
+        "ARC_EDUCATION_COMPETENCE"
+      ],
+      "stack_layers": [
+        "decision_support_cognition"
+      ],
+      "artifact_kind": "research",
+      "date_basis": "journal_online_publication",
+      "sources": [
+        {
+          "name": "Ruiwei Xiao et al. / Scientific Reports",
+          "title": "Brief instruction durably improves students’ generative AI prompting skills but not academic performance",
+          "date": "2026-11-28",
+          "url": "https://www.nature.com/articles/s41598-026-81859-2_reference.pdf",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "research"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {
+        "students_randomized": 1024,
+        "complete_case_n": 431,
+        "delayed_assessment_weeks": 6,
+        "delayed_prompt_gain_reminder_pp": 6,
+        "delayed_prompt_gain_select_then_write_pp": 24,
+        "final_exam_between_group_p": 0.339
+      },
+      "research_outcome_stage": "measured_learning_outcomes",
+      "research_evidence_kind": "published_research"
+    }
+  ],
+  "links": [
+    {
+      "source": "SIG_2026_ROSIE_MATERNAL_HEALTH_RCT",
+      "target": "SIG_2025_DARTMOUTH_THERABOT_RCT",
+      "relation": "context_for",
+      "ru": "В испытании Therabot сравнивали специализированную помощь со списком ожидания. Rosie предоставлял информацию другой группе и не дал преимущества перед активным контролем через год. Это ограничивает перенос результата Therabot, но не опровергает его в исходной группе.",
+      "en": "Therabot compared specialized support with a waitlist. Rosie provided information to a different population and showed no advantage over an active control at one year. This limits extrapolation from Therabot without contradicting its original trial."
+    },
+    {
+      "source": "SIG_2026_ITALY_HOSPITALITY_AI_SHORTLIST_HIRING",
+      "target": "SIG_2026_DALLAS_FED_TEXAS_GRADUATES_AI_EXPOSURE",
+      "relation": "context_for",
+      "ru": "В Техасе подверженность специальностей автоматизации сопоставили с заработками выпускников. В Италии наблюдали сам отбор с ИИ и проследили, кого нанял работодатель. Это позволяет отделить доступ к вакансии от уровня оплаты, но не объясняет техасскую динамику.",
+      "en": "The Texas study relates majors' automation exposure to graduate earnings. The Italian study observes AI screening itself and follows applicants to hiring. It separates access to a vacancy from pay without purporting to explain the Texas trend."
+    },
+    {
+      "source": "SIG_2026_CSIRO_M87_RING_RECONSTRUCTION",
+      "target": "SIG_2026_RAVEN_TESS_STATISTICAL_VALIDATION",
+      "relation": "context_for",
+      "ru": "RAVEN оценивал, какие сигналы TESS можно статистически признать планетами. В случае M87* проверяли, сохраняется ли уже известная структура при независимой обработке тех же наблюдений. Ни один вид проверки сам по себе не означает нового наблюдения другим телескопом.",
+      "en": "RAVEN assessed which TESS signals qualified as statistically validated planets. For M87*, the test was whether a known structure survived an independent analysis of the same observations. Neither test is a fresh observation by another telescope."
+    },
+    {
+      "source": "SIG_2026_TORONTO_PROMPTING_SKILL_EXAM_TRANSFER",
+      "target": "SIG_2025_TURKEY_GPT_TUTOR_GUARDRAILS",
+      "relation": "context_for",
+      "ru": "В турецком эксперименте меняли поведение ИИ-репетитора, в канадском учили менять запрос самого студента. Это разные вмешательства: улучшение навыка обращения к ИИ в Канаде не сопровождалось обнаружимой разницей в результатах экзамена.",
+      "en": "The Turkish trial changed how the tutor answered; the Canadian trial changed how students asked for help. These are different interventions: better prompting in Canada did not translate into a detectable exam difference between formats."
+    }
+  ],
+  "review": [
+    {
+      "arcs": [
+        "ARC_WORK_COMPETENCE_DISTRIBUTION"
+      ],
+      "decision": "context_only",
+      "reason": "The November Stanford/ADP update extends the payroll series through October, but the younger-worker divergence by occupational exposure is already represented by SIG_2026_STANFORD_CANARIES_UPDATE. It does not identify who screened an application or establish AI-caused job losses.",
+      "urls": [
+        "https://digitaleconomy.stanford.edu/app/uploads/2026/11/AIEI_MU_Nov26.pdf"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_EDUCATION_COMPETENCE"
+      ],
+      "decision": "context_only",
+      "reason": "Stanford SCALE's November K-12 review synthesizes earlier studies. Its release is not a new classroom intervention or a replication of a learning effect; the Canadian trial supplies its own randomized comparison.",
+      "urls": [
+        "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION"
+      ],
+      "decision": "same_study",
+      "reason": "CSIRO's 12 November release and the authors' 16 November arXiv posting report the same M87* reconstruction as the 11 November Nature article. Neither is independent observational confirmation.",
+      "urls": [
+        "https://www.csiro.au/en/news/all/news/2026/november/confirm-black-hole",
+        "https://arxiv.org/abs/2611.20418"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_MEDICAL_AI_TRANSLATION"
+      ],
+      "decision": "already_represented",
+      "reason": "SIG_2026_KENYA_LLM_CDSS_NULL already records the Kenyan primary-care treatment-failure comparison. Rosie tests a different mechanism: offering information directly to pregnant or postpartum participants and following symptom scores for a year.",
+      "urls": [
+        "https://www.nature.com/articles/s41591-026-04503-6"
+      ]
+    }
+  ]
+}

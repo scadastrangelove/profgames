@@ -1,0 +1,318 @@
+{
+  "events": [
+    {
+      "id": "SIG_2026_SEDAI_USAGE_VS_EXPOSURE_JOB_POSTINGS",
+      "strange_structures": [
+        "knowledge",
+        "production"
+      ],
+      "evidence_context_reviewed": [
+        "ecosystem_measurement"
+      ],
+      "date": "2026-11-06",
+      "title_ru": "Вакансии в США: фактическое использование ИИ объясняло различия между профессиями лучше, чем оценка потенциальной автоматизации",
+      "title_en": "US job postings tracked measured AI use more closely than potential exposure",
+      "summary_ru": "Ашиш Седаи сопоставил данные об использовании Claude с еженедельной динамикой вакансий Indeed в 47 профессиональных группах. После выхода ChatGPT в группах, различавшихся по индексу использования на одно стандартное отклонение, относительное снижение числа вакансий составляло от 3 до 10 логарифмических пунктов в зависимости от учёта прежнего тренда. При учёте использования индекс потенциальной подверженности ИИ не добавлял значимой объясняющей силы; проверка на данных ChatGPT дала сходный результат.",
+      "summary_en": "Ashish K. Sedai matched Claude usage to weekly Indeed postings across 47 occupational sectors. After ChatGPT's release, a one-standard-deviation difference in usage was associated with a relative decline of 3 to 10 log points in postings, depending on how earlier trends were treated. A capability-based exposure score added no significant information once usage was included; a check using ChatGPT activity showed the same ordering.",
+      "caveat_ru": "Дата рукописи. Использование измерено уже после выхода ChatGPT. В группах с высокой интенсивностью использования до этого был бум найма; работа не позволяет приписать последующий спад одному ИИ. Объявления на одной площадке не измеряют увольнения или общую занятость.",
+      "caveat_en": "Manuscript date. Usage was measured after the release, and high-use occupations also went through a hiring boom and correction. The study cannot attribute the decline to AI alone. Vacancies on one platform do not measure layoffs or aggregate employment.",
+      "actors": [
+        "Ashish K. Sedai"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_WORK_COMPETENCE_DISTRIBUTION"
+      ],
+      "stack_layers": [
+        "data_telemetry",
+        "decision_support_cognition"
+      ],
+      "artifact_kind": "research",
+      "date_basis": "working_paper_manuscript_date",
+      "sources": [
+        {
+          "name": "Ashish K. Sedai",
+          "title": "Exposure Is Not Adoption: Measuring Generative AI and Labor Demand",
+          "date": "2026-11-06",
+          "url": "https://crawford.anu.edu.au/sites/default/files/2026-11/97_2026_Sedai.pdf",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "B",
+      "actor_types": [
+        "person"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {
+        "occupational_sectors": 47,
+        "postings_decline_log_points_per_sd_approx_range": [
+          3,
+          10
+        ]
+      }
+    },
+    {
+      "id": "SIG_2026_ILC_YAHOO_SCOUT_COLLECTIVE_LICENSE",
+      "strange_structures": [
+        "knowledge",
+        "finance"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "date": "2026-11-12",
+      "title_ru": "Yahoo Scout стал первым коммерческим лицензиатом издательского объединения ILC",
+      "title_en": "Yahoo Scout becomes the Internet Licensing Collective's first commercial licensee",
+      "summary_ru": "ILC объявило о соглашении, по которому Yahoo получает доступ к материалам для ответов своего поискового сервиса Scout. Издатели сами выбирают материалы, лицензиатов и виды использования и могут заключать прямые сделки. По правилам ILC доля издателя зависит от того, как часто и для чего использовали его материалы, а не просто от размера каталога.",
+      "summary_en": "ILC announced an agreement giving Yahoo access to participating publishers' material for Scout's search answers. Publishers choose the content, licensees and permitted uses and remain free to negotiate directly. ILC's royalty rules weigh how often and for what purpose a work was used rather than simply counting titles.",
+      "caveat_ru": "Объявлен первый коммерческий договор, но не его цена и не размер фактических выплат. Обучение моделей входит в перечень возможных лицензий ILC; из этого не следует, что Yahoo приобрела такие права.",
+      "caveat_en": "The announcement identifies a commercial customer but gives neither a deal price nor realized publisher payouts. Training is an option in ILC's wider framework, not a disclosed right in Yahoo's agreement.",
+      "actors": [
+        "Internet Licensing Collective",
+        "Yahoo"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_DATA_LICENSING_AS_INPUT_LAYER"
+      ],
+      "stack_layers": [
+        "data_telemetry",
+        "finance_rent",
+        "decision_support_cognition"
+      ],
+      "artifact_kind": "cooperative_program",
+      "date_basis": "announcement_date",
+      "sources": [
+        {
+          "name": "Internet Licensing Collective",
+          "title": "The Internet Licensing Collective (ILC) Launches with Yahoo Scout as First Commercial Partner",
+          "date": "2026-11-12",
+          "url": "https://internetcollective.org/press/ilc-launch-2026",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "organization",
+        "company"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {
+        "reported_backing_media_brands_content_owners_and_platforms_more_than": 3000
+      },
+      "lens_tags": [
+        "commercial_data_rights"
+      ]
+    },
+    {
+      "id": "SIG_2026_HUGGING_FACE_OPENROUTER_ROUTING_AND_BILLING",
+      "strange_structures": [
+        "production",
+        "finance"
+      ],
+      "evidence_context_reviewed": [
+        "production"
+      ],
+      "date": "2026-11-16",
+      "title_ru": "Hugging Face передала OpenRouter выбор провайдера языковых моделей и изменила порядок оплаты",
+      "title_en": "Hugging Face routes hosted language models through OpenRouter and ends direct provider billing on that path",
+      "summary_ru": "В сервисе Inference Providers маршрутизатор OpenRouter выбирает провайдера по текущей цене, скорости и надёжности и при сбое может отправить запрос другому. Клиент может выбрать или исключить провайдера без смены API, но больше не может использовать собственный ключ провайдера для языковых моделей в этом сервисе: счёт выставляет Hugging Face.",
+      "summary_en": "In Hugging Face Inference Providers, OpenRouter chooses a host using live price, speed and reliability data and can retry a failed request elsewhere. Customers can select or exclude providers without changing APIs, but can no longer use their own provider keys for language models on this service. Hugging Face bills the account.",
+      "caveat_ru": "Изменился один способ удалённого запуска, а не лицензии на веса или возможность запустить их самостоятельно. Собственные ключи для генерации изображений и видео продолжили работать. Статистика числа провайдеров относится к OpenRouter в целом, а не к каждой модели.",
+      "caveat_en": "This changes one hosted inference route, not the weight licenses or the ability to self-host. Custom keys still work for image and video providers. The provider count describes OpenRouter overall, not the options for every model.",
+      "actors": [
+        "Hugging Face",
+        "OpenRouter"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_OPEN_WEIGHT_EXIT_OR_DEPENDENCE",
+        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN"
+      ],
+      "stack_layers": [
+        "model_weights",
+        "cloud_inference",
+        "data_telemetry",
+        "finance_rent"
+      ],
+      "artifact_kind": "product",
+      "date_basis": "announcement_date",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+          "date": "2026-11-16",
+          "url": "https://huggingface.co/blog/openrouter",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "Hugging Face",
+          "title": "Inference Providers Powered by OpenRouter",
+          "date": "2026-11-17",
+          "url": "https://huggingface.co/changelog/inference-by-openrouter",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "company"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {
+        "openrouter_providers_reported_lower_bound": 80
+      }
+    },
+    {
+      "id": "SIG_2026_WELLS_FARGO_AGENT_REVOCATION_NOTICE",
+      "strange_structures": [
+        "finance",
+        "security"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "date": "2026-11-24",
+      "title_ru": "Wells Fargo разграничил отзыв полномочий клиентом и отключение агента банком",
+      "title_en": "Wells Fargo distinguishes customer revocation from the bank's power to cut off an agent",
+      "summary_ru": "По разделу 15 соглашения об онлайн-доступе клиент отвечает за отзыв полномочий агента. Банк рекомендует сохранить подтверждение: до уведомления банка клиент продолжает отвечать за действия агента в пределах, допускаемых законом. Сам банк оставляет за собой отдельное право ограничить операции агента или прекратить его доступ к счёту.",
+      "summary_en": "Section 15 of the online access agreement assigns revocation to the customer and advises keeping evidence of it. Until the bank is notified, the customer remains responsible for the agent's activity to the extent the law permits. Separately, the bank reserves the power to restrict particular actions or terminate an agent's account access.",
+      "caveat_ru": "Это дата вступления договора в силу. Условия применимы, если банк допускает агента; они не свидетельствуют ни об общем разрешении сторонних агентов, ни о фактической блокировке агента, платежа или счёта клиента.",
+      "caveat_en": "This is the agreement's effective date. The terms cover agents if permitted; they do not grant blanket access or document the suspension of any agent, payment or customer account.",
+      "actors": [
+        "Wells Fargo Bank, N.A."
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_FINANCE_GOVERNED_SHUTDOWN",
+        "ARC_QUIET_ACCESS_CONTROL"
+      ],
+      "stack_layers": [
+        "finance_rent",
+        "governance_law"
+      ],
+      "artifact_kind": "access_program",
+      "date_basis": "agreement_effective_date",
+      "sources": [
+        {
+          "name": "Wells Fargo Bank, N.A.",
+          "title": "Online Access Agreement, version effective November 24, 2026, section 15",
+          "date": "2026-11-24",
+          "url": "https://www.wellsfargo.com/online-banking/online-access-agreement/",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "financial_institution"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {},
+      "normative_force": "contractual"
+    }
+  ],
+  "links": [
+    {
+      "source": "SIG_2026_SEDAI_USAGE_VS_EXPOSURE_JOB_POSTINGS",
+      "target": "SIG_2026_DALLAS_FED_TEXAS_GRADUATES_AI_EXPOSURE",
+      "relation": "context_for",
+      "ru": "В работе о выпускниках Техаса потенциальную автоматизацию по специальности сопоставляли с заработком. Седаи сверяет сходный по смыслу показатель с реальным использованием и вакансиями: его результат ставит под вопрос подмену использования потенциалом, но не опровергает оценку заработка выпускников.",
+      "en": "The Texas study compares majors' automation exposure with graduates' earnings. Sedai tests exposure against actual use with a different outcome, vacancies. It challenges treating exposure as adoption without refuting the Texas earnings estimate."
+    },
+    {
+      "source": "SIG_2026_ILC_YAHOO_SCOUT_COLLECTIVE_LICENSE",
+      "target": "SIG_2026_MICROSOFT_PUBLISHER_CONTENT_MARKETPLACE",
+      "relation": "context_for",
+      "ru": "Microsoft создала площадку для правообладателей и покупателей. В сделке со Scout посредника организовали сами издатели: они могут объединить права для одного покупателя и сохранить прямые договоры с другими.",
+      "en": "Microsoft offers a marketplace for publishers and buyers. In the Scout deal the intermediary is organized by publishers, who can pool rights for one buyer while retaining bilateral deals with others."
+    },
+    {
+      "source": "SIG_2026_ILC_YAHOO_SCOUT_COLLECTIVE_LICENSE",
+      "target": "SIG_2026_BING_AI_CITATION_ANALYTICS",
+      "relation": "context_for",
+      "ru": "Bing показывает издателю, когда на него сослались; правила ILC описывают, как учесть использование при распределении денег. Сам по себе счётчик цитирований Bing не даёт права на выплату, и это разные сервисы.",
+      "en": "Bing makes answer citations visible to publishers; ILC describes how usage enters a royalty allocation. A citation count alone does not confer a payment entitlement, and the two services are separate."
+    },
+    {
+      "source": "SIG_2026_HUGGING_FACE_OPENROUTER_ROUTING_AND_BILLING",
+      "target": "SIG_2026_IBM_LLMD_OPEN_MODEL_SERVING",
+      "relation": "context_for",
+      "ru": "IBM показала, как обслуживать открытую модель на собственном кластере. Hugging Face предлагает смену провайдера без такого кластера, но при этом маршрутизация и оплата остаются у посредников.",
+      "en": "IBM demonstrated running an open model on its own cluster. Hugging Face offers provider switching without that cluster, but on its hosted route the customer still depends on intermediaries for routing and billing."
+    },
+    {
+      "source": "SIG_2026_WELLS_FARGO_AGENT_REVOCATION_NOTICE",
+      "target": "SIG_2026_JPMORGAN_EXTERNAL_AGENTS_SMARTCASH",
+      "relation": "context_for",
+      "ru": "JPMorgan объяснял, почему не готов допускать произвольных внешних агентов. Договор другого банка отвечает на следующий вопрос: если агент допущен, кто отзывает полномочия, кого уведомляют и кто вправе закрыть доступ.",
+      "en": "JPMorgan explained why it would not admit arbitrary outside agents. A different bank's contract addresses what follows if an agent is permitted: who revokes authority, who receives notice and who can stop access."
+    }
+  ],
+  "review": [
+    {
+      "arcs": [
+        "ARC_DATA_LICENSING_AS_INPUT_LAYER"
+      ],
+      "decision": "exclude",
+      "reason": "Common Crawl's November release measures pages and hosts captured. Archive availability is not a grant of training rights or evidence that a model used the pages. Keep it separate from Yahoo's commercial license.",
+      "urls": [
+        "https://blog.commoncrawl.org/blog/november-2026-crawl-archive-now-available"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_OPEN_WEIGHT_EXIT_OR_DEPENDENCE",
+        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN"
+      ],
+      "decision": "merge_sources",
+      "reason": "The November 17 changelog repeats the switch announced on November 16. Provider choice and loss of custom billing keys are opposite consequences of that one change, not separate releases.",
+      "urls": [
+        "https://huggingface.co/blog/openrouter",
+        "https://huggingface.co/changelog/inference-by-openrouter"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_FINANCE_GOVERNED_SHUTDOWN",
+        "ARC_QUIET_ACCESS_CONTROL"
+      ],
+      "decision": "context_only",
+      "reason": "Banca d'Italia's remarks explain why consumers should be able to revoke payment instructions. They neither impose the US bank's contract nor report an agent shutdown. Prefer the effective agreement as evidence of who can act.",
+      "urls": [
+        "https://www.bancaditalia.it/pubblicazioni/interventi-direttorio/int-dir-2026/20261104-altimari/altimari-04.11.2026.pdf?language_id=1"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_WORK_COMPETENCE_DISTRIBUTION"
+      ],
+      "decision": "exclude",
+      "reason": "Do not add a second labor-market event for the consumer ChatGPT check: it changes the usage proxy but reuses the same Indeed outcome. Nor is the measured change in vacancies an estimate of jobs lost.",
+      "urls": [
+        "https://crawford.anu.edu.au/sites/default/files/2026-11/97_2026_Sedai.pdf"
+      ]
+    }
+  ]
+}

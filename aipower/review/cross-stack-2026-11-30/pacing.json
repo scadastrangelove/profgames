@@ -1,0 +1,221 @@
+{
+  "events": [
+    {
+      "date": "2026-11-30",
+      "date_basis": "essay_publication_datetime",
+      "actors": [
+        "Anthropic",
+        "Dario Amodei"
+      ],
+      "actor_types": [
+        "company",
+        "person"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL"
+      ],
+      "stack_layers": [
+        "model_weights",
+        "governance_law"
+      ],
+      "strange_structures": [
+        "production",
+        "security"
+      ],
+      "sources": [
+        {
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "name": "Dario Amodei",
+          "title": "We Must Pace the Frontier, Part 2",
+          "date": "2026-11-30",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "author statement",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "evidence_context_reviewed": [
+        "governance_document",
+        "training"
+      ],
+      "confidence": "A",
+      "id": "SIG_2026_ANTHROPIC_PRETRAINING_DELAY_AND_INTERNAL_WAIT",
+      "artifact_kind": "provider_policy",
+      "title_en": "Anthropic reports delaying pretraining and announces a 14-day internal R&D waiting period",
+      "title_ru": "Anthropic отложила предобучение и ввела паузу перед использованием новых моделей в разработке следующих",
+      "summary_ru": "По словам Амодеи, начало предобучения следующей модели перенесли с ноября как минимум на январь ради защиты весов и улучшения согласованности поведения. Некоторые релизы и полное внутреннее развёртывание также отложены. В качестве эксперимента компания обязуется первые 14 дней после обучения модели, продвинувшей границу возможностей, не использовать её для наращивания возможностей следующих моделей.",
+      "summary_en": "Amodei said Anthropic moved the start of its next pretraining run from November to January at the earliest to improve weight security and alignment. Some launches and full internal deployment were also delayed. The company announced an experimental 14-day wait after training each frontier-advancing model before using it for successor capability research.",
+      "caveat_ru": "Перенос сообщён руководителем компании. Январь не подтверждён как дата старта. Мелкомасштабные исследования продолжаются; работа по безопасности допустима после допуска модели к внутреннему использованию.",
+      "caveat_en": "This is a CEO disclosure, not confirmation of a January start. Smaller-scale R&D continues; safety work is permitted once the model is cleared for internal use.",
+      "reported_measurements": {
+        "minimum_delay_weeks": 6,
+        "announced_internal_wait_days": 14
+      },
+      "actor_jurisdictions": [
+        "US"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "date_basis": "essay_publication_datetime",
+      "actors": [
+        "Dario Amodei"
+      ],
+      "actor_types": [
+        "person"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL"
+      ],
+      "stack_layers": [
+        "model_weights",
+        "governance_law"
+      ],
+      "strange_structures": [
+        "production",
+        "security"
+      ],
+      "sources": [
+        {
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "name": "Dario Amodei",
+          "title": "We Must Pace the Frontier, Part 2",
+          "date": "2026-11-30",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "author statement",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "confidence": "A",
+      "id": "SIG_2026_AMODEI_PACING_PART2_LEGISLATIVE_OUTLINE",
+      "artifact_kind": "commentary",
+      "title_ru": "Амодеи предложил дать регулятору право остановить внутреннее обучение и развёртывание передовых моделей",
+      "title_en": "Amodei proposes regulatory authority over internal frontier training and deployment",
+      "summary_ru": "В эскизе законодательства Амодеи предложил независимые испытания, доступ внешних оценщиков и полномочия регулятора блокировать неприемлемо рискованное обучение, внутреннее развёртывание или выпуск по определённой административной процедуре. Предложенный начальный срок до использования новой модели в разработке следующей составляет 60–90 дней.",
+      "summary_en": "Amodei outlined independent testing, embedded evaluators and a defined administrative procedure for blocking unacceptably risky training, internal deployment or release. He suggested an initial 60–90-day wait before using a materially more capable model for successor capabilities R&D.",
+      "caveat_ru": "Авторская инициатива, а не внесённый законопроект или действующее требование. Предложенный срок отличается от собственного 14-дневного эксперимента Anthropic.",
+      "caveat_en": "An author’s outline, not introduced legislation or binding law. The proposed interval differs from Anthropic’s own 14-day experiment.",
+      "reported_measurements": {
+        "proposed_initial_wait_days_min": 60,
+        "proposed_initial_wait_days_max": 90
+      },
+      "implementation_stage": "published"
+    },
+    {
+      "id": "SIG_2026_ANTHROPIC_INTERNAL_SOFTWARE_SUBSTITUTION",
+      "date": "2026-11-30",
+      "date_basis": "essay_publication_datetime",
+      "actors": [
+        "Anthropic",
+        "Dario Amodei"
+      ],
+      "actor_types": [
+        "company",
+        "person"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+        "ARC_WORK_COMPETENCE_DISTRIBUTION"
+      ],
+      "stack_layers": [
+        "cyber_security_patch",
+        "model_weights"
+      ],
+      "strange_structures": [
+        "production",
+        "security"
+      ],
+      "lens_tags": [
+        "software_supplier_exit"
+      ],
+      "primary_domain_id": "CYBER_DOMAIN_01_SECURE_SYSTEMS",
+      "cyber_role_ids": [
+        "AI_ROLE_DEFENSIVE_TOOL"
+      ],
+      "artifact_kind": "disclosure",
+      "implementation_stage": "reported",
+      "evidence_context_reviewed": [
+        "internal_deployment"
+      ],
+      "status": "verified_as_reported",
+      "confidence": "A",
+      "title_ru": "Anthropic пишет собственные замены сторонним компонентам с помощью Claude",
+      "title_en": "Anthropic reports using Claude to build replacements for third-party software dependencies",
+      "summary_ru": "Амодеи сообщил, что Anthropic старается заменить как можно больше сторонних программных компонентов внутренними разработками. По его словам, Claude ускорил написание безопасного кода для таких замен. Компания описала это как одну из мер защиты перед обучением следующей модели.",
+      "summary_en": "Amodei said Anthropic was working to replace as many third-party software dependencies as possible with in-house software and that Claude had accelerated its secure development. He described this as part of the lab’s security work ahead of its next training run.",
+      "caveat_ru": "Компания не назвала компоненты, число завершённых замен, расходы на сопровождение или экономию. Из заявления нельзя заключить, что клиент за цену подписки может заменить произвольный SaaS.",
+      "caveat_en": "The company did not name the components or disclose completed migrations, maintenance costs or savings. The statement does not establish that customers can replace any SaaS product for the price of a subscription.",
+      "sources": [
+        {
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "name": "Dario Amodei",
+          "title": "We Must Pace the Frontier, Part 2",
+          "date": "2026-11-30",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "author statement",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "source": "SIG_2026_AMODEI_PACING_PART2_LEGISLATIVE_OUTLINE",
+      "target": "SIG_2026_AMODEI_PACE_FRONTIER_PROPOSAL",
+      "relation": "context_for",
+      "ru": "Второе эссе уточняет надзор за обучением и сроки, предложенные после сентябрьского призыва.",
+      "en": "The second essay specifies oversight and waiting periods following the September call."
+    },
+    {
+      "source": "SIG_2026_ANTHROPIC_PRETRAINING_DELAY_AND_INTERNAL_WAIT",
+      "target": "SIG_2026_AMODEI_PACING_PART2_LEGISLATIVE_OUTLINE",
+      "relation": "context_for",
+      "ru": "14 дней — эксперимент компании; 60–90 дней — ориентир для законодателей.",
+      "en": "Fourteen days is a company experiment; 60–90 days is a proposed statutory starting point."
+    },
+    {
+      "source": "SIG_2026_ANTHROPIC_PRETRAINING_DELAY_AND_INTERNAL_WAIT",
+      "target": "SIG_2026_METR_ANTHROPIC_RD_ACCELERATION",
+      "relation": "context_for",
+      "ru": "METR оценивала ускорение исследований; не проверяла перенос или соблюдение паузы.",
+      "en": "METR assessed R&D acceleration, not the training delay or compliance with the wait."
+    },
+    {
+      "source": "SIG_2026_ANTHROPIC_INTERNAL_SOFTWARE_SUBSTITUTION",
+      "target": "SIG_2026_ANTHROPIC_PRETRAINING_DELAY_AND_INTERNAL_WAIT",
+      "relation": "context_for",
+      "ru": "Амодеи назвал внутреннюю разработку ПО одной из мер защиты, над которыми компания работает во время переноса предобучения. Он не сказал, что замена зависимостей сама вызвала перенос.",
+      "en": "Amodei listed internal software development among security measures under way during the pretraining delay. He did not identify dependency replacement as the cause of the delay."
+    }
+  ],
+  "review": [
+    {
+      "arcs": [
+        "ARC_WORK_COMPETENCE_DISTRIBUTION"
+      ],
+      "decision": "exclude",
+      "reason": "The Ultra plan is priced at $200/month; its pricing and the essay do not promise a replacement for any SaaS in six to nine months. No cost or outcome event was created.",
+      "urls": [
+        "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+        "https://claude.com/pricing?currency=USD"
+      ]
+    }
+  ]
+}

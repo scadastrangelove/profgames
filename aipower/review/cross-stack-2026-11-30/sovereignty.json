@@ -1,0 +1,383 @@
+{
+  "events": [
+    {
+      "id": "SIG_2026_CJEU_LIKE_COMPANY_AG_RETRIEVAL",
+      "strange_structures": [
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "date": "2026-11-03",
+      "title_ru": "Генеральный адвокат Суда ЕС отделил поиск статьи для ответа чат-бота от её использования при обучении",
+      "title_en": "EU Advocate General distinguishes retrieving a news article to answer a query from training on it",
+      "summary_ru": "В деле Like Company против Google Ireland Мачей Шпунар предложил признать вопросы об обучении недопустимыми: доказательств обучения Gemini на статьях истца не было. Для ответа пользователю в ЕС он предложил иной критерий: воспроизведение возможно, если бот неправомерно получил статью или передал её форму изложения настолько узнаваемо, что ответ заменяет оригинал. Сами сообщённые факты издателю не принадлежат.",
+      "summary_en": "In Like Company v Google Ireland, Maciej Szpunar advised against answering the training questions: there was no evidence Gemini had trained on the claimant’s articles. For a chatbot answering users in the EU, he proposed a different test: reproduction may occur if the bot obtained an article unlawfully or reused its expression closely enough for the answer to substitute for the original. The publisher’s right does not cover the news facts themselves.",
+      "caveat_ru": "Это заключение генерального адвоката, а не решение Суда ЕС. В п. 239 он отметил, что в представленном примере не усмотрел ни эффективного ограничения доступа, ни узнаваемого воспроизведения; факты устанавливает венгерский суд.",
+      "caveat_en": "This is an Advocate General’s opinion, not a Court judgment. In paragraph 239 he saw neither an effective access restriction nor recognisable reuse in the example submitted; the Hungarian court determines the facts.",
+      "actors": [
+        "Maciej Szpunar",
+        "Court of Justice of the European Union",
+        "Like Company",
+        "Google Ireland Limited"
+      ],
+      "jurisdictions": [
+        "EU",
+        "Hungary"
+      ],
+      "arcs": [
+        "ARC_DATA_LICENSING_AS_INPUT_LAYER"
+      ],
+      "stack_layers": [
+        "governance_law",
+        "data_telemetry"
+      ],
+      "artifact_kind": "court_opinion",
+      "date_basis": "opinion_delivered",
+      "sources": [
+        {
+          "name": "Advocate General Maciej Szpunar",
+          "title": "Opinion in Case C-250/25, Like Company v Google Ireland Limited, ECLI:EU:C:2026:919 (paras 166, 239–240)",
+          "date": "2026-11-03",
+          "url": "https://infocuria.curia.europa.eu/tabs/document/C/2025/C-0250-25-00000000RP-01-P-01/CONCL/328741-EN-1-html",
+          "type": "Primary source",
+          "source_class": "judicial opinion",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "Court of Justice of the European Union",
+          "title": "Press release 155/26: Advocate General’s opinion in Like Company",
+          "date": "2026-11-03",
+          "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-11/cp260155en.pdf",
+          "type": "Primary source",
+          "source_class": "court press release",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "person",
+        "court",
+        "media_rights",
+        "company"
+      ],
+      "status": "nonbinding_advocate_general_opinion",
+      "reported_measurements": {
+        "questions_referred": 4,
+        "training_questions_proposed_inadmissible": 2
+      },
+      "legal_topics": [
+        "knowledge"
+      ],
+      "normative_force": "advisory",
+      "implementation_stage": "published",
+      "legal_proceeding": {
+        "jurisdiction": "EU",
+        "court": "Court of Justice of the European Union",
+        "case_number": "C-250/25",
+        "phase": "advocate_general_opinion",
+        "status_as_of": "2026-11-03",
+        "relief_requested_ru": "Преюдициальный запрос о правах издателя на использование статьи.",
+        "relief_requested_en": "Preliminary reference concerning the publisher’s rights in the use of its article.",
+        "outcome_ru": "Необязательное заключение генерального адвоката. Решение суда данной карточкой не установлено.",
+        "outcome_en": "Nonbinding opinion of the Advocate General. No court judgment is established by this record.",
+        "implementation_evidence": "not_independently_established"
+      }
+    },
+    {
+      "id": "SIG_2026_INDIA_HEAVY_INDUSTRIES_DATA_ACCESS_COMMITTEE",
+      "strange_structures": [
+        "knowledge",
+        "production"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "date": "2026-11-11",
+      "title_ru": "Минтяжпром Индии создал комитет с правом одобрять запросы на доступ к данным",
+      "title_en": "India’s Ministry of Heavy Industries gives a committee authority to approve data-sharing requests",
+      "summary_ru": "Приказ поручил восьми членам комитета курировать реестр и классификацию наборов данных, одобрять запросы и следить за аудитом. Приложенная типовая схема MeitY различает открытый, регистрационный, ограниченный и закрытый доступ. Для исследований с ИИ она предусматривает в том числе работу в защищённой среде с ограничением выгрузки и дальнейшей передачи данных.",
+      "summary_en": "The ministry’s order appointed eight committee members to oversee the dataset inventory and classification, approve sharing requests and oversee audits. The attached MeitY framework distinguishes open, registered, restricted and non-shareable data. For AI research it allows controlled environments that limit downloads and onward sharing.",
+      "caveat_ru": "11 ноября учреждён комитет одного министерства. Типовая схема была разослана раньше и подлежит адаптации. Приказ не называет ни одного фактически выданного набора, одобренного запроса на обучение модели или действующего защищённого контура.",
+      "caveat_en": "November 11 dates one ministry’s committee, not the earlier national framework. Each ministry adapts the template. The order identifies no dataset actually shared, model-training request granted or research enclave in operation.",
+      "actors": [
+        "India Ministry of Heavy Industries",
+        "India Ministry of Electronics and Information Technology"
+      ],
+      "jurisdictions": [
+        "India"
+      ],
+      "arcs": [
+        "ARC_DATA_LICENSING_AS_INPUT_LAYER",
+        "ARC_SOVEREIGN_FLOW_GATING"
+      ],
+      "stack_layers": [
+        "governance_law",
+        "data_telemetry"
+      ],
+      "artifact_kind": "government_program",
+      "date_basis": "office_memorandum_date",
+      "sources": [
+        {
+          "name": "India Ministry of Heavy Industries",
+          "title": "Office Memorandum 11-B-12025/13/2026-IT(34461): Constitution of Data Governance Committee (with MeitY framework, sections 4–5)",
+          "date": "2026-11-11",
+          "url": "https://negd.gov.in/ndg/assets/uploads/ndg/1794465872_d970353d62bf66091526.pdf",
+          "type": "Primary source",
+          "source_class": "official memorandum",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "government"
+      ],
+      "status": "verified_program_not_outcome",
+      "reported_measurements": {
+        "committee_members_including_chair_and_convenor": 8,
+        "template_access_categories": 4
+      }
+    },
+    {
+      "id": "SIG_2026_CORE42_UAE_QWEN_DEEPSEEK_CATALOGUE",
+      "strange_structures": [
+        "production",
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "public_registries"
+      ],
+      "date": "2026-11-24",
+      "title_ru": "Core42 добавила модели Qwen и DeepSeek в каталог Compass для региона ОАЭ",
+      "title_en": "Core42 lists Qwen and DeepSeek models in the UAE region of its Compass service",
+      "summary_ru": "В версии 5.6.1 компания Core42, входящая в G42, указала три новые позиции для региона ОАЭ: Qwen3-VL-32B-Instruct, Qwen3.8 Flash Next и DeepSeek V4.1 Flash. В сентябре она уже указала GPT-6 Sol для региона UAE North. Один эмиратский оператор предлагает модели как китайского, так и американского происхождения; регион обслуживания и страна разработчика не обязаны совпадать.",
+      "summary_en": "Core42, a G42 company, added three UAE-region entries in Compass 5.6.1: Qwen3-VL-32B-Instruct, Qwen3.8 Flash Next and DeepSeek V4.1 Flash. Its September release had already listed GPT-6 Sol in UAE North. The same Emirati operator offers both Chinese- and US-developed models: the service region and the model’s country of origin need not coincide.",
+      "caveat_ru": "Это каталог поставщика, а не независимая проверка маршрута запросов или места хранения данных. Он не показывает объём использования, тип ускорителей или возможность для клиента перенести рабочую нагрузку без доработки. Китайское происхождение модели не доказывает закупку оборудования Huawei.",
+      "caveat_en": "This is the provider’s catalogue, not an independent audit of request routing or data residency. It does not establish traffic, accelerator origin or whether a customer could move a workload unchanged. Chinese model provenance is not evidence of Huawei hardware procurement.",
+      "actors": [
+        "Core42",
+        "G42"
+      ],
+      "jurisdictions": [
+        "UAE",
+        "China",
+        "US"
+      ],
+      "arcs": [
+        "ARC_GULF_CONDITIONAL_SOVEREIGNTY",
+        "ARC_CHINA_COUNTERSTACK_ROUTE_AROUND"
+      ],
+      "stack_layers": [
+        "cloud_inference",
+        "model_weights"
+      ],
+      "artifact_kind": "product",
+      "date_basis": "version_release_notes_date",
+      "sources": [
+        {
+          "name": "Core42",
+          "title": "Compass 2026 Changelog: version 5.6.1 (compare version 5.5.3, September 23)",
+          "date": "2026-11-24",
+          "url": "https://www.core42.ai/compass/documentation/compass-changelog",
+          "type": "Primary source",
+          "source_class": "provider release notes",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "Core42",
+          "title": "G42 Launches OpenAI GPT-OSS Globally on Core42’s AI Cloud",
+          "date": "2025-08-13",
+          "url": "https://www.core42.ai/resources/news/g42-launches-openai-gpt-oss-globally-on-core42s-ai-cloud",
+          "type": "Primary source",
+          "source_class": "company announcement",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "company"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {
+        "uae_region_model_entries_added_in_5_6_1": 3
+      }
+    },
+    {
+      "id": "SIG_2026_SBER_GIGACHAT4_SPLIT_WEIGHT_LICENSES",
+      "strange_structures": [
+        "production",
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "date": "2026-11-26",
+      "title_ru": "Сбер опубликовал веса GigaChat 4: у флагмана лицензия MIT, у меньшей модели есть ограничения",
+      "title_en": "Sber releases GigaChat 4 weights under MIT for the flagship, but restricts the smaller model",
+      "summary_ru": "Сбер представил две модели для самостоятельного развёртывания. В карточке версии на 708 млрд параметров указана лицензия MIT, а в карточке версии на 37 млрд — некоммерческая лицензия для физических лиц. Уменьшение размера модели не даёт организации тех же прав на её использование вне API поставщика.",
+      "summary_en": "Sber released two models that users can host themselves. The 708-billion-parameter flagship’s card specifies MIT; the 37-billion-parameter model’s card specifies a noncommercial licence for individuals. An organisation choosing the smaller model to move off the hosted API does not get the flagship’s reuse rights.",
+      "caveat_ru": "Сопоставлены публичные условия для весов, а не частные договоры или тарифы API. Разрешение на коммерческое использование старшей модели не обеспечивает доступ к нужным ускорителям и не доказывает, что кто-либо уже перенёс сервис.",
+      "caveat_en": "The comparison concerns the published weight licences, not private agreements or API tariffs. Commercial permission for the flagship does not supply the accelerators needed to run it or show that anyone migrated a service.",
+      "actors": [
+        "Sber"
+      ],
+      "jurisdictions": [
+        "Russia"
+      ],
+      "arcs": [
+        "ARC_RUSSIA_SELECTIVE_SOVEREIGNTY",
+        "ARC_OPEN_WEIGHT_EXIT_OR_DEPENDENCE"
+      ],
+      "stack_layers": [
+        "model_weights",
+        "governance_law"
+      ],
+      "artifact_kind": "product",
+      "date_basis": "release_announcement",
+      "sources": [
+        {
+          "name": "Sber",
+          "title": "GigaChat 4: Two Powerful Models, One Million Tokens, and New Agentic Capabilities",
+          "date": "2026-11-26",
+          "url": "https://giga.chat/blog/en/posts/gigachat-4",
+          "type": "Primary source",
+          "source_class": "developer release announcement",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "Sber (ai-sage)",
+          "title": "GigaChat4-708B-A41B: model card and licence",
+          "date": "2026-11-26",
+          "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+          "type": "Primary source",
+          "source_class": "model card",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "Sber (ai-sage)",
+          "title": "GigaChat4-37B-A4B: model card and licence",
+          "date": "2026-11-26",
+          "url": "https://huggingface.co/ai-sage/GigaChat4-37B-A4B",
+          "type": "Primary source",
+          "source_class": "model card",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "company"
+      ],
+      "status": "weights_and_license_observed",
+      "reported_measurements": {
+        "mit_model_total_parameters_billions": 708,
+        "noncommercial_model_total_parameters_billions": 37
+      }
+    }
+  ],
+  "links": [
+    {
+      "source": "SIG_2026_CJEU_LIKE_COMPANY_AG_RETRIEVAL",
+      "target": "SIG_2024_NEWS_CORP_OPENAI_PARTNERSHIP",
+      "relation": "context_for",
+      "ru": "Соглашение News Corp иллюстрирует договорный доступ к прессе. Заключение объясняет, что именно может быть предметом лицензии при подготовке ответа: доступ к статье и повторное использование её текста, а не исключительное право на новость как факт.",
+      "en": "The News Corp agreement illustrates negotiated access to journalism. The opinion identifies what a chatbot provider might need to license at answer time: access to an article and reuse of its expression, not ownership of the underlying news fact."
+    },
+    {
+      "source": "SIG_2026_CJEU_LIKE_COMPANY_AG_RETRIEVAL",
+      "target": "SIG_2025_GEMA_OPENAI_MEMORIZATION_JUDGMENT",
+      "relation": "context_for",
+      "ru": "В деле GEMA спор касался запоминания текстов песен и их воспроизведения. Венгерский запрос показывает, почему сходство ответа со статьёй само по себе не доказывает запоминания: бот мог получить статью уже после обучения.",
+      "en": "GEMA concerned memorised song lyrics and their reproduction. The Hungarian reference shows why similarity between an answer and an article does not itself establish memorisation: the bot may have retrieved it after training."
+    },
+    {
+      "source": "SIG_2026_INDIA_HEAVY_INDUSTRIES_DATA_ACCESS_COMMITTEE",
+      "target": "SIG_2025_INDIAAI_COMPUTE_PORTAL_LAUNCH",
+      "relation": "context_for",
+      "ru": "Портал предоставляет доступ к субсидированным вычислениям. Он не выдаёт разрешения на ведомственные данные: приказ указывает, кто решает этот отдельный вопрос в Минтяжпроме.",
+      "en": "The portal offers subsidised compute, not permission to use ministry records. The order identifies who decides that separate question at Heavy Industries."
+    },
+    {
+      "source": "SIG_2026_CORE42_UAE_QWEN_DEEPSEEK_CATALOGUE",
+      "target": "SIG_UAE_2024_MICROSOFT_G42_HUAWEI_DIVORCE",
+      "relation": "context_for",
+      "ru": "Разрыв связей с Huawei касался отношений с конкретным поставщиком. Наличие Qwen и DeepSeek в сервисе компании группы G42 не опровергает разрыв, но не позволяет трактовать его как отказ от всех китайских технологий.",
+      "en": "Cutting ties with Huawei concerned a particular supplier. Qwen and DeepSeek appearing on a G42 company’s service does not reverse that break, but rules out reading it as an exclusion of all Chinese technology."
+    },
+    {
+      "source": "SIG_2026_SBER_GIGACHAT4_SPLIT_WEIGHT_LICENSES",
+      "target": "SIG_RUSSIA_2026_SBER_CHINESE_CHIPS_INTENT",
+      "relation": "context_for",
+      "ru": "В мае Сбер описал потребность в ускорителях для GigaChat, в ноябре дал пользователям разные права на веса. Лицензия позволяет разворачивать модель без API, но не подтверждает замену или поставку чипов.",
+      "en": "In May Sber described its need for accelerators for GigaChat; in November it gave users different rights to the weights. A licence can permit deployment outside the API without demonstrating chip substitution or delivery."
+    }
+  ],
+  "review": [
+    {
+      "arcs": [
+        "ARC_DATA_LICENSING_AS_INPUT_LAYER",
+        "ARC_SOVEREIGN_FLOW_GATING"
+      ],
+      "decision": "fold_precursor_into_candidate",
+      "reason": "The national data-governance committee dates to 22 May; MeitY forwarded its final template on 21 September. Cooperation formed its own committee on 15 October. The November Heavy Industries order shows implementation by a named ministry, not the birth of the national framework. Do not count each committee as a separate mechanism.",
+      "urls": [
+        "https://www.negd.gov.in/ndg/ndg",
+        "https://negd.gov.in/ndg/assets/uploads/ndg/1792053085_505d8f437d0dd2b4def7.pdf",
+        "https://negd.gov.in/ndg/assets/uploads/ndg/1794465872_d970353d62bf66091526.pdf"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_CAPITAL_MIX_PUBLIC_PRIVATE",
+        "ARC_OPEN_WEIGHT_EXIT_OR_DEPENDENCE"
+      ],
+      "decision": "defer",
+      "reason": "MeitY’s 26 November Chariot-1 announcement is evidence of domestic pretraining under IndiaAI, not of hardware independence or a transferable licence to the model weights. Sarvam and the compute portal already document the distinction between publicly supported model development and control of the underlying compute. Prefer the ministry data-access order for this packet.",
+      "urls": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341725&lang=1&reg=3"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_EXPORT_CHIPS_TO_MODELS",
+        "ARC_SOVEREIGN_FLOW_GATING",
+        "ARC_CHINA_COUNTERSTACK_ROUTE_AROUND"
+      ],
+      "decision": "exclude_duplicate",
+      "reason": "MOFCOM distinguishes proposed technology-transfer controls from hosted API access; interim registration is a separate step. Both qualifications already appear in SIG_2026_CHINA_AI_TECH_EXPORT_CATALOGUE. The consultation deadline is not evidence that the proposed list entered into force or that a particular UAE offering received an export licence.",
+      "urls": [
+        "https://english.mofcom.gov.cn/News/SpokesmansRemarks/art/2026/art_74bf283f105a4b19a11f7430df3671ae.html"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN",
+        "ARC_SOVEREIGN_FLOW_GATING"
+      ],
+      "decision": "exclude_duplicate",
+      "reason": "The Commission’s AWS/Azure notice is expressly a preliminary position already captured by SIG_EU_2026_AWS_AZURE_DMA_GATEKEEPERS. It is not a final designation, still less evidence that customers have switched clouds.",
+      "urls": [
+        "https://digital-markets-act.ec.europa.eu/commission-reaches-preliminary-position-amazons-and-microsofts-market-leading-cloud-services-should-2026-06-25_en?prefLang=pt"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_GULF_CONDITIONAL_SOVEREIGNTY",
+        "ARC_OPEN_WEIGHT_EXIT_OR_DEPENDENCE"
+      ],
+      "decision": "qualify",
+      "reason": "Core42’s location table puts some Compass offerings in the UAE, others in Sweden or the US, and others under Global. The November release is evidence about specific regional catalogue entries; neither a common API nor the operator’s domicile establishes local execution for every model or portability between providers.",
+      "urls": [
+        "https://www.core42.ai/compass/documentation/compass-models",
+        "https://www.core42.ai/compass/documentation/compass-changelog"
+      ]
+    }
+  ]
+}

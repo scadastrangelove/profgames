@@ -1,0 +1,322 @@
+{
+  "events": [
+    {
+      "id": "SIG_2018_PALANTIR_ARMY_COMMERCIAL_ALTERNATIVES_RULING",
+      "strange_structures": [
+        "production",
+        "security"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "date": "2018-09-07",
+      "title_ru": "По иску Palantir суд подтвердил: армия США не оценила готовые продукты перед объявлением конкурса на разработку",
+      "title_en": "Palantir wins procurement appeal over the US Army’s failure to assess commercial alternatives",
+      "summary_ru": "Апелляционный суд оставил в силе запрет на проведение закупки по оспоренным условиям. Армия изучала рынок, но не использовала результаты, чтобы определить, подойдёт ли ей готовый продукт, можно ли его доработать или в разумных пределах изменить сами требования. Palantir предлагала рассмотреть свою платформу управления данными.",
+      "summary_en": "The Federal Circuit upheld an injunction against the Army solicitation. The Army had researched the market but did not use the results to decide whether an existing product could meet its needs, could be adapted, or could work with reasonable changes to the requirements. Palantir had put its data-management platform forward for consideration.",
+      "caveat_ru": "Решение вынесено 7 сентября; открытая версия опубликована 13 сентября. Суд обязал учесть коммерческие альтернативы, но не присудил контракт Palantir и не признал её продукт единственно подходящим. Это отдельная закупка, не Maven.",
+      "caveat_en": "The court decided the appeal on September 7 and released the public opinion on September 13. It required consideration of commercial alternatives; it neither awarded Palantir the contract nor found its product uniquely suitable. This procurement was separate from Maven.",
+      "actors": [
+        "Palantir",
+        "US Army",
+        "US Court of Appeals for the Federal Circuit"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_PALANTIR_DECISION_OS"
+      ],
+      "stack_layers": [
+        "governance_law",
+        "decision_support_cognition"
+      ],
+      "artifact_kind": "judgment",
+      "date_basis": "court_decision_date",
+      "sources": [
+        {
+          "name": "US Court of Appeals for the Federal Circuit",
+          "title": "Palantir USG, Inc. v. United States, No. 2017-1465 (public opinion)",
+          "date": "2018-09-13",
+          "url": "https://www.cafc.uscourts.gov/opinions-orders/palantir_17-1465.opinion.9-13-18.pdf",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "company",
+        "military_security",
+        "court"
+      ],
+      "status": "injunction_affirmed",
+      "reported_measurements": {},
+      "legal_topics": [
+        "procurement"
+      ],
+      "normative_force": "binding",
+      "implementation_stage": "adopted",
+      "legal_proceeding": {
+        "jurisdiction": "US",
+        "court": "US Court of Appeals for the Federal Circuit",
+        "case_number": "2017-1465",
+        "phase": "appellate_ruling",
+        "status_as_of": "2018-09-07",
+        "relief_requested_ru": "Оспаривание условий закупки армии США.",
+        "relief_requested_en": "Bid protest challenging the terms of the Army solicitation.",
+        "outcome_ru": "Запрет на закупку по оспоренным условиям оставлен в силе; контракт компании не присуждён.",
+        "outcome_en": "Injunction against the solicitation affirmed; no contract awarded to the company.",
+        "implementation_evidence": "not_independently_established"
+      }
+    },
+    {
+      "id": "SIG_2023_ITALY_CHATGPT_REOPENING_TRAINING_OBJECTION",
+      "strange_structures": [
+        "knowledge"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "date": "2023-04-28",
+      "title_ru": "OpenAI восстановила доступ к ChatGPT в Италии и дала жителям Европы возможность возразить против обучения на их данных без учётной записи",
+      "title_en": "ChatGPT reopens in Italy with a training-data opt-out available even to non-users in Europe",
+      "summary_ru": "В марте итальянский регулятор временно ограничил обработку данных итальянских пользователей. 28 апреля он сообщил, что OpenAI восстановила доступ к сервису и ввела онлайн-форму: возразить против использования своих персональных данных для обучения могли в том числе люди в Европе, которые никогда не пользовались ChatGPT.",
+      "summary_en": "In March the Italian privacy regulator temporarily restricted OpenAI’s processing of Italian users’ data. On April 28 it reported that OpenAI had restored service and made an online objection form available to people in Europe whose personal data might be used for training, even if they had never used ChatGPT.",
+      "caveat_ru": "Возразить против использования данных для обучения не значит удалить уже усвоенную моделью информацию. На дату возобновления доступа расследование продолжалось; регулятор по-прежнему требовал мер по проверке возраста. Это не решение по европейскому Акту об ИИ.",
+      "caveat_en": "A way to object to training is not evidence of removal from an already trained model. At reopening the inquiry remained open and the regulator still sought age-verification measures. This was not an EU AI Act decision.",
+      "actors": [
+        "Garante per la protezione dei dati personali",
+        "OpenAI"
+      ],
+      "jurisdictions": [
+        "Italy"
+      ],
+      "arcs": [
+        "ARC_2023_GOVERNANCE_SHOCK",
+        "ARC_2022_2023_FORMATION_PHASE"
+      ],
+      "stack_layers": [
+        "governance_law",
+        "data_telemetry"
+      ],
+      "artifact_kind": "disclosure",
+      "date_basis": "service_reinstatement_date",
+      "sources": [
+        {
+          "name": "Garante per la protezione dei dati personali",
+          "title": "ChatGPT: OpenAI reinstates service in Italy with enhanced transparency and rights for european users and non-users",
+          "date": "2023-04-28",
+          "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9881490/",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "Garante per la protezione dei dati personali",
+          "title": "Artificial intelligence: stop to ChatGPT by the Italian SA",
+          "date": "2023-03-31",
+          "url": "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9870847",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "regulator",
+        "company"
+      ],
+      "status": "service_reinstated",
+      "reported_measurements": {}
+    }
+  ],
+  "links": [
+    {
+      "source": "SIG_2018_PALANTIR_ARMY_COMMERCIAL_ALTERNATIVES_RULING",
+      "target": "SIG_2026_GAO_MAVEN_DATA_RIGHTS",
+      "relation": "context_for",
+      "ru": "В деле 2018 года вопрос был в том, рассмотрит ли заказчик готовую платформу до конкурса. В другом проекте, Maven, GAO выясняло, какие права на данные нужны заказчику для конкуренции уже после выбора поставщика.",
+      "en": "The 2018 case concerned whether the buyer considered an existing platform before soliciting bids. In a different program, Maven, GAO examined what rights the buyer needed to preserve competition after choosing a supplier."
+    },
+    {
+      "source": "SIG_2023_ITALY_CHATGPT_REOPENING_TRAINING_OBJECTION",
+      "target": "SIG_2023_EU_AI_ACT_PROVISIONAL_AGREEMENT",
+      "relation": "context_for",
+      "ru": "К декабрю законодатели ЕС лишь согласовали предварительный текст Акта об ИИ. Ещё в апреле итальянский регулятор добился изменений в действующем сервисе, применив уже существующие нормы о персональных данных.",
+      "en": "The December AI Act deal was provisional. In April, Italy’s privacy authority had already secured changes to a live service using existing data-protection law."
+    }
+  ],
+  "review": [
+    {
+      "arcs": [
+        "ARC_2016_2021_METERED_ACCESS_FORMATION"
+      ],
+      "decision": "already_represented",
+      "reason": "SIG_2020_MICROSOFT_GPT3_LICENSE records the distinction between Microsoft's license and other developers' hosted API access. SIG_2021_OPENAI_API_NO_WAITLIST records the later change to signup in supported countries. Neither announcement gave ordinary API customers a copy of the model to run elsewhere.",
+      "urls": [
+        "https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft/",
+        "https://openai.com/index/api-no-waitlist/"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_2021_STATE_INSTITUTIONALIZATION",
+        "ARC_2023_GOVERNANCE_SHOCK"
+      ],
+      "decision": "already_represented",
+      "reason": "The Commission's risk-based proposal and the negotiators' provisional deal are already SIG_2021_EU_AI_ACT_PROPOSAL and SIG_2023_EU_AI_ACT_PROVISIONAL_AGREEMENT. Neither milestone put the Act into force. The April Italian intervention is distinct precisely because it used existing privacy law.",
+      "urls": [
+        "https://digital-strategy.ec.europa.eu/en/library/proposal-regulation-laying-down-harmonised-rules-artificial-intelligence",
+        "https://www.consilium.europa.eu/en/press/press-releases/2023/12/09/artificial-intelligence-act-council-and-parliament-strike-a-deal-on-the-first-worldwide-rules-for-ai/"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_2022_2023_FORMATION_PHASE",
+        "ARC_2023_GOVERNANCE_SHOCK"
+      ],
+      "decision": "include_service_reinstatement",
+      "reason": "SIG_2022_CHATGPT_LAUNCH establishes public availability, not who could object to training after launch. Count the Italian reopening and non-user objection mechanism once. The March restriction supplies the baseline, not a second reinstatement.",
+      "urls": [
+        "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9870847",
+        "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9881490/"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_PALANTIR_DECISION_OS"
+      ],
+      "decision": "include_bid_protest_not_award",
+      "reason": "The appellate judgment documents a supplier successfully challenging the terms of entry, distinct from the later enterprise agreement in SIG_2025_PALANTIR_ARMY_10B_PRIMARY. It predates the arc's deployment chronology. It does not close GAP_017_PALANTIR_PRIMARY_CONTRACTS or GAP_018_PALANTIR_DECISION_IMPACT_AUDITS.",
+      "urls": [
+        "https://www.cafc.uscourts.gov/opinions-orders/palantir_17-1465.opinion.9-13-18.pdf"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_PALANTIR_DECISION_OS",
+        "ARC_CORPORATE_DECISION_SUPPORT_ADOPTION"
+      ],
+      "decision": "already_represented",
+      "reason": "SIG_2026_NHS_ENGLAND_FDP_EXTENSION_MARCH_2029 records the buyer's extension and the minister's account of transition terms. He distinguished NHS-funded IP from supplier background IP. Neither his assurance nor the extension demonstrates a completed migration. assurance.json separately reviews the US buyer's data-rights problem under SIG_2026_GAO_MAVEN_DATA_RIGHTS; those are not NHS contract terms.",
+      "urls": [
+        "https://hansard.parliament.uk/Commons/2026-11-16/debates/FBAAF525-AB23-4118-9750-2BC93FF9B428/a",
+        "https://www.gao.gov/products/gao-26-107859"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_CLOUD_CAPACITY_VENDOR_LOCKIN",
+        "ARC_OPEN_WEIGHT_EXIT_OR_DEPENDENCE"
+      ],
+      "decision": "already_represented",
+      "reason": "For a cloud customer, provider switching duties are recorded in SIG_2025_EU_DATA_ACT_CLOUD_SWITCHING. For a model operator, downloadable weights and training documentation are recorded in SIG_2025_APERTUS_OPEN_MODEL_RECIPE_RELEASE. Neither establishes a successful workload transfer at equivalent cost; the Apertus release does not supply the recipient's compute.",
+      "urls": [
+        "https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained",
+        "https://ethz.ch/en/news-and-events/eth-news/news/2025/09/press-release-apertus-a-fully-open-transparent-multilingual-language-model.html"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_SOVEREIGN_FLOW_GATING",
+        "ARC_2022_2023_FORMATION_PHASE"
+      ],
+      "decision": "qualify_existing_order",
+      "reason": "Attach the January 2023 variation to SIG_2022_UK_SCAMP_KNOWHOW_BLOCK. It allowed the university to share technology in specified circumstances with ministerial agreement but expressly preserved the block on this acquisition. Neither an absolute ban on sharing nor a reversal of the original decision.",
+      "urls": [
+        "https://assets.publishing.service.gov.uk/media/63c94d55e90e07071b7a4af1/aquisition-scamp5-scamp7-know-how-notice-of-variation-of-final-order-notice-09-01-23__1_.pdf"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_EXPORT_CHIPS_TO_MODELS",
+        "ARC_A800_H800_WORKAROUND_CLOSURE",
+        "ARC_2022_2023_FORMATION_PHASE"
+      ],
+      "decision": "upgrade_existing_sources",
+      "reason": "For SIG_2022_NVIDIA_A800_WORKAROUND, NVIDIA's pre-update filing confirms sales of A800 and H800 in China without the earlier license requirement; it does not date the first sale. For SIG_2023_BIS_OCT_UPDATE_CLOSES_A800_H800, pair the BIS rule with NVIDIA's October 24 filing: NVIDIA reported immediate application to both products on October 23. This establishes a licensing change, not that all shipments ceased.",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000175/nvda-20230730.htm",
+        "https://www.bis.gov/media/documents/advanced-computing-supercomputing-ifr-2023-10-16",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000221/nvda-20231023.htm"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_CONTROL_LEAKS_BUT_POLICES",
+        "ARC_TOLL_AND_THROTTLE"
+      ],
+      "decision": "already_represented",
+      "reason": "The Janford indictment is already SIG_2025_DOJ_JANFORD_GPU_SMUGGLING. DOJ distinguishes allegedly completed exports from attempts that were stopped; neither is a market-wide leakage estimate. The authorization counts in infrastructure.json (SIG_2026_HFAC_CHINA_CHIP_LICENSE_VOLUMES) are not a denominator for illegal shipments. GAP_020_TRANSSHIPMENT_ROUTES_SCALE remains open on this evidence.",
+      "urls": [
+        "https://www.justice.gov/usao-mdfl/pr/us-citizens-and-chinese-nationals-arrested-exporting-artificial-intelligence"
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "id": "SIG_2022_UK_SCAMP_KNOWHOW_BLOCK",
+      "observed_at": "2023-01-09",
+      "title_ru": "Уточнены условия передачи технологии",
+      "title_en": "Variation to the original order",
+      "summary_ru": "Университет может передавать технологию в определённых обстоятельствах с согласия министра; запрет на исходное приобретение сохранён.",
+      "summary_en": "The university may share the technology in specified circumstances with ministerial agreement. The original acquisition remains blocked.",
+      "sources": [
+        {
+          "url": "https://assets.publishing.service.gov.uk/media/63c94d55e90e07071b7a4af1/aquisition-scamp5-scamp7-know-how-notice-of-variation-of-final-order-notice-09-01-23__1_.pdf",
+          "name": "UK government",
+          "date": "2023-01-09",
+          "title": "Variation of final order: SCAMP-5 and SCAMP-7",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "SIG_2022_NVIDIA_A800_WORKAROUND",
+      "observed_at": "2023-08-28",
+      "title_ru": "NVIDIA подтвердила продажи в отчётности",
+      "title_en": "NVIDIA confirms sales in its quarterly filing",
+      "summary_ru": "В форме 10-Q NVIDIA сообщила, что продавала A800 и H800 в Китае без лицензии по прежним требованиям. Дату первой продажи документ не называет.",
+      "summary_en": "NVIDIA’s 10-Q confirmed sales of A800 and H800 products in China outside the earlier licensing requirement. It did not date the first sale.",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000175/nvda-20230730.htm",
+          "name": "NVIDIA",
+          "date": "2023-08-28",
+          "title": "Form 10-Q for the quarter ended July 30, 2023",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "SIG_2023_BIS_OCT_UPDATE_CLOSES_A800_H800",
+      "observed_at": "2023-10-24",
+      "title_ru": "NVIDIA раскрыла дату применения требования к своим продуктам",
+      "title_en": "NVIDIA reports when the licensing requirement applied to its products",
+      "summary_ru": "Согласно форме 8-K, 23 октября компанию уведомили о немедленном применении требования, в том числе к A800 и H800. Это не сообщение о прекращении всех поставок.",
+      "summary_en": "The 8-K reports that NVIDIA was notified on October 23 that licensing took immediate effect for products including A800 and H800. It does not report a halt to all shipments.",
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581023000221/nvda-20231023.htm",
+          "name": "NVIDIA",
+          "date": "2023-10-24",
+          "title": "Form 8-K dated October 24, 2023",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}

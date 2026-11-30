@@ -39,7 +39,7 @@
       "question_en": "Who sets access conditions and what does switching providers require?",
       "tracks": [
         {"id":"jurisdiction","review_tag":"territorial_access","label_ru":"Юрисдикция и доступ","label_en":"Jurisdiction and access","color":"#86611f","arc_ids":["ARC_SOVEREIGN_FLOW_GATING","ARC_EXPORT_CHIPS_TO_MODELS"]},
-        {"id":"cloud_exit","label_ru":"Облака и стоимость выхода","label_en":"Clouds and switching costs","color":"#365f9d","arc_ids":["ARC_CLOUD_CAPACITY_VENDOR_LOCKIN"]},
+        {"id":"cloud_exit","review_tag":"software_supplier_exit","label_ru":"Зависимость от поставщика и стоимость выхода","label_en":"Supplier dependence and switching costs","color":"#365f9d","arc_ids":["ARC_CLOUD_CAPACITY_VENDOR_LOCKIN"]},
         {"id":"model_portability","label_ru":"Открытые веса и переносимость","label_en":"Open weights and portability","color":"#107052","arc_ids":["ARC_OPEN_WEIGHT_EXIT_OR_DEPENDENCE"]},
         {"id":"national_capacity","label_ru":"Национальные мощности и зависимости","label_en":"National capacity and dependencies","color":"#8d4b64","arc_ids":["ARC_GULF_CONDITIONAL_SOVEREIGNTY","ARC_CHINA_COUNTERSTACK_ROUTE_AROUND","ARC_RUSSIA_SELECTIVE_SOVEREIGNTY"]},
         {"id":"resource_base","label_ru":"Энергия и инфраструктура","label_en":"Energy and infrastructure","color":"#24727a","arc_ids":["ARC_ENERGY_GRID_POLITICS"]}

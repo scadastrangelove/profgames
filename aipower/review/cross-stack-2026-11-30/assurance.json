@@ -1,0 +1,390 @@
+{
+  "events": [
+    {
+      "id": "SIG_2026_JP_PROCUREMENT_AUDIT_REVIEW_PRIORITIES",
+      "strange_structures": [
+        "knowledge",
+        "finance"
+      ],
+      "evidence_context_reviewed": [
+        "production"
+      ],
+      "date": "2026-11-12",
+      "title_ru": "При проверке закупок аудиторы сами выбирали дела, но глубина проверки зависела от приоритета ИИ",
+      "title_en": "In a procurement audit, people chose the cases but AI rankings shaped how closely they looked",
+      "summary_ru": "Исследователи Университета Тохоку описали летнюю проверку возможного дробления закупок. После отбора аудиторы рассмотрели около 700 случаев, из них 36 отобрали для подробного изучения, а по четырём запросили документы у подразделений. При большой нагрузке случаям с низким приоритетом уделяли меньше внимания. В одном случае только ответ подразделения прояснил, что предмет, которому модель присвоила высокий приоритет, был расходным материалом.",
+      "summary_en": "Tohoku University researchers traced a summer audit of possible purchase splitting. After filtering, auditors reviewed about 700 cases, took 36 forward for detailed examination and asked departments for documents on four. Lower-ranked cases received less attention where caseloads were large. In one high-priority case, neither model nor auditor recognized a consumable until the department clarified what the item was.",
+      "caveat_ru": "Дата публикации, а не начала проверки. Четыре запроса не означают четыре нарушения. По одной проверке без независимой разметки всех случаев и без учёта рабочего времени нельзя оценить ни долю пропусков, ни экономию труда.",
+      "caveat_en": "Publication date, not the audit start. Four inquiries do not mean four violations. This single audit had neither independent judgments for all candidates nor task-time records; it cannot establish the miss rate or labor savings.",
+      "actors": [
+        "Tohoku University"
+      ],
+      "jurisdictions": [
+        "Japan"
+      ],
+      "arcs": [
+        "ARC_CORPORATE_DECISION_SUPPORT_ADOPTION",
+        "ARC_WORK_COMPETENCE_DISTRIBUTION"
+      ],
+      "stack_layers": [
+        "decision_support_cognition",
+        "data_telemetry"
+      ],
+      "artifact_kind": "research",
+      "date_basis": "journal_publication",
+      "sources": [
+        {
+          "name": "Shota Suzuki and Takuo Suganuma",
+          "title": "Operational Use and AI Governance of LLM-Assisted Split Procurement Detection in University Internal Auditing",
+          "date": "2026-11-12",
+          "url": "https://www.mdpi.com/2079-8954/14/11/1449",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "research"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {
+        "cases_reviewed_approx": 700,
+        "exported_for_detailed_review": 36,
+        "departmental_inquiries": 4
+      }
+    },
+    {
+      "id": "SIG_2026_PROJECT_ZERO_DISCLOSURE_CLOCK",
+      "strange_structures": [
+        "security",
+        "production"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "date": "2026-11-13",
+      "title_ru": "Google Project Zero меняет сроки раскрытия уязвимостей: сначала 90 дней, затем 60 и 30",
+      "title_en": "Google Project Zero changes its disclosure clock: 90 days now, then 60 and 30",
+      "summary_ru": "Project Zero связала рост числа находок с помощью ИИ с трудностями индивидуального согласования сроков. По новому общему правилу команда публикует сведения через 90 дней после уведомления поставщика, без отдельного 30-дневного периода на распространение исправления. Переход на 60 дней назначен на 2 февраля 2027 года, на 30 дней – на 3 января 2028 года.",
+      "summary_en": "Project Zero said AI-assisted discovery had increased report volume and made case-by-case negotiation hard to sustain. Its new default is publication 90 days after notifying a vendor, without a separate 30-day allowance for patch rollout. It scheduled a 60-day default for February 2, 2027 and a 30-day default for January 3, 2028.",
+      "caveat_ru": "Это срок раскрытия сведений самой Project Zero, с исключениями, а не обязанность поставщика исправить ошибку к этой дате. Сокращение срока установки обновлений не измерялось. Опрошенные поставщики предупреждали, что жёсткий срок может вытеснить из очереди более серьёзные проблемы.",
+      "caveat_en": "This is Project Zero's disclosure policy, with exceptions, not a vendor obligation to patch by that date. It does not measure faster installation. Vendors consulted warned that deadline pressure could move less severe reports ahead of more serious ones.",
+      "actors": [
+        "Google"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "arcs": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "stack_layers": [
+        "cyber_security_patch",
+        "governance_law"
+      ],
+      "artifact_kind": "provider_policy",
+      "date_basis": "announcement_date",
+      "sources": [
+        {
+          "name": "Google Project Zero",
+          "title": "Policy and Disclosure: 2026 Edition",
+          "date": "2026-11-13",
+          "url": "https://projectzero.google/2026/11/disclosure-policy.html",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "company"
+      ],
+      "status": "verified",
+      "reported_measurements": {
+        "default_disclosure_days_at_announcement": 90,
+        "scheduled_default_days_2027": 60,
+        "scheduled_default_days_2028": 30
+      },
+      "implementation_stage": "effective",
+      "primary_domain_id": "CYBER_DOMAIN_04_SYSTEMIC_RESILIENCE",
+      "resilience_track_ids": [
+        "RES_TRACK_MAINTENANCE_CAPACITY"
+      ]
+    },
+    {
+      "id": "SIG_2026_BELFER_EXTERNAL_EVALUATION_FOLLOWUP",
+      "strange_structures": [
+        "knowledge",
+        "security"
+      ],
+      "evidence_context_reviewed": [
+        "ecosystem_measurement"
+      ],
+      "date": "2026-11-18",
+      "title_ru": "Авторы исследования нашли соразмерный публичный ответ разработчика на 25 из 179 выводов о существенном риске",
+      "title_en": "Researchers found a proportionate public developer response to 25 of 179 significant-risk findings",
+      "summary_ru": "Авторы доклада Центра Белфера проследили, что происходило после внешних оценок передовых моделей. Из 1 120 выводов в 449 отчётах 179 соответствовали критериям существенного риска. Для 107 из них авторы не нашли публичного ответа компании; ещё в 47 случаях описанная мера была недостаточной по критериям исследования либо компания явно не связала её с выводом оценщиков.",
+      "summary_en": "The authors of a Belfer Center report traced what followed external evaluations of frontier models. Of 1,120 findings in 449 reports, 179 met the study's significant-risk criteria. For 107 they located no public company response; in another 47, the documented action fell short of the study's criteria or the company did not explicitly link it to the finding.",
+      "caveat_ru": "Единица наблюдения – вывод, а не модель или компания. Авторы исключили неанглоязычные отчёты и проверяли открытые материалы по 29 августа 2026 года. Отсутствие публично прослеживаемой меры не означает бездействия; исследование не измеряло фактическое снижение риска.",
+      "caveat_en": "The unit is a finding, not a model or company. The authors excluded non-English reports and checked public evidence through August 29, 2026. Missing public attribution does not rule out private action, and the study did not measure actual risk reduction.",
+      "actors": [
+        "Kunal Singh",
+        "Max Kamachee",
+        "Jonas Raedler",
+        "Stephen Casper"
+      ],
+      "jurisdictions": [],
+      "arcs": [
+        "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL",
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "stack_layers": [
+        "governance_law",
+        "model_weights"
+      ],
+      "artifact_kind": "research",
+      "date_basis": "study_publication",
+      "sources": [
+        {
+          "name": "Belfer Center for Science and International Affairs",
+          "title": "Do Frontier AI Developers Act on Third-party Risk Findings?",
+          "date": "2026-11-18",
+          "url": "https://www.belfercenter.org/research-analysis/do-frontier-ai-developers-act-third-party-risk-findings",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "Kunal Singh, Max Kamachee, Jonas Raedler and Stephen Casper",
+          "title": "Do frontier AI developers act on third-party risk findings? Analyzing publicly available evidence of company responses to evaluations",
+          "date": "2026-11-18",
+          "url": "https://www.belfercenter.org/sites/default/files/2026-11/Belfer_Third-party%20frontier%20AI%20evaluations_3.1.pdf",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "person"
+      ],
+      "status": "verified_as_reported",
+      "reported_measurements": {
+        "reports": 449,
+        "findings": 1120,
+        "significant_risk_findings": 179,
+        "no_public_response_located": 107,
+        "insufficient_or_unattributed": 47,
+        "proportionate_attributable_responses": 25
+      }
+    },
+    {
+      "id": "SIG_2026_CCW_HUMAN_JUDGEMENT_PROTOCOL_MANDATE",
+      "strange_structures": [
+        "security"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "date": "2026-11-20",
+      "title_ru": "Государства одобрили принцип человеческого суждения в отношении автономных вооружений, оставив вопрос о протоколе открытым",
+      "title_en": "States endorse human judgment on autonomous weapons but leave a binding protocol open",
+      "summary_ru": "В Женеве участники Конвенции о конкретных видах обычного оружия одобрили положения, согласно которым для соблюдения международного гуманитарного права необходимы контроль и человеческое суждение, а ответственность нельзя передать машине. Конференция поручила группе экспертов подготовить консенсусный доклад к совещанию 2028 года и рекомендовать форму документа, в том числе решить, стоит ли принимать обязательный протокол.",
+      "summary_en": "In Geneva, parties to the Convention on Certain Conventional Weapons endorsed elements stating that compliance with humanitarian law requires control and human judgment and that accountability cannot pass to a machine. They tasked experts with reporting by consensus to the 2028 meeting and recommending the form of an instrument, including whether it should be a binding protocol.",
+      "caveat_ru": "Принят мандат на дальнейшую работу, а не новый запрет. Одобренный текст допускает прямой или косвенный контроль; это не требование отдельного одобрения человеком каждого решения и не проверка практики национальных вооружённых сил.",
+      "caveat_en": "The conference adopted a work mandate, not a new prohibition. The endorsed text allows direct or indirect control; it neither requires separate human approval of each decision nor verifies national military practice.",
+      "actors": [
+        "High Contracting Parties to the Convention on Certain Conventional Weapons"
+      ],
+      "jurisdictions": [],
+      "arcs": [
+        "ARC_WAR_DATA_FLYWHEEL"
+      ],
+      "stack_layers": [
+        "governance_law",
+        "decision_support_cognition"
+      ],
+      "artifact_kind": "political_declaration",
+      "date_basis": "adoption_date",
+      "sources": [
+        {
+          "name": "CCW Seventh Review Conference",
+          "title": "Final document of the Seventh Review Conference (CCW/CONF.VII/CRP.1/Rev.3), Decision 1",
+          "date": "2026-11-20",
+          "url": "https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-SeventhReview_Conference_%282026%29/CCW-CONF.VII-CRP.1-Rev.3.pdf",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "name": "CCW Group of Governmental Experts",
+          "title": "Report of the 2024-2025-2026 sessions (CCW/GGE.1/2026/3), paragraphs 28, 34 and 40-41",
+          "date": "2026-09-14",
+          "url": "https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-Group_of_Governmental_Experts_on_Lethal_Autonomous_Weapons_Systems_%282026%29/CCW-GGE.1-2026-3-Advance_copy.pdf",
+          "type": "Primary source",
+          "source_class": "original publication",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A",
+      "actor_types": [
+        "multilateral"
+      ],
+      "status": "verified",
+      "reported_measurements": {
+        "interim_update_year": 2027,
+        "consensus_report_due_year": 2028
+      },
+      "implementation_stage": "adopted"
+    },
+    {
+      "id": "SIG_2026_NCSC_AGENT_ASSISTED_INCIDENT_TREND",
+      "date": "2026-11-24",
+      "date_basis": "publication_date",
+      "title_ru": "Британский NCSC сообщил о росте наблюдаемых атак с участием ИИ с сентября",
+      "title_en": "UK NCSC reports an increase in observed AI-assisted attacks since September",
+      "summary_ru": "По данным NCSC, с сентября центр наблюдал заметный рост атак с участием ИИ. В части расследованных случаев были перебои в работе или компрометация систем; в последующей активности могли участвовать как агенты, так и люди.",
+      "summary_en": "NCSC reported a marked rise in AI-assisted attacks it had seen since September. Some cases resulted in service downtime or compromise; subsequent activity could involve agents or people.",
+      "caveat_ru": "Центр не привёл размер выборки или базу сравнения. Наблюдения не дают оценки частоты атак во всём интернете или доли полностью автономных операций.",
+      "caveat_en": "No case count or denominator was given. This does not estimate internet-wide prevalence or the share of fully autonomous operations.",
+      "actors": [
+        "UK National Cyber Security Centre"
+      ],
+      "actor_types": [
+        "government"
+      ],
+      "jurisdictions": [
+        "UK"
+      ],
+      "arcs": [
+        "ARC_CYBER_CLAIM_TO_CAVEAT",
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "stack_layers": [
+        "cyber_security_patch"
+      ],
+      "strange_structures": [
+        "security"
+      ],
+      "evidence_context_reviewed": [
+        "production"
+      ],
+      "primary_domain_id": "CYBER_DOMAIN_04_SYSTEMIC_RESILIENCE",
+      "cyber_role_ids": [
+        "AI_ROLE_ATTACK_ENABLER"
+      ],
+      "artifact_kind": "risk_report",
+      "implementation_stage": "published",
+      "sources": [
+        {
+          "name": "UK NCSC",
+          "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+          "date": "2026-11-24",
+          "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+          "type": "Primary source",
+          "source_class": "agency report",
+          "primary_or_secondary": "primary",
+          "checked_at": "2026-11-30"
+        }
+      ],
+      "confidence": "A"
+    }
+  ],
+  "links": [
+    {
+      "source": "SIG_2026_JP_PROCUREMENT_AUDIT_REVIEW_PRIORITIES",
+      "target": "SIG_2026_DWP_ADVANCES_REVIEW_CONTINUATION",
+      "relation": "context_for",
+      "ru": "В британской системе сотрудник не видит оценку риска. В японской проверке аудиторы видели приоритет и меняли глубину проверки. Окончательное решение в обоих случаях оставалось за человеком, но порядок распределения внимания различался.",
+      "en": "UK benefit staff did not see the risk score. The Japanese auditors saw the priority and adjusted review depth. Both retained final judgment, but the ranking reached the decision maker differently."
+    },
+    {
+      "source": "SIG_2026_PROJECT_ZERO_DISCLOSURE_CLOCK",
+      "target": "SIG_2026_CHROME_AI_SECURITY_FIX_THROUGHPUT",
+      "relation": "context_for",
+      "ru": "Chrome подсчитывал исправления в выпусках. Project Zero задаёт срок от сообщения поставщику до публикации. Ни число исправлений, ни такой срок не показывают, когда обновились пользователи.",
+      "en": "Chrome counted fixes in releases; Project Zero sets the time from vendor notification to publication. Neither measure gives the time users took to install updates."
+    },
+    {
+      "source": "SIG_2026_PROJECT_ZERO_DISCLOSURE_CLOCK",
+      "target": "SIG_2026_BOE_PATCHING_OPERATIONAL_RISK",
+      "relation": "context_for",
+      "ru": "Банк Англии описал риск сбоев при ускоренных обновлениях. Project Zero зафиксировала другую цену спешки: поставщики предупреждали, что дедлайн может изменить приоритеты независимо от серьёзности проблемы.",
+      "en": "The Bank of England identified outage risk during accelerated updates. Project Zero recorded a separate trade-off: vendors warned that a deadline could reorder fixes independently of severity."
+    },
+    {
+      "source": "SIG_2026_BELFER_EXTERNAL_EVALUATION_FOLLOWUP",
+      "target": "SIG_2024_UK_AISI_PREDEPLOYMENT_MODEL_ACCESS",
+      "relation": "context_for",
+      "ru": "Ранний доступ позволяет институту провести проверку. Исследование ставит следующий, отдельный вопрос: можно ли по открытым данным связать конкретную меру разработчика с выводом внешнего оценщика?",
+      "en": "Early access lets an institute test a model. The study asks a separate follow-up question: can an outside observer trace a specific developer action back to an evaluator's finding?"
+    },
+    {
+      "source": "SIG_2026_CCW_HUMAN_JUDGEMENT_PROTOCOL_MANDATE",
+      "target": "SIG_2026_PUBLIC_SUPPORT_MILITARY_AI_NINE_COUNTRIES",
+      "relation": "context_for",
+      "ru": "Опрос выявил особые опасения по поводу полностью автономного применения силы. Решение конференции показывает, по чему договорились государства: роль человеческого суждения признана, обязательная форма будущего документа не согласована.",
+      "en": "The survey found particular unease about fully autonomous force. The conference identifies what states actually agreed: a role for human judgment, but no agreement yet on a binding protocol."
+    },
+    {
+      "source": "SIG_2026_NCSC_AGENT_ASSISTED_INCIDENT_TREND",
+      "target": "SIG_2026_JADEPUFFER_AGENTIC_EXTORTION",
+      "relation": "context_for",
+      "ru": "Отчёт центра охватывает несколько наблюдений, а техническая атрибуция отдельного инцидента имеет другие границы. Связь между операторами не установлена.",
+      "en": "The agency reports multiple observations; the separate incident has a different attribution scope. No shared operator is established."
+    }
+  ],
+  "review": [
+    {
+      "arcs": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "decision": "already_covered",
+      "reason": "Chrome's July release count is already SIG_2026_CHROME_AI_SECURITY_FIX_THROUGHPUT. Do not count it a second time as evidence that the November disclosure deadline accelerated installation.",
+      "urls": [
+        "https://blog.google/security/chrome-stronger-with-every-update/"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_PALANTIR_DECISION_OS",
+        "ARC_CORPORATE_DECISION_SUPPORT_ADOPTION"
+      ],
+      "decision": "already_covered",
+      "reason": "GAO-26-107859 is the source behind SIG_2026_GAO_MAVEN_DATA_RIGHTS. Its acquisition examples do not constitute a new November award or independent confirmation of portability. The Japanese study instead concerns an audit of purchases, not the purchase of AI.",
+      "urls": [
+        "https://www.gao.gov/products/gao-26-107859"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_CORPORATE_DECISION_SUPPORT_ADOPTION",
+        "ARC_PALANTIR_DECISION_OS"
+      ],
+      "decision": "context_only",
+      "reason": "The OECD procurement chapter discusses acquiring access to evaluation evidence through contracts. Its US examples summarize the OMB memorandum and GSA draft already in v0.63; the chapter is not a signed contract or a finding that buyers obtained the data.",
+      "urls": [
+        "https://www.oecd.org/en/publications/approaches-to-measuring-the-impact-of-artificial-intelligence-in-government_ce9b3ad9-en/full-report/component-7.html"
+      ]
+    },
+    {
+      "arcs": [
+        "ARC_WAR_DATA_FLYWHEEL",
+        "ARC_PALANTIR_DECISION_OS"
+      ],
+      "decision": "scope_limit",
+      "reason": "The CCW decision concerns autonomous weapons, not every military decision-support platform. Geneva is the conference venue, not a Swiss national adoption. Do not infer a procurement ban or platform-level compliance finding for Maven.",
+      "urls": [
+        "https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-SeventhReview_Conference_%282026%29/CCW-CONF.VII-CRP.1-Rev.3.pdf",
+        "https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-Group_of_Governmental_Experts_on_Lethal_Autonomous_Weapons_Systems_%282026%29/CCW-GGE.1-2026-3-Advance_copy.pdf"
+      ]
+    }
+  ]
+}
