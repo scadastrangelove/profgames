@@ -1,4 +1,4 @@
-"""Smoke-test actual v0.64 HTML routes in Chrome, without a server."""
+"""Smoke-test actual atlas HTML routes in Chrome, without a server."""
 import json
 import sys
 from pathlib import Path
@@ -8,8 +8,13 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT/'scripts'))
 from migrate_cross_stack import packet
 
+from migrate_crypto_signals import packet as crypto_packet
+
 review = packet()
+review['events'].extend(crypto_packet()['events'])
 views = {
+    'SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING': ('economy',),
+    'SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE': ('knowledge',),
     'SIG_2026_ANTHROPIC_INTERNAL_SOFTWARE_SUBSTITUTION': ('sovereignty','economy'),
     'SIG_2026_CORNELL_BIASED_AUTOCOMPLETE_ATTITUDES': ('knowledge','delegation'),
     'SIG_2025_CAISI_KIMI_LANGUAGE_ALIGNMENT': ('knowledge','delegation'),

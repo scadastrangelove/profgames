@@ -1,9 +1,13 @@
-# AI Power Atlas — v0.64
+# AI Power Atlas — v0.65
 
-**Двуязычный исследовательский атлас структурной власти и киберустойчивости ИИ. Сборка: 30 ноября 2026 года.**
+**Двуязычный исследовательский атлас структурной власти и киберустойчивости ИИ. Сборка: 7 декабря 2026 года.**
 Как модели меняют выбор пользователя, кто задаёт темп разработки и какие зависимости сохраняются при смене платформы.
 
-В JSON сохранены **722 записи событий, 79 тезисов и 32 проверяемых утверждения, 30 сюжетных арок, 1800 связей и 1118 уникальных URL источников**. На экране 721 событие: один дублирующий ID сохранён как совместимая ссылка. Статусы тезисов: 50 подтверждены, 27 подтверждены частично, 2 спорны.
+В JSON сохранены **727 записей событий, 79 тезисов и 32 проверяемых утверждения, 30 сюжетных арок, 1813 связей и 1128 уникальных URL источников**. На экране 726 событий: один дублирующий ID сохранён как совместимая ссылка. Статусы тезисов: 50 подтверждены, 27 подтверждены частично, 2 спорны.
+
+## Что изменено в v0.65
+
+Пять событий: закрытое раскрытие лабораторий, рекомендация властей США, независимые решения Chrome и Mozilla и рыночная реакция BTC. [Источники и проверка цифр / sources and market attribution](review/crypto-signals-2026-12-07/README.md).
 
 ## Что изменено в v0.64
 
@@ -37,7 +41,7 @@ English: nine new judicial events and a twelve-record court lens separate reques
 
 [Источники, ограничения и проверки v0.60](review/judicial-power-2026-11-17/README.md).
 
-Текущие команды: `python3 -B scripts/build.py`, `python3 -B scripts/validate.py`, `python3 -B scripts/migrate_cross_stack.py`, `node --test tests/global_courts_test.js`, `node --test tests/lenses_test.js tests/audit_navigation_test.js tests/audit_visuals_test.js`. Версионные тесты прежних выпусков запускаются на их снимках.
+Текущие команды: `python3 -B scripts/build.py`, `python3 -B scripts/validate.py`, `python3 -B scripts/migrate_crypto_signals.py`, `node --test tests/global_courts_test.js`, `node --test tests/lenses_test.js tests/audit_navigation_test.js tests/audit_visuals_test.js`. Версионные тесты прежних выпусков запускаются на их снимках.
 
 ## Что изменено в v0.59
 

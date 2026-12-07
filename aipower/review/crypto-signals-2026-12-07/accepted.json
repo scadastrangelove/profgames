@@ -1,0 +1,385 @@
+{
+  "date": "2026-12-07",
+  "events": [
+    {
+      "date_basis": "public_confirmation_of_earlier_private_disclosure",
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [
+        "US"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "confidence": "A",
+      "id": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+      "date": "2026-12-05",
+      "actors": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "arcs": [
+        "ARC_QUIET_ACCESS_CONTROL",
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION",
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "stack_layers": [
+        "cyber_security_patch",
+        "model_weights"
+      ],
+      "strange_structures": [
+        "knowledge",
+        "security"
+      ],
+      "primary_domain_id": "CYBER_DOMAIN_02_CAPABILITY_GOVERNANCE",
+      "artifact_kind": "disclosure",
+      "title_ru": "OpenAI и Anthropic подтвердили закрытое раскрытие результатов криптоанализа властям США",
+      "title_en": "OpenAI and Anthropic confirm private disclosure of cryptographic findings to the US government",
+      "summary_ru": "При раздельных испытаниях невыпущенных моделей исследователи двух лабораторий нашли математические слабости в некоторой используемой криптографии. По их словам, они уведомили США, согласовывали объём и сроки публичного раскрытия и ограничили доступ к результатам. Собственную миграцию на постквантовую криптографию обе компании перенесли на первую половину 2027 года; критические системы планируют перевести раньше.",
+      "summary_en": "Researchers at the two labs separately reported mathematical weaknesses in some deployed cryptography while testing unreleased models. The labs said they privately notified the US government, consulted it on what to disclose and when, and restricted access to the results. Both moved their own post-quantum migration target to the first half of 2027, earlier for critical systems.",
+      "caveat_ru": "5 декабря датировано совместное публичное сообщение. У властей сведения были уже 2 декабря. Точные даты и методы не раскрыты; взлом RSA-2048 или Bitcoin не заявлен. По оценке авторов, эти находки не затрагивают стандарты PQC NIST и не относятся к отдельным работам Anthropic по решёткам.",
+      "caveat_en": "December 5 dates the public confirmation. The government already had the information on December 2. Methods and exact dates were withheld; no break of RSA-2048 or Bitcoin was claimed. The labs distinguished these results from Anthropic’s lattice papers and said NIST PQC standards were unaffected.",
+      "sources": [
+        {
+          "name": "OpenAI and Anthropic",
+          "title": "Joint statement on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "date": "2026-12-05",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "joint laboratory statement",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "name": "Office of the National Cyber Director, NSA and CISA",
+          "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+          "date": "2026-12-02",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "government statement",
+          "checked_at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "date_basis": "source_publication_date",
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [
+        "US"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "confidence": "A",
+      "id": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+      "date": "2026-12-02",
+      "actors": [
+        "Office of the National Cyber Director",
+        "NSA",
+        "CISA"
+      ],
+      "actor_types": [
+        "government",
+        "military_security"
+      ],
+      "arcs": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "stack_layers": [
+        "governance_law",
+        "cyber_security_patch"
+      ],
+      "strange_structures": [
+        "security",
+        "knowledge"
+      ],
+      "primary_domain_id": "CYBER_DOMAIN_03_NATIONAL_DEFENSE",
+      "artifact_kind": "guidance",
+      "normative_force": "advisory",
+      "implementation_stage": "published",
+      "title_ru": "Власти США призвали ускорить переход на постквантовую криптографию после закрытых сообщений лабораторий",
+      "title_en": "US agencies call for faster post-quantum migration after private disclosures by AI labs",
+      "summary_ru": "ONCD, NSA и CISA подтвердили получение сведений о рисках для некоторых действующих криптосистем. Они призвали государство и индустрию ускорить уже начатую модернизацию, не усматривая немедленной массовой угрозы.",
+      "summary_en": "ONCD, NSA and CISA acknowledged private industry disclosures affecting some deployed cryptography. They urged government and industry to accelerate modernization already under way, while assessing that there was no immediate widespread threat.",
+      "caveat_ru": "Миграция планировалась до этих сообщений. Совместное заявление не устанавливает для всех организаций обязательный срок и не называет уязвимый алгоритм.",
+      "caveat_en": "The migration predates these disclosures. The joint statement neither identifies a vulnerable algorithm nor imposes a universal deadline.",
+      "sources": [
+        {
+          "name": "Office of the National Cyber Director, NSA and CISA",
+          "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+          "date": "2026-12-02",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "government statement",
+          "checked_at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "date_basis": "source_publication_date",
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [
+        "US"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "confidence": "A",
+      "id": "SIG_2026_CHROME_P256_CA_TRUST_DEADLINE",
+      "date": "2026-12-03",
+      "actors": [
+        "Google"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "arcs": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "stack_layers": [
+        "cyber_security_patch",
+        "governance_law"
+      ],
+      "strange_structures": [
+        "security",
+        "production"
+      ],
+      "primary_domain_id": "CYBER_DOMAIN_04_SYSTEMIC_RESILIENCE",
+      "artifact_kind": "provider_policy",
+      "implementation_stage": "announced",
+      "normative_force": "conditional",
+      "title_ru": "Chrome назначил срок смены правил доверия для удостоверяющих центров с ключами P-256",
+      "title_en": "Chrome announces a deadline for changing default trust in P-256 certificate authorities",
+      "summary_ru": "С 15 марта 2027 года Chrome намерен показывать полноэкранное предупреждение при посещении сайтов, если в цепочке сертификата есть удостоверяющий центр с ключом ECDSA P-256. Владельцам затронутых сайтов понадобится другая цепочка, чтобы сохранить доверие браузера по умолчанию.",
+      "summary_en": "Beginning March 15, 2027, Chrome intends to show a full-page warning for sites whose certificate chains include a CA using an ECDSA P-256 key. Affected sites need a replacement chain to retain default browser trust.",
+      "caveat_ru": "Для собственных серверных ключей P-256 Google рекомендует миграцию. Это не общий запрет таких ключей и не свидетельство практического взлома кривой. 3 декабря было объявлено будущее правило.",
+      "caveat_en": "Google recommends moving server keys away from P-256. The CA rule is neither a blanket ban on such server keys nor evidence of a practical break. December 3 is the announcement, not enforcement.",
+      "reported_measurements": {
+        "planned_ca_distrust_from": "2027-03-15"
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "title": "Keeping HTTPS Connections Safe in Chrome",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+          "date": "2026-12-03",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "browser vendor announcement",
+          "checked_at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "date_basis": "source_publication_date",
+      "jurisdictions": [
+        "US"
+      ],
+      "actor_jurisdictions": [
+        "US"
+      ],
+      "evidence_context_reviewed": [
+        "governance_document"
+      ],
+      "confidence": "A",
+      "id": "SIG_2026_MOZILLA_PQC_ACCELERATION",
+      "date": "2026-12-03",
+      "actors": [
+        "Mozilla"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "arcs": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+        "ARC_QUIET_ACCESS_CONTROL"
+      ],
+      "stack_layers": [
+        "cyber_security_patch",
+        "data_telemetry"
+      ],
+      "strange_structures": [
+        "knowledge",
+        "security"
+      ],
+      "primary_domain_id": "CYBER_DOMAIN_04_SYSTEMIC_RESILIENCE",
+      "artifact_kind": "provider_policy",
+      "implementation_stage": "announced",
+      "title_ru": "Mozilla ускорила постквантовую миграцию, не получив подробностей находок",
+      "title_en": "Mozilla accelerates post-quantum deployment without access to the findings",
+      "summary_ru": "После рекомендации NSA команда Firefox объявила об ускорении миграции. Mozilla прямо указала, что ей не раскрыли суть находок. Для соединений без гибридного постквантового обмена ключами команда планирует предпочитать P-384 перед X25519 и P-256.",
+      "summary_en": "Firefox engineers cited the NSA advisory in accelerating their migration and explicitly said the nature of the discoveries had not been disclosed to Mozilla. Where hybrid post-quantum key exchange is unavailable, the team plans to prefer P-384 over X25519 and P-256.",
+      "caveat_ru": "Mozilla описала собственную оценку риска и меры предосторожности, а не независимую проверку закрытых результатов. Это не мартовское правило Chrome о сертификатах удостоверяющих центров.",
+      "caveat_en": "Mozilla described a precaution and its own risk assessment, not an independent verification of the private findings. Its key-exchange decision is distinct from Chrome’s March CA trust policy.",
+      "sources": [
+        {
+          "name": "Mozilla",
+          "title": "Accelerating our post-quantum transition",
+          "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+          "date": "2026-12-03",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "browser vendor announcement",
+          "checked_at": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "date_basis": "end_of_measured_december_market_window",
+      "jurisdictions": [],
+      "actor_jurisdictions": [],
+      "evidence_context_reviewed": [
+        "ecosystem_measurement"
+      ],
+      "confidence": "B",
+      "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+      "date": "2026-12-04",
+      "actors": [
+        "CoinShares"
+      ],
+      "actor_types": [
+        "financial_institution"
+      ],
+      "geographic_scopes": [
+        "Global"
+      ],
+      "arcs": [
+        "ARC_CYBER_CLAIM_TO_CAVEAT"
+      ],
+      "lens_tags": [
+        "market_risk_repricing"
+      ],
+      "stack_layers": [
+        "finance_rent",
+        "cyber_security_patch"
+      ],
+      "strange_structures": [
+        "finance",
+        "knowledge"
+      ],
+      "artifact_kind": "market_observation",
+      "title_ru": "Опасения из-за ИИ-криптоанализа усилили распродажу биткоина, по оценке участников рынка",
+      "title_en": "Market observers link the bitcoin sell-off to fears about AI-assisted cryptanalysis",
+      "summary_ru": "После публичных предупреждений о криптографии глава исследований CoinShares Джеймс Баттерфилл связал распродажу BTC с тем, что рынок воспринял долгосрочный риск как немедленный. Между суточными срезами 2 и 4 декабря капитализация BTC снизилась с $1,184 трлн до $912,6 млрд (на 22,9%). К моменту совместного заявления лабораторий 5 декабря эта переоценка уже произошла.",
+      "summary_en": "After public encryption warnings, CoinShares research head James Butterfill described the BTC sell-off as investors treating a longer-term risk as immediate. Between the December 2 and 4 snapshots, BTC market capitalization fell from $1.184 trillion to $912.6 billion (22.9%). This repricing preceded the labs’ December 5 public statement.",
+      "caveat_ru": "Цифры относятся к капитализации биткоина, не к оттоку денег и не ко всему рынку. За 31 октября – 6 декабря снижение составило $623,1 млрд (40,0%). Оценка участника рынка связывает опасения с декабрьской распродажей, но не измеряет вклад новостей и не устанавливает намерения вызвать панику.",
+      "caveat_en": "These are changes in BTC market capitalization, not cash outflows or the whole crypto market. From October 31 to December 6 the decline was $623.1 billion (40.0%). The market commentary links fears to the December sell-off but does not quantify the news effect or establish intent to cause panic.",
+      "reported_measurements": {
+        "btc_market_cap_usd_oct31": 1556853894721.85,
+        "btc_market_cap_usd_dec02": 1184419612682.8,
+        "btc_market_cap_usd_dec04": 912605348964.79,
+        "btc_market_cap_usd_dec06": 933744562985.69
+      },
+      "sources": [
+        {
+          "name": "CoinMarketCap",
+          "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-12-04",
+          "url": "https://coinmarketcap.com/historical/20261204/",
+          "date": "2026-12-04",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "historical market data",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "name": "CoinMarketCap",
+          "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-12-02",
+          "url": "https://coinmarketcap.com/historical/20261202/",
+          "date": "2026-12-02",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "historical market data",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "name": "CoinDesk",
+          "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+          "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+          "date": "2026-12-03",
+          "type": "Secondary source",
+          "primary_or_secondary": "secondary",
+          "source_class": "interview with CoinShares research head",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "name": "Associated Press",
+          "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+          "url": "https://apnews.com/article/27811f66e81c3ed966f9b9dcf3a27bcd",
+          "date": "2026-12-04",
+          "type": "Secondary source",
+          "primary_or_secondary": "secondary",
+          "source_class": "contemporaneous market reporting",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "name": "CoinMarketCap",
+          "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-10-31",
+          "url": "https://coinmarketcap.com/historical/20261031/",
+          "date": "2026-10-31",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "historical market data",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "name": "CoinMarketCap",
+          "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-12-06",
+          "url": "https://coinmarketcap.com/historical/20261206/",
+          "date": "2026-12-06",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "historical market data",
+          "checked_at": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "source": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+      "target": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+      "relation": "context_for",
+      "ru": "Закрытое уведомление предшествовало реакции властей 2 декабря; подтверждение лабораторий опубликовано 5 декабря.",
+      "en": "The private disclosure preceded the December 2 advisory; the labs confirmed it publicly on December 5."
+    },
+    {
+      "source": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+      "target": "SIG_2026_MOZILLA_PQC_ACCELERATION",
+      "relation": "sets_up",
+      "ru": "Mozilla прямо сослалась на предупреждение NSA как повод ускорить миграцию.",
+      "en": "Mozilla explicitly cited the NSA warning as the reason to accelerate deployment."
+    },
+    {
+      "source": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+      "target": "SIG_2026_CHROME_P256_CA_TRUST_DEADLINE",
+      "relation": "context_for",
+      "ru": "Chrome объявил собственный срок для цепочек доверия; федеральный орган этот срок не устанавливал.",
+      "en": "Chrome set its own CA trust deadline; the federal advisory did not impose that date."
+    },
+    {
+      "source": "SIG_2026_CHROME_P256_CA_TRUST_DEADLINE",
+      "target": "SIG_2026_MOZILLA_PQC_ACCELERATION",
+      "relation": "parallel",
+      "ru": "Оба браузера меняют правила защиты. Chrome объявил срок для ключей УЦ; Mozilla меняет предпочтения при обмене ключами.",
+      "en": "The browsers are changing different controls: CA trust in Chrome and key-exchange preferences in Firefox."
+    },
+    {
+      "source": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+      "target": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+      "relation": "context_for",
+      "ru": "По оценке опрошенных участников рынка, опасения после публичных предупреждений усилили распродажу. Какая доля движения цены объясняется новостями, неизвестно.",
+      "en": "Market interviews link the public warnings to selling pressure. No estimate isolates their share of the price movement."
+    }
+  ],
+  "updates": []
+}

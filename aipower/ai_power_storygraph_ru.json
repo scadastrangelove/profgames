@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "ИИ-стек как структурная власть — Combined Master Pack",
-    "version": "0.64",
+    "version": "0.65",
     "created_at": "2026-06-28",
-    "updated_at": "2026-11-30",
+    "updated_at": "2026-12-07",
     "schema_version": "ai_stack_structural_power.v0.39.0-2026-09-14",
     "display_title_ru": "ИИ-стек: четыре структуры власти на одном КПП",
     "display_title_en": "AI stack: four structures of power at one checkpoint",
@@ -12,6 +12,16 @@
     "source_pack": "ai_power_storygraph_ru.json",
     "method": "ProfGames-style layered organization. Merge of: (a) v0.4 operational pack (evidence/timeline/claim_checks/country_cards/cyber_pack/cognitive_security/critical_decision_use/palantir_case/weekly_memo/gaps), (b) v0.2 factcheck layer (claims with recommended_phrasing_ru/counterarguments/recommendations), (c) new v0.3 research closing the Stanford-tables and chip-license gaps and adding model-layer export-control claims.",
     "changelog": [
+      {
+        "version": "0.65",
+        "date": "2026-12-07",
+        "added_evidence": 5,
+        "updated_evidence": 0,
+        "added_claims": 0,
+        "added_story_arcs": 0,
+        "added_story_edges": 13,
+        "description": "Private crypto disclosures, government guidance, browser trust and bitcoin risk repricing."
+      },
       {
         "version": "0.64",
         "date": "2026-11-30",
@@ -1474,26 +1484,26 @@
         "EU GenAI4EU"
       ]
     },
-    "total_evidence_items": 722,
-    "total_timeline_items": 722,
+    "total_evidence_items": 727,
+    "total_timeline_items": 727,
     "total_story_arcs": 30,
-    "total_story_edges": 1800,
+    "total_story_edges": 1813,
     "cyber_framework_version": "2.2",
-    "cyber_framework_event_count": 268,
-    "total_events": 722,
+    "cyber_framework_event_count": 272,
+    "total_events": 727,
     "total_claims": 79,
     "total_claim_checks": 32,
     "total_arcs": 30,
-    "total_edges": 1800,
+    "total_edges": 1813,
     "total_thesis_nodes": 5,
-    "source_count": 1118,
+    "source_count": 1128,
     "by_status": {
       "verified": 155,
       "partially_verified": 33,
       "needs_correction": 1,
       "verified_as_reported_not_primary_order": 1,
       "reported_unconfirmed": 3,
-      "verified_as_reported": 323,
+      "verified_as_reported": 328,
       "disputed_capability_claim": 1,
       "verified_as_speech_not_as_fact": 6,
       "verified_preprint": 18,
@@ -1622,8 +1632,8 @@
       "service_reinstated": 1
     },
     "by_confidence": {
-      "A": 283,
-      "B": 344,
+      "A": 287,
+      "B": 345,
       "C": 39,
       "D_for_capability_claim_B_for_speech_event": 1,
       "D": 9,
@@ -1659,7 +1669,7 @@
       "needs_correction": 1,
       "verified_as_reported_not_primary_order": 1,
       "reported_unconfirmed": 3,
-      "verified_as_reported": 323,
+      "verified_as_reported": 328,
       "disputed_capability_claim": 1,
       "verified_as_speech_not_as_fact": 6,
       "verified_preprint": 18,
@@ -157814,6 +157824,1097 @@
         "ARC_2022_2023_FORMATION_PHASE"
       ],
       "context_arc_ids": []
+    },
+    {
+      "id": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+      "kind": "event",
+      "date": "2026-12-05",
+      "year": 2026,
+      "source_date": "2026-12-05",
+      "date_basis": "public_confirmation_of_earlier_private_disclosure",
+      "date_status": "source_backed",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "source_name": "OpenAI and Anthropic",
+      "source_type_raw": "joint laboratory statement",
+      "source_type": "Primary source",
+      "primary_or_secondary": "primary",
+      "actor": "OpenAI, Anthropic",
+      "actor_raw": "OpenAI, Anthropic",
+      "actors_raw": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "actors": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "actor_facets_legacy": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "actor_facets": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "actor_entities": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "actor_jurisdictions": [
+        "US"
+      ],
+      "geography_raw": [
+        "US"
+      ],
+      "geography": [
+        "US"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "regions": [],
+      "locations": [],
+      "institutional_scopes": [],
+      "geo_context": [],
+      "geographic_scopes": [
+        "National"
+      ],
+      "geography_unclassified": [],
+      "actor_unclassified": [],
+      "actor_classification_status": "resolved",
+      "geography_classification_status": "resolved",
+      "evidence_context": [
+        "governance_document"
+      ],
+      "evidence_method": "primary_source_review",
+      "stack_layer": [
+        "cyber_security_patch",
+        "model_weights"
+      ],
+      "stack_layers": [
+        "cyber_security_patch",
+        "model_weights"
+      ],
+      "strange_structure": [
+        "knowledge",
+        "security"
+      ],
+      "strange_structures": [
+        "knowledge",
+        "security"
+      ],
+      "research_question": [],
+      "exact_quote_short": "",
+      "numbers": {},
+      "money_status": "",
+      "confidence": "A",
+      "evidence_level": "A",
+      "status": "verified_as_reported",
+      "cyber_domain_ids": [
+        "CYBER_DOMAIN_02_CAPABILITY_GOVERNANCE"
+      ],
+      "cyber_subdomain_ids": [],
+      "cyber_role_ids": [],
+      "cyber_access_principal": false,
+      "primary_domain_id": "CYBER_DOMAIN_02_CAPABILITY_GOVERNANCE",
+      "artifact_kind": "disclosure",
+      "normative_force": "not_applicable",
+      "implementation_stage": "reported",
+      "delegated_authority": "not_applicable",
+      "editorial_priority": 2,
+      "sources": [
+        {
+          "name": "OpenAI and Anthropic",
+          "title": "Joint statement on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "date": "2026-12-05",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "joint laboratory statement",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "name": "Office of the National Cyber Director, NSA and CISA",
+          "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+          "date": "2026-12-02",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "government statement",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "edgeIds": [
+        "EDGE_V065_001",
+        "EDGE_V065_002",
+        "EDGE_V065_003",
+        "EDGE_V065_009"
+      ],
+      "arcIds": [
+        "ARC_QUIET_ACCESS_CONTROL",
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION",
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "arcFamilyIds": [
+        "ARC_FAMILY_ACCESS_CONTROL",
+        "ARC_FAMILY_DECISION_DATA_FINANCE",
+        "ARC_FAMILY_CYBER_COGNITION_WAR"
+      ],
+      "relationTypes": [
+        "part_of_arc",
+        "context_for"
+      ],
+      "research_updates": [
+        "crypto-signals-2026-12-07"
+      ],
+      "classification_review": {
+        "date": "2026-12-07",
+        "independent_replication": false,
+        "source_content_reviewed": true
+      },
+      "governance_scale": "not_applicable",
+      "behavioral_mechanism_ids": [],
+      "behavioral_status": [],
+      "agent_population_scope": "not_applicable",
+      "shared_writable_state": "unknown",
+      "oversight_target": [
+        "institutional_process"
+      ],
+      "motivation_basis": "no_motivation_claim",
+      "behavior_track_ids": [],
+      "behavior_origin": "not_applicable",
+      "concealment_targets": [
+        "none"
+      ],
+      "persistence_media": [
+        "not_established"
+      ],
+      "goal_source": "not_applicable",
+      "candidate_evidence_tier": "primary_source_reviewed",
+      "title_ru": "OpenAI и Anthropic подтвердили закрытое раскрытие результатов криптоанализа властям США",
+      "title_en": "OpenAI and Anthropic confirm private disclosure of cryptographic findings to the US government",
+      "title": "OpenAI и Anthropic подтвердили закрытое раскрытие результатов криптоанализа властям США",
+      "summary_ru": "При раздельных испытаниях невыпущенных моделей исследователи двух лабораторий нашли математические слабости в некоторой используемой криптографии. По их словам, они уведомили США, согласовывали объём и сроки публичного раскрытия и ограничили доступ к результатам. Собственную миграцию на постквантовую криптографию обе компании перенесли на первую половину 2027 года; критические системы планируют перевести раньше.",
+      "summary_en": "Researchers at the two labs separately reported mathematical weaknesses in some deployed cryptography while testing unreleased models. The labs said they privately notified the US government, consulted it on what to disclose and when, and restricted access to the results. Both moved their own post-quantum migration target to the first half of 2027, earlier for critical systems.",
+      "summary": "При раздельных испытаниях невыпущенных моделей исследователи двух лабораторий нашли математические слабости в некоторой используемой криптографии. По их словам, они уведомили США, согласовывали объём и сроки публичного раскрытия и ограничили доступ к результатам. Собственную миграцию на постквантовую криптографию обе компании перенесли на первую половину 2027 года; критические системы планируют перевести раньше.",
+      "claim_supported_ru": "При раздельных испытаниях невыпущенных моделей исследователи двух лабораторий нашли математические слабости в некоторой используемой криптографии. По их словам, они уведомили США, согласовывали объём и сроки публичного раскрытия и ограничили доступ к результатам. Собственную миграцию на постквантовую криптографию обе компании перенесли на первую половину 2027 года; критические системы планируют перевести раньше.",
+      "claim_supported_en": "Researchers at the two labs separately reported mathematical weaknesses in some deployed cryptography while testing unreleased models. The labs said they privately notified the US government, consulted it on what to disclose and when, and restricted access to the results. Both moved their own post-quantum migration target to the first half of 2027, earlier for critical systems.",
+      "claim_supported": "При раздельных испытаниях невыпущенных моделей исследователи двух лабораторий нашли математические слабости в некоторой используемой криптографии. По их словам, они уведомили США, согласовывали объём и сроки публичного раскрытия и ограничили доступ к результатам. Собственную миграцию на постквантовую криптографию обе компании перенесли на первую половину 2027 года; критические системы планируют перевести раньше.",
+      "notes_ru": "",
+      "notes_en": "",
+      "notes": "",
+      "caveat_ru": "5 декабря датировано совместное публичное сообщение. У властей сведения были уже 2 декабря. Точные даты и методы не раскрыты; взлом RSA-2048 или Bitcoin не заявлен. По оценке авторов, эти находки не затрагивают стандарты PQC NIST и не относятся к отдельным работам Anthropic по решёткам.",
+      "caveat_en": "December 5 dates the public confirmation. The government already had the information on December 2. Methods and exact dates were withheld; no break of RSA-2048 or Bitcoin was claimed. The labs distinguished these results from Anthropic’s lattice papers and said NIST PQC standards were unaffected.",
+      "caveat": "5 декабря датировано совместное публичное сообщение. У властей сведения были уже 2 декабря. Точные даты и методы не раскрыты; взлом RSA-2048 или Bitcoin не заявлен. По оценке авторов, эти находки не затрагивают стандарты PQC NIST и не относятся к отдельным работам Anthropic по решёткам.",
+      "corroboration_needed_ru": "",
+      "corroboration_needed_en": "",
+      "corroboration_needed": "",
+      "claim_challenged_ru": "",
+      "claim_challenged_en": "",
+      "claim_challenged": "",
+      "scope_ru": "OpenAI и Anthropic подтвердили закрытое раскрытие результатов криптоанализа властям США",
+      "scope_en": "OpenAI and Anthropic confirm private disclosure of cryptographic findings to the US government",
+      "scope": "OpenAI и Anthropic подтвердили закрытое раскрытие результатов криптоанализа властям США",
+      "caveats_ru": [
+        "5 декабря датировано совместное публичное сообщение. У властей сведения были уже 2 декабря. Точные даты и методы не раскрыты; взлом RSA-2048 или Bitcoin не заявлен. По оценке авторов, эти находки не затрагивают стандарты PQC NIST и не относятся к отдельным работам Anthropic по решёткам."
+      ],
+      "caveats_en": [
+        "December 5 dates the public confirmation. The government already had the information on December 2. Methods and exact dates were withheld; no break of RSA-2048 or Bitcoin was claimed. The labs distinguished these results from Anthropic’s lattice papers and said NIST PQC standards were unaffected."
+      ],
+      "caveats": [
+        "5 декабря датировано совместное публичное сообщение. У властей сведения были уже 2 декабря. Точные даты и методы не раскрыты; взлом RSA-2048 или Bitcoin не заявлен. По оценке авторов, эти находки не затрагивают стандарты PQC NIST и не относятся к отдельным работам Anthropic по решёткам."
+      ],
+      "safe_wording_ru": "При раздельных испытаниях невыпущенных моделей исследователи двух лабораторий нашли математические слабости в некоторой используемой криптографии. По их словам, они уведомили США, согласовывали объём и сроки публичного раскрытия и ограничили доступ к результатам. Собственную миграцию на постквантовую криптографию обе компании перенесли на первую половину 2027 года; критические системы планируют перевести раньше.",
+      "safe_wording_en": "Researchers at the two labs separately reported mathematical weaknesses in some deployed cryptography while testing unreleased models. The labs said they privately notified the US government, consulted it on what to disclose and when, and restricted access to the results. Both moved their own post-quantum migration target to the first half of 2027, earlier for critical systems.",
+      "safe_wording": "При раздельных испытаниях невыпущенных моделей исследователи двух лабораторий нашли математические слабости в некоторой используемой криптографии. По их словам, они уведомили США, согласовывали объём и сроки публичного раскрытия и ограничили доступ к результатам. Собственную миграцию на постквантовую криптографию обе компании перенесли на первую половину 2027 года; критические системы планируют перевести раньше.",
+      "role_basis_ru": "",
+      "role_basis_en": "",
+      "role_basis": "",
+      "editorial_rationale_ru": "5 декабря датировано совместное публичное сообщение. У властей сведения были уже 2 декабря. Точные даты и методы не раскрыты; взлом RSA-2048 или Bitcoin не заявлен. По оценке авторов, эти находки не затрагивают стандарты PQC NIST и не относятся к отдельным работам Anthropic по решёткам.",
+      "editorial_rationale_en": "December 5 dates the public confirmation. The government already had the information on December 2. Methods and exact dates were withheld; no break of RSA-2048 or Bitcoin was claimed. The labs distinguished these results from Anthropic’s lattice papers and said NIST PQC standards were unaffected.",
+      "editorial_rationale": "5 декабря датировано совместное публичное сообщение. У властей сведения были уже 2 декабря. Точные даты и методы не раскрыты; взлом RSA-2048 или Bitcoin не заявлен. По оценке авторов, эти находки не затрагивают стандарты PQC NIST и не относятся к отдельным работам Anthropic по решёткам.",
+      "date_precision": "day",
+      "story_primary_arc_id": "ARC_QUIET_ACCESS_CONTROL",
+      "story_secondary_arc_ids": [
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION",
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "route_eligible_arc_ids": [
+        "ARC_QUIET_ACCESS_CONTROL",
+        "ARC_KNOWLEDGE_PRODUCTION_VALIDATION",
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "context_arc_ids": []
+    },
+    {
+      "id": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+      "kind": "event",
+      "date": "2026-12-02",
+      "year": 2026,
+      "source_date": "2026-12-02",
+      "date_basis": "source_publication_date",
+      "date_status": "source_backed",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "source_name": "Office of the National Cyber Director, NSA and CISA",
+      "source_type_raw": "government statement",
+      "source_type": "Primary source",
+      "primary_or_secondary": "primary",
+      "actor": "Office of the National Cyber Director, NSA, CISA",
+      "actor_raw": "Office of the National Cyber Director, NSA, CISA",
+      "actors_raw": [
+        "Office of the National Cyber Director",
+        "NSA",
+        "CISA"
+      ],
+      "actors": [
+        "Office of the National Cyber Director",
+        "NSA",
+        "CISA"
+      ],
+      "actor_facets_legacy": [
+        "Office of the National Cyber Director",
+        "NSA",
+        "CISA"
+      ],
+      "actor_facets": [
+        "Office of the National Cyber Director",
+        "NSA",
+        "CISA"
+      ],
+      "actor_entities": [
+        "Office of the National Cyber Director",
+        "NSA",
+        "CISA"
+      ],
+      "actor_types": [
+        "government",
+        "military_security"
+      ],
+      "actor_jurisdictions": [
+        "US"
+      ],
+      "geography_raw": [
+        "US"
+      ],
+      "geography": [
+        "US"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "regions": [],
+      "locations": [],
+      "institutional_scopes": [],
+      "geo_context": [],
+      "geographic_scopes": [
+        "National"
+      ],
+      "geography_unclassified": [],
+      "actor_unclassified": [],
+      "actor_classification_status": "resolved",
+      "geography_classification_status": "resolved",
+      "evidence_context": [
+        "governance_document"
+      ],
+      "evidence_method": "primary_source_review",
+      "stack_layer": [
+        "governance_law",
+        "cyber_security_patch"
+      ],
+      "stack_layers": [
+        "governance_law",
+        "cyber_security_patch"
+      ],
+      "strange_structure": [
+        "security",
+        "knowledge"
+      ],
+      "strange_structures": [
+        "security",
+        "knowledge"
+      ],
+      "research_question": [],
+      "exact_quote_short": "",
+      "numbers": {},
+      "money_status": "",
+      "confidence": "A",
+      "evidence_level": "A",
+      "status": "verified_as_reported",
+      "cyber_domain_ids": [
+        "CYBER_DOMAIN_03_NATIONAL_DEFENSE"
+      ],
+      "cyber_subdomain_ids": [],
+      "cyber_role_ids": [],
+      "cyber_access_principal": false,
+      "primary_domain_id": "CYBER_DOMAIN_03_NATIONAL_DEFENSE",
+      "artifact_kind": "guidance",
+      "normative_force": "advisory",
+      "implementation_stage": "published",
+      "delegated_authority": "not_applicable",
+      "editorial_priority": 2,
+      "sources": [
+        {
+          "name": "Office of the National Cyber Director, NSA and CISA",
+          "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+          "date": "2026-12-02",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "government statement",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "edgeIds": [
+        "EDGE_V065_004",
+        "EDGE_V065_009",
+        "EDGE_V065_010",
+        "EDGE_V065_011",
+        "EDGE_V065_013"
+      ],
+      "arcIds": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "arcFamilyIds": [
+        "ARC_FAMILY_CYBER_COGNITION_WAR"
+      ],
+      "relationTypes": [
+        "part_of_arc",
+        "context_for",
+        "sets_up"
+      ],
+      "research_updates": [
+        "crypto-signals-2026-12-07"
+      ],
+      "classification_review": {
+        "date": "2026-12-07",
+        "independent_replication": false,
+        "source_content_reviewed": true
+      },
+      "governance_scale": "not_applicable",
+      "behavioral_mechanism_ids": [],
+      "behavioral_status": [],
+      "agent_population_scope": "not_applicable",
+      "shared_writable_state": "unknown",
+      "oversight_target": [
+        "institutional_process"
+      ],
+      "motivation_basis": "no_motivation_claim",
+      "behavior_track_ids": [],
+      "behavior_origin": "not_applicable",
+      "concealment_targets": [
+        "none"
+      ],
+      "persistence_media": [
+        "not_established"
+      ],
+      "goal_source": "not_applicable",
+      "candidate_evidence_tier": "primary_source_reviewed",
+      "title_ru": "Власти США призвали ускорить переход на постквантовую криптографию после закрытых сообщений лабораторий",
+      "title_en": "US agencies call for faster post-quantum migration after private disclosures by AI labs",
+      "title": "Власти США призвали ускорить переход на постквантовую криптографию после закрытых сообщений лабораторий",
+      "summary_ru": "ONCD, NSA и CISA подтвердили получение сведений о рисках для некоторых действующих криптосистем. Они призвали государство и индустрию ускорить уже начатую модернизацию, не усматривая немедленной массовой угрозы.",
+      "summary_en": "ONCD, NSA and CISA acknowledged private industry disclosures affecting some deployed cryptography. They urged government and industry to accelerate modernization already under way, while assessing that there was no immediate widespread threat.",
+      "summary": "ONCD, NSA и CISA подтвердили получение сведений о рисках для некоторых действующих криптосистем. Они призвали государство и индустрию ускорить уже начатую модернизацию, не усматривая немедленной массовой угрозы.",
+      "claim_supported_ru": "ONCD, NSA и CISA подтвердили получение сведений о рисках для некоторых действующих криптосистем. Они призвали государство и индустрию ускорить уже начатую модернизацию, не усматривая немедленной массовой угрозы.",
+      "claim_supported_en": "ONCD, NSA and CISA acknowledged private industry disclosures affecting some deployed cryptography. They urged government and industry to accelerate modernization already under way, while assessing that there was no immediate widespread threat.",
+      "claim_supported": "ONCD, NSA и CISA подтвердили получение сведений о рисках для некоторых действующих криптосистем. Они призвали государство и индустрию ускорить уже начатую модернизацию, не усматривая немедленной массовой угрозы.",
+      "notes_ru": "",
+      "notes_en": "",
+      "notes": "",
+      "caveat_ru": "Миграция планировалась до этих сообщений. Совместное заявление не устанавливает для всех организаций обязательный срок и не называет уязвимый алгоритм.",
+      "caveat_en": "The migration predates these disclosures. The joint statement neither identifies a vulnerable algorithm nor imposes a universal deadline.",
+      "caveat": "Миграция планировалась до этих сообщений. Совместное заявление не устанавливает для всех организаций обязательный срок и не называет уязвимый алгоритм.",
+      "corroboration_needed_ru": "",
+      "corroboration_needed_en": "",
+      "corroboration_needed": "",
+      "claim_challenged_ru": "",
+      "claim_challenged_en": "",
+      "claim_challenged": "",
+      "scope_ru": "Власти США призвали ускорить переход на постквантовую криптографию после закрытых сообщений лабораторий",
+      "scope_en": "US agencies call for faster post-quantum migration after private disclosures by AI labs",
+      "scope": "Власти США призвали ускорить переход на постквантовую криптографию после закрытых сообщений лабораторий",
+      "caveats_ru": [
+        "Миграция планировалась до этих сообщений. Совместное заявление не устанавливает для всех организаций обязательный срок и не называет уязвимый алгоритм."
+      ],
+      "caveats_en": [
+        "The migration predates these disclosures. The joint statement neither identifies a vulnerable algorithm nor imposes a universal deadline."
+      ],
+      "caveats": [
+        "Миграция планировалась до этих сообщений. Совместное заявление не устанавливает для всех организаций обязательный срок и не называет уязвимый алгоритм."
+      ],
+      "safe_wording_ru": "ONCD, NSA и CISA подтвердили получение сведений о рисках для некоторых действующих криптосистем. Они призвали государство и индустрию ускорить уже начатую модернизацию, не усматривая немедленной массовой угрозы.",
+      "safe_wording_en": "ONCD, NSA and CISA acknowledged private industry disclosures affecting some deployed cryptography. They urged government and industry to accelerate modernization already under way, while assessing that there was no immediate widespread threat.",
+      "safe_wording": "ONCD, NSA и CISA подтвердили получение сведений о рисках для некоторых действующих криптосистем. Они призвали государство и индустрию ускорить уже начатую модернизацию, не усматривая немедленной массовой угрозы.",
+      "role_basis_ru": "",
+      "role_basis_en": "",
+      "role_basis": "",
+      "editorial_rationale_ru": "Миграция планировалась до этих сообщений. Совместное заявление не устанавливает для всех организаций обязательный срок и не называет уязвимый алгоритм.",
+      "editorial_rationale_en": "The migration predates these disclosures. The joint statement neither identifies a vulnerable algorithm nor imposes a universal deadline.",
+      "editorial_rationale": "Миграция планировалась до этих сообщений. Совместное заявление не устанавливает для всех организаций обязательный срок и не называет уязвимый алгоритм.",
+      "date_precision": "day",
+      "story_primary_arc_id": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "story_secondary_arc_ids": [],
+      "route_eligible_arc_ids": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "context_arc_ids": []
+    },
+    {
+      "id": "SIG_2026_CHROME_P256_CA_TRUST_DEADLINE",
+      "kind": "event",
+      "date": "2026-12-03",
+      "year": 2026,
+      "source_date": "2026-12-03",
+      "date_basis": "source_publication_date",
+      "date_status": "source_backed",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "source_name": "Google",
+      "source_type_raw": "browser vendor announcement",
+      "source_type": "Primary source",
+      "primary_or_secondary": "primary",
+      "actor": "Google",
+      "actor_raw": "Google",
+      "actors_raw": [
+        "Google"
+      ],
+      "actors": [
+        "Google"
+      ],
+      "actor_facets_legacy": [
+        "Google"
+      ],
+      "actor_facets": [
+        "Google"
+      ],
+      "actor_entities": [
+        "Google"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "actor_jurisdictions": [
+        "US"
+      ],
+      "geography_raw": [
+        "US"
+      ],
+      "geography": [
+        "US"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "regions": [],
+      "locations": [],
+      "institutional_scopes": [],
+      "geo_context": [],
+      "geographic_scopes": [
+        "National"
+      ],
+      "geography_unclassified": [],
+      "actor_unclassified": [],
+      "actor_classification_status": "resolved",
+      "geography_classification_status": "resolved",
+      "evidence_context": [
+        "governance_document"
+      ],
+      "evidence_method": "primary_source_review",
+      "stack_layer": [
+        "cyber_security_patch",
+        "governance_law"
+      ],
+      "stack_layers": [
+        "cyber_security_patch",
+        "governance_law"
+      ],
+      "strange_structure": [
+        "security",
+        "production"
+      ],
+      "strange_structures": [
+        "security",
+        "production"
+      ],
+      "research_question": [],
+      "exact_quote_short": "",
+      "numbers": {
+        "planned_ca_distrust_from": "2027-03-15"
+      },
+      "money_status": "",
+      "confidence": "A",
+      "evidence_level": "A",
+      "status": "verified_as_reported",
+      "cyber_domain_ids": [
+        "CYBER_DOMAIN_04_SYSTEMIC_RESILIENCE"
+      ],
+      "cyber_subdomain_ids": [],
+      "cyber_role_ids": [],
+      "cyber_access_principal": false,
+      "primary_domain_id": "CYBER_DOMAIN_04_SYSTEMIC_RESILIENCE",
+      "artifact_kind": "provider_policy",
+      "normative_force": "conditional",
+      "implementation_stage": "announced",
+      "delegated_authority": "not_applicable",
+      "editorial_priority": 2,
+      "sources": [
+        {
+          "name": "Google",
+          "title": "Keeping HTTPS Connections Safe in Chrome",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+          "date": "2026-12-03",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "browser vendor announcement",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "edgeIds": [
+        "EDGE_V065_005",
+        "EDGE_V065_011",
+        "EDGE_V065_012"
+      ],
+      "arcIds": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "arcFamilyIds": [
+        "ARC_FAMILY_CYBER_COGNITION_WAR"
+      ],
+      "relationTypes": [
+        "part_of_arc",
+        "context_for",
+        "parallel"
+      ],
+      "research_updates": [
+        "crypto-signals-2026-12-07"
+      ],
+      "classification_review": {
+        "date": "2026-12-07",
+        "independent_replication": false,
+        "source_content_reviewed": true
+      },
+      "governance_scale": "not_applicable",
+      "behavioral_mechanism_ids": [],
+      "behavioral_status": [],
+      "agent_population_scope": "not_applicable",
+      "shared_writable_state": "unknown",
+      "oversight_target": [
+        "institutional_process"
+      ],
+      "motivation_basis": "no_motivation_claim",
+      "behavior_track_ids": [],
+      "behavior_origin": "not_applicable",
+      "concealment_targets": [
+        "none"
+      ],
+      "persistence_media": [
+        "not_established"
+      ],
+      "goal_source": "not_applicable",
+      "candidate_evidence_tier": "primary_source_reviewed",
+      "title_ru": "Chrome назначил срок смены правил доверия для удостоверяющих центров с ключами P-256",
+      "title_en": "Chrome announces a deadline for changing default trust in P-256 certificate authorities",
+      "title": "Chrome назначил срок смены правил доверия для удостоверяющих центров с ключами P-256",
+      "summary_ru": "С 15 марта 2027 года Chrome намерен показывать полноэкранное предупреждение при посещении сайтов, если в цепочке сертификата есть удостоверяющий центр с ключом ECDSA P-256. Владельцам затронутых сайтов понадобится другая цепочка, чтобы сохранить доверие браузера по умолчанию.",
+      "summary_en": "Beginning March 15, 2027, Chrome intends to show a full-page warning for sites whose certificate chains include a CA using an ECDSA P-256 key. Affected sites need a replacement chain to retain default browser trust.",
+      "summary": "С 15 марта 2027 года Chrome намерен показывать полноэкранное предупреждение при посещении сайтов, если в цепочке сертификата есть удостоверяющий центр с ключом ECDSA P-256. Владельцам затронутых сайтов понадобится другая цепочка, чтобы сохранить доверие браузера по умолчанию.",
+      "claim_supported_ru": "С 15 марта 2027 года Chrome намерен показывать полноэкранное предупреждение при посещении сайтов, если в цепочке сертификата есть удостоверяющий центр с ключом ECDSA P-256. Владельцам затронутых сайтов понадобится другая цепочка, чтобы сохранить доверие браузера по умолчанию.",
+      "claim_supported_en": "Beginning March 15, 2027, Chrome intends to show a full-page warning for sites whose certificate chains include a CA using an ECDSA P-256 key. Affected sites need a replacement chain to retain default browser trust.",
+      "claim_supported": "С 15 марта 2027 года Chrome намерен показывать полноэкранное предупреждение при посещении сайтов, если в цепочке сертификата есть удостоверяющий центр с ключом ECDSA P-256. Владельцам затронутых сайтов понадобится другая цепочка, чтобы сохранить доверие браузера по умолчанию.",
+      "notes_ru": "",
+      "notes_en": "",
+      "notes": "",
+      "caveat_ru": "Для собственных серверных ключей P-256 Google рекомендует миграцию. Это не общий запрет таких ключей и не свидетельство практического взлома кривой. 3 декабря было объявлено будущее правило.",
+      "caveat_en": "Google recommends moving server keys away from P-256. The CA rule is neither a blanket ban on such server keys nor evidence of a practical break. December 3 is the announcement, not enforcement.",
+      "caveat": "Для собственных серверных ключей P-256 Google рекомендует миграцию. Это не общий запрет таких ключей и не свидетельство практического взлома кривой. 3 декабря было объявлено будущее правило.",
+      "corroboration_needed_ru": "",
+      "corroboration_needed_en": "",
+      "corroboration_needed": "",
+      "claim_challenged_ru": "",
+      "claim_challenged_en": "",
+      "claim_challenged": "",
+      "scope_ru": "Chrome назначил срок смены правил доверия для удостоверяющих центров с ключами P-256",
+      "scope_en": "Chrome announces a deadline for changing default trust in P-256 certificate authorities",
+      "scope": "Chrome назначил срок смены правил доверия для удостоверяющих центров с ключами P-256",
+      "caveats_ru": [
+        "Для собственных серверных ключей P-256 Google рекомендует миграцию. Это не общий запрет таких ключей и не свидетельство практического взлома кривой. 3 декабря было объявлено будущее правило."
+      ],
+      "caveats_en": [
+        "Google recommends moving server keys away from P-256. The CA rule is neither a blanket ban on such server keys nor evidence of a practical break. December 3 is the announcement, not enforcement."
+      ],
+      "caveats": [
+        "Для собственных серверных ключей P-256 Google рекомендует миграцию. Это не общий запрет таких ключей и не свидетельство практического взлома кривой. 3 декабря было объявлено будущее правило."
+      ],
+      "safe_wording_ru": "С 15 марта 2027 года Chrome намерен показывать полноэкранное предупреждение при посещении сайтов, если в цепочке сертификата есть удостоверяющий центр с ключом ECDSA P-256. Владельцам затронутых сайтов понадобится другая цепочка, чтобы сохранить доверие браузера по умолчанию.",
+      "safe_wording_en": "Beginning March 15, 2027, Chrome intends to show a full-page warning for sites whose certificate chains include a CA using an ECDSA P-256 key. Affected sites need a replacement chain to retain default browser trust.",
+      "safe_wording": "С 15 марта 2027 года Chrome намерен показывать полноэкранное предупреждение при посещении сайтов, если в цепочке сертификата есть удостоверяющий центр с ключом ECDSA P-256. Владельцам затронутых сайтов понадобится другая цепочка, чтобы сохранить доверие браузера по умолчанию.",
+      "role_basis_ru": "",
+      "role_basis_en": "",
+      "role_basis": "",
+      "editorial_rationale_ru": "Для собственных серверных ключей P-256 Google рекомендует миграцию. Это не общий запрет таких ключей и не свидетельство практического взлома кривой. 3 декабря было объявлено будущее правило.",
+      "editorial_rationale_en": "Google recommends moving server keys away from P-256. The CA rule is neither a blanket ban on such server keys nor evidence of a practical break. December 3 is the announcement, not enforcement.",
+      "editorial_rationale": "Для собственных серверных ключей P-256 Google рекомендует миграцию. Это не общий запрет таких ключей и не свидетельство практического взлома кривой. 3 декабря было объявлено будущее правило.",
+      "date_precision": "day",
+      "story_primary_arc_id": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "story_secondary_arc_ids": [],
+      "route_eligible_arc_ids": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK"
+      ],
+      "context_arc_ids": []
+    },
+    {
+      "id": "SIG_2026_MOZILLA_PQC_ACCELERATION",
+      "kind": "event",
+      "date": "2026-12-03",
+      "year": 2026,
+      "source_date": "2026-12-03",
+      "date_basis": "source_publication_date",
+      "date_status": "source_backed",
+      "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+      "source_name": "Mozilla",
+      "source_type_raw": "browser vendor announcement",
+      "source_type": "Primary source",
+      "primary_or_secondary": "primary",
+      "actor": "Mozilla",
+      "actor_raw": "Mozilla",
+      "actors_raw": [
+        "Mozilla"
+      ],
+      "actors": [
+        "Mozilla"
+      ],
+      "actor_facets_legacy": [
+        "Mozilla"
+      ],
+      "actor_facets": [
+        "Mozilla"
+      ],
+      "actor_entities": [
+        "Mozilla"
+      ],
+      "actor_types": [
+        "company"
+      ],
+      "actor_jurisdictions": [
+        "US"
+      ],
+      "geography_raw": [
+        "US"
+      ],
+      "geography": [
+        "US"
+      ],
+      "jurisdictions": [
+        "US"
+      ],
+      "regions": [],
+      "locations": [],
+      "institutional_scopes": [],
+      "geo_context": [],
+      "geographic_scopes": [
+        "National"
+      ],
+      "geography_unclassified": [],
+      "actor_unclassified": [],
+      "actor_classification_status": "resolved",
+      "geography_classification_status": "resolved",
+      "evidence_context": [
+        "governance_document"
+      ],
+      "evidence_method": "primary_source_review",
+      "stack_layer": [
+        "cyber_security_patch",
+        "data_telemetry"
+      ],
+      "stack_layers": [
+        "cyber_security_patch",
+        "data_telemetry"
+      ],
+      "strange_structure": [
+        "knowledge",
+        "security"
+      ],
+      "strange_structures": [
+        "knowledge",
+        "security"
+      ],
+      "research_question": [],
+      "exact_quote_short": "",
+      "numbers": {},
+      "money_status": "",
+      "confidence": "A",
+      "evidence_level": "A",
+      "status": "verified_as_reported",
+      "cyber_domain_ids": [
+        "CYBER_DOMAIN_04_SYSTEMIC_RESILIENCE"
+      ],
+      "cyber_subdomain_ids": [],
+      "cyber_role_ids": [],
+      "cyber_access_principal": false,
+      "primary_domain_id": "CYBER_DOMAIN_04_SYSTEMIC_RESILIENCE",
+      "artifact_kind": "provider_policy",
+      "normative_force": "not_applicable",
+      "implementation_stage": "announced",
+      "delegated_authority": "not_applicable",
+      "editorial_priority": 2,
+      "sources": [
+        {
+          "name": "Mozilla",
+          "title": "Accelerating our post-quantum transition",
+          "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+          "date": "2026-12-03",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "browser vendor announcement",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "edgeIds": [
+        "EDGE_V065_006",
+        "EDGE_V065_007",
+        "EDGE_V065_010",
+        "EDGE_V065_012"
+      ],
+      "arcIds": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+        "ARC_QUIET_ACCESS_CONTROL"
+      ],
+      "arcFamilyIds": [
+        "ARC_FAMILY_CYBER_COGNITION_WAR",
+        "ARC_FAMILY_ACCESS_CONTROL"
+      ],
+      "relationTypes": [
+        "part_of_arc",
+        "sets_up",
+        "parallel"
+      ],
+      "research_updates": [
+        "crypto-signals-2026-12-07"
+      ],
+      "classification_review": {
+        "date": "2026-12-07",
+        "independent_replication": false,
+        "source_content_reviewed": true
+      },
+      "governance_scale": "not_applicable",
+      "behavioral_mechanism_ids": [],
+      "behavioral_status": [],
+      "agent_population_scope": "not_applicable",
+      "shared_writable_state": "unknown",
+      "oversight_target": [
+        "institutional_process"
+      ],
+      "motivation_basis": "no_motivation_claim",
+      "behavior_track_ids": [],
+      "behavior_origin": "not_applicable",
+      "concealment_targets": [
+        "none"
+      ],
+      "persistence_media": [
+        "not_established"
+      ],
+      "goal_source": "not_applicable",
+      "candidate_evidence_tier": "primary_source_reviewed",
+      "title_ru": "Mozilla ускорила постквантовую миграцию, не получив подробностей находок",
+      "title_en": "Mozilla accelerates post-quantum deployment without access to the findings",
+      "title": "Mozilla ускорила постквантовую миграцию, не получив подробностей находок",
+      "summary_ru": "После рекомендации NSA команда Firefox объявила об ускорении миграции. Mozilla прямо указала, что ей не раскрыли суть находок. Для соединений без гибридного постквантового обмена ключами команда планирует предпочитать P-384 перед X25519 и P-256.",
+      "summary_en": "Firefox engineers cited the NSA advisory in accelerating their migration and explicitly said the nature of the discoveries had not been disclosed to Mozilla. Where hybrid post-quantum key exchange is unavailable, the team plans to prefer P-384 over X25519 and P-256.",
+      "summary": "После рекомендации NSA команда Firefox объявила об ускорении миграции. Mozilla прямо указала, что ей не раскрыли суть находок. Для соединений без гибридного постквантового обмена ключами команда планирует предпочитать P-384 перед X25519 и P-256.",
+      "claim_supported_ru": "После рекомендации NSA команда Firefox объявила об ускорении миграции. Mozilla прямо указала, что ей не раскрыли суть находок. Для соединений без гибридного постквантового обмена ключами команда планирует предпочитать P-384 перед X25519 и P-256.",
+      "claim_supported_en": "Firefox engineers cited the NSA advisory in accelerating their migration and explicitly said the nature of the discoveries had not been disclosed to Mozilla. Where hybrid post-quantum key exchange is unavailable, the team plans to prefer P-384 over X25519 and P-256.",
+      "claim_supported": "После рекомендации NSA команда Firefox объявила об ускорении миграции. Mozilla прямо указала, что ей не раскрыли суть находок. Для соединений без гибридного постквантового обмена ключами команда планирует предпочитать P-384 перед X25519 и P-256.",
+      "notes_ru": "",
+      "notes_en": "",
+      "notes": "",
+      "caveat_ru": "Mozilla описала собственную оценку риска и меры предосторожности, а не независимую проверку закрытых результатов. Это не мартовское правило Chrome о сертификатах удостоверяющих центров.",
+      "caveat_en": "Mozilla described a precaution and its own risk assessment, not an independent verification of the private findings. Its key-exchange decision is distinct from Chrome’s March CA trust policy.",
+      "caveat": "Mozilla описала собственную оценку риска и меры предосторожности, а не независимую проверку закрытых результатов. Это не мартовское правило Chrome о сертификатах удостоверяющих центров.",
+      "corroboration_needed_ru": "",
+      "corroboration_needed_en": "",
+      "corroboration_needed": "",
+      "claim_challenged_ru": "",
+      "claim_challenged_en": "",
+      "claim_challenged": "",
+      "scope_ru": "Mozilla ускорила постквантовую миграцию, не получив подробностей находок",
+      "scope_en": "Mozilla accelerates post-quantum deployment without access to the findings",
+      "scope": "Mozilla ускорила постквантовую миграцию, не получив подробностей находок",
+      "caveats_ru": [
+        "Mozilla описала собственную оценку риска и меры предосторожности, а не независимую проверку закрытых результатов. Это не мартовское правило Chrome о сертификатах удостоверяющих центров."
+      ],
+      "caveats_en": [
+        "Mozilla described a precaution and its own risk assessment, not an independent verification of the private findings. Its key-exchange decision is distinct from Chrome’s March CA trust policy."
+      ],
+      "caveats": [
+        "Mozilla описала собственную оценку риска и меры предосторожности, а не независимую проверку закрытых результатов. Это не мартовское правило Chrome о сертификатах удостоверяющих центров."
+      ],
+      "safe_wording_ru": "После рекомендации NSA команда Firefox объявила об ускорении миграции. Mozilla прямо указала, что ей не раскрыли суть находок. Для соединений без гибридного постквантового обмена ключами команда планирует предпочитать P-384 перед X25519 и P-256.",
+      "safe_wording_en": "Firefox engineers cited the NSA advisory in accelerating their migration and explicitly said the nature of the discoveries had not been disclosed to Mozilla. Where hybrid post-quantum key exchange is unavailable, the team plans to prefer P-384 over X25519 and P-256.",
+      "safe_wording": "После рекомендации NSA команда Firefox объявила об ускорении миграции. Mozilla прямо указала, что ей не раскрыли суть находок. Для соединений без гибридного постквантового обмена ключами команда планирует предпочитать P-384 перед X25519 и P-256.",
+      "role_basis_ru": "",
+      "role_basis_en": "",
+      "role_basis": "",
+      "editorial_rationale_ru": "Mozilla описала собственную оценку риска и меры предосторожности, а не независимую проверку закрытых результатов. Это не мартовское правило Chrome о сертификатах удостоверяющих центров.",
+      "editorial_rationale_en": "Mozilla described a precaution and its own risk assessment, not an independent verification of the private findings. Its key-exchange decision is distinct from Chrome’s March CA trust policy.",
+      "editorial_rationale": "Mozilla описала собственную оценку риска и меры предосторожности, а не независимую проверку закрытых результатов. Это не мартовское правило Chrome о сертификатах удостоверяющих центров.",
+      "date_precision": "day",
+      "story_primary_arc_id": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "story_secondary_arc_ids": [
+        "ARC_QUIET_ACCESS_CONTROL"
+      ],
+      "route_eligible_arc_ids": [
+        "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+        "ARC_QUIET_ACCESS_CONTROL"
+      ],
+      "context_arc_ids": []
+    },
+    {
+      "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+      "kind": "event",
+      "date": "2026-12-04",
+      "year": 2026,
+      "source_date": "2026-12-04",
+      "date_basis": "end_of_measured_december_market_window",
+      "date_status": "source_backed",
+      "url": "https://coinmarketcap.com/historical/20261204/",
+      "source_name": "CoinMarketCap",
+      "source_type_raw": "historical market data",
+      "source_type": "Primary source",
+      "primary_or_secondary": "primary",
+      "actor": "CoinShares",
+      "actor_raw": "CoinShares",
+      "actors_raw": [
+        "CoinShares"
+      ],
+      "actors": [
+        "CoinShares"
+      ],
+      "actor_facets_legacy": [
+        "CoinShares"
+      ],
+      "actor_facets": [
+        "CoinShares"
+      ],
+      "actor_entities": [
+        "CoinShares"
+      ],
+      "actor_types": [
+        "financial_institution"
+      ],
+      "actor_jurisdictions": [],
+      "geography_raw": [],
+      "geography": [],
+      "jurisdictions": [],
+      "regions": [],
+      "locations": [],
+      "institutional_scopes": [],
+      "geo_context": [],
+      "geographic_scopes": [
+        "Global"
+      ],
+      "geography_unclassified": [],
+      "actor_unclassified": [],
+      "actor_classification_status": "resolved",
+      "geography_classification_status": "resolved",
+      "evidence_context": [
+        "ecosystem_measurement"
+      ],
+      "evidence_method": "primary_source_review",
+      "stack_layer": [
+        "finance_rent",
+        "cyber_security_patch"
+      ],
+      "stack_layers": [
+        "finance_rent",
+        "cyber_security_patch"
+      ],
+      "strange_structure": [
+        "finance",
+        "knowledge"
+      ],
+      "strange_structures": [
+        "finance",
+        "knowledge"
+      ],
+      "research_question": [],
+      "exact_quote_short": "",
+      "numbers": {
+        "btc_market_cap_usd_oct31": 1556853894721.85,
+        "btc_market_cap_usd_dec02": 1184419612682.8,
+        "btc_market_cap_usd_dec04": 912605348964.79,
+        "btc_market_cap_usd_dec06": 933744562985.69
+      },
+      "money_status": "",
+      "confidence": "B",
+      "evidence_level": "B",
+      "status": "verified_as_reported",
+      "cyber_domain_ids": [],
+      "cyber_subdomain_ids": [],
+      "cyber_role_ids": [],
+      "cyber_access_principal": false,
+      "primary_domain_id": null,
+      "artifact_kind": "market_observation",
+      "normative_force": "not_applicable",
+      "implementation_stage": "reported",
+      "delegated_authority": "not_applicable",
+      "editorial_priority": 2,
+      "sources": [
+        {
+          "name": "CoinMarketCap",
+          "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-12-04",
+          "url": "https://coinmarketcap.com/historical/20261204/",
+          "date": "2026-12-04",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "historical market data",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "name": "CoinMarketCap",
+          "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-12-02",
+          "url": "https://coinmarketcap.com/historical/20261202/",
+          "date": "2026-12-02",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "historical market data",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "name": "CoinDesk",
+          "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+          "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+          "date": "2026-12-03",
+          "type": "Secondary source",
+          "primary_or_secondary": "secondary",
+          "source_class": "interview with CoinShares research head",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "name": "Associated Press",
+          "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+          "url": "https://apnews.com/article/27811f66e81c3ed966f9b9dcf3a27bcd",
+          "date": "2026-12-04",
+          "type": "Secondary source",
+          "primary_or_secondary": "secondary",
+          "source_class": "contemporaneous market reporting",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "name": "CoinMarketCap",
+          "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-10-31",
+          "url": "https://coinmarketcap.com/historical/20261031/",
+          "date": "2026-10-31",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "historical market data",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "name": "CoinMarketCap",
+          "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-12-06",
+          "url": "https://coinmarketcap.com/historical/20261206/",
+          "date": "2026-12-06",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "historical market data",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "edgeIds": [
+        "EDGE_V065_008",
+        "EDGE_V065_013"
+      ],
+      "arcIds": [
+        "ARC_CYBER_CLAIM_TO_CAVEAT"
+      ],
+      "arcFamilyIds": [
+        "ARC_FAMILY_CYBER_COGNITION_WAR"
+      ],
+      "relationTypes": [
+        "part_of_arc",
+        "context_for"
+      ],
+      "research_updates": [
+        "crypto-signals-2026-12-07"
+      ],
+      "classification_review": {
+        "date": "2026-12-07",
+        "independent_replication": false,
+        "source_content_reviewed": true
+      },
+      "governance_scale": "not_applicable",
+      "behavioral_mechanism_ids": [],
+      "behavioral_status": [],
+      "agent_population_scope": "not_applicable",
+      "shared_writable_state": "unknown",
+      "oversight_target": [
+        "institutional_process"
+      ],
+      "motivation_basis": "no_motivation_claim",
+      "behavior_track_ids": [],
+      "behavior_origin": "not_applicable",
+      "concealment_targets": [
+        "none"
+      ],
+      "persistence_media": [
+        "not_established"
+      ],
+      "goal_source": "not_applicable",
+      "candidate_evidence_tier": "primary_source_reviewed",
+      "title_ru": "Опасения из-за ИИ-криптоанализа усилили распродажу биткоина, по оценке участников рынка",
+      "title_en": "Market observers link the bitcoin sell-off to fears about AI-assisted cryptanalysis",
+      "title": "Опасения из-за ИИ-криптоанализа усилили распродажу биткоина, по оценке участников рынка",
+      "summary_ru": "После публичных предупреждений о криптографии глава исследований CoinShares Джеймс Баттерфилл связал распродажу BTC с тем, что рынок воспринял долгосрочный риск как немедленный. Между суточными срезами 2 и 4 декабря капитализация BTC снизилась с $1,184 трлн до $912,6 млрд (на 22,9%). К моменту совместного заявления лабораторий 5 декабря эта переоценка уже произошла.",
+      "summary_en": "After public encryption warnings, CoinShares research head James Butterfill described the BTC sell-off as investors treating a longer-term risk as immediate. Between the December 2 and 4 snapshots, BTC market capitalization fell from $1.184 trillion to $912.6 billion (22.9%). This repricing preceded the labs’ December 5 public statement.",
+      "summary": "После публичных предупреждений о криптографии глава исследований CoinShares Джеймс Баттерфилл связал распродажу BTC с тем, что рынок воспринял долгосрочный риск как немедленный. Между суточными срезами 2 и 4 декабря капитализация BTC снизилась с $1,184 трлн до $912,6 млрд (на 22,9%). К моменту совместного заявления лабораторий 5 декабря эта переоценка уже произошла.",
+      "claim_supported_ru": "После публичных предупреждений о криптографии глава исследований CoinShares Джеймс Баттерфилл связал распродажу BTC с тем, что рынок воспринял долгосрочный риск как немедленный. Между суточными срезами 2 и 4 декабря капитализация BTC снизилась с $1,184 трлн до $912,6 млрд (на 22,9%). К моменту совместного заявления лабораторий 5 декабря эта переоценка уже произошла.",
+      "claim_supported_en": "After public encryption warnings, CoinShares research head James Butterfill described the BTC sell-off as investors treating a longer-term risk as immediate. Between the December 2 and 4 snapshots, BTC market capitalization fell from $1.184 trillion to $912.6 billion (22.9%). This repricing preceded the labs’ December 5 public statement.",
+      "claim_supported": "После публичных предупреждений о криптографии глава исследований CoinShares Джеймс Баттерфилл связал распродажу BTC с тем, что рынок воспринял долгосрочный риск как немедленный. Между суточными срезами 2 и 4 декабря капитализация BTC снизилась с $1,184 трлн до $912,6 млрд (на 22,9%). К моменту совместного заявления лабораторий 5 декабря эта переоценка уже произошла.",
+      "notes_ru": "",
+      "notes_en": "",
+      "notes": "",
+      "caveat_ru": "Цифры относятся к капитализации биткоина, не к оттоку денег и не ко всему рынку. За 31 октября – 6 декабря снижение составило $623,1 млрд (40,0%). Оценка участника рынка связывает опасения с декабрьской распродажей, но не измеряет вклад новостей и не устанавливает намерения вызвать панику.",
+      "caveat_en": "These are changes in BTC market capitalization, not cash outflows or the whole crypto market. From October 31 to December 6 the decline was $623.1 billion (40.0%). The market commentary links fears to the December sell-off but does not quantify the news effect or establish intent to cause panic.",
+      "caveat": "Цифры относятся к капитализации биткоина, не к оттоку денег и не ко всему рынку. За 31 октября – 6 декабря снижение составило $623,1 млрд (40,0%). Оценка участника рынка связывает опасения с декабрьской распродажей, но не измеряет вклад новостей и не устанавливает намерения вызвать панику.",
+      "corroboration_needed_ru": "",
+      "corroboration_needed_en": "",
+      "corroboration_needed": "",
+      "claim_challenged_ru": "",
+      "claim_challenged_en": "",
+      "claim_challenged": "",
+      "scope_ru": "Опасения из-за ИИ-криптоанализа усилили распродажу биткоина, по оценке участников рынка",
+      "scope_en": "Market observers link the bitcoin sell-off to fears about AI-assisted cryptanalysis",
+      "scope": "Опасения из-за ИИ-криптоанализа усилили распродажу биткоина, по оценке участников рынка",
+      "caveats_ru": [
+        "Цифры относятся к капитализации биткоина, не к оттоку денег и не ко всему рынку. За 31 октября – 6 декабря снижение составило $623,1 млрд (40,0%). Оценка участника рынка связывает опасения с декабрьской распродажей, но не измеряет вклад новостей и не устанавливает намерения вызвать панику."
+      ],
+      "caveats_en": [
+        "These are changes in BTC market capitalization, not cash outflows or the whole crypto market. From October 31 to December 6 the decline was $623.1 billion (40.0%). The market commentary links fears to the December sell-off but does not quantify the news effect or establish intent to cause panic."
+      ],
+      "caveats": [
+        "Цифры относятся к капитализации биткоина, не к оттоку денег и не ко всему рынку. За 31 октября – 6 декабря снижение составило $623,1 млрд (40,0%). Оценка участника рынка связывает опасения с декабрьской распродажей, но не измеряет вклад новостей и не устанавливает намерения вызвать панику."
+      ],
+      "safe_wording_ru": "После публичных предупреждений о криптографии глава исследований CoinShares Джеймс Баттерфилл связал распродажу BTC с тем, что рынок воспринял долгосрочный риск как немедленный. Между суточными срезами 2 и 4 декабря капитализация BTC снизилась с $1,184 трлн до $912,6 млрд (на 22,9%). К моменту совместного заявления лабораторий 5 декабря эта переоценка уже произошла.",
+      "safe_wording_en": "After public encryption warnings, CoinShares research head James Butterfill described the BTC sell-off as investors treating a longer-term risk as immediate. Between the December 2 and 4 snapshots, BTC market capitalization fell from $1.184 trillion to $912.6 billion (22.9%). This repricing preceded the labs’ December 5 public statement.",
+      "safe_wording": "После публичных предупреждений о криптографии глава исследований CoinShares Джеймс Баттерфилл связал распродажу BTC с тем, что рынок воспринял долгосрочный риск как немедленный. Между суточными срезами 2 и 4 декабря капитализация BTC снизилась с $1,184 трлн до $912,6 млрд (на 22,9%). К моменту совместного заявления лабораторий 5 декабря эта переоценка уже произошла.",
+      "role_basis_ru": "",
+      "role_basis_en": "",
+      "role_basis": "",
+      "editorial_rationale_ru": "Цифры относятся к капитализации биткоина, не к оттоку денег и не ко всему рынку. За 31 октября – 6 декабря снижение составило $623,1 млрд (40,0%). Оценка участника рынка связывает опасения с декабрьской распродажей, но не измеряет вклад новостей и не устанавливает намерения вызвать панику.",
+      "editorial_rationale_en": "These are changes in BTC market capitalization, not cash outflows or the whole crypto market. From October 31 to December 6 the decline was $623.1 billion (40.0%). The market commentary links fears to the December sell-off but does not quantify the news effect or establish intent to cause panic.",
+      "editorial_rationale": "Цифры относятся к капитализации биткоина, не к оттоку денег и не ко всему рынку. За 31 октября – 6 декабря снижение составило $623,1 млрд (40,0%). Оценка участника рынка связывает опасения с декабрьской распродажей, но не измеряет вклад новостей и не устанавливает намерения вызвать панику.",
+      "date_precision": "day",
+      "story_primary_arc_id": "ARC_CYBER_CLAIM_TO_CAVEAT",
+      "story_secondary_arc_ids": [],
+      "route_eligible_arc_ids": [
+        "ARC_CYBER_CLAIM_TO_CAVEAT"
+      ],
+      "context_arc_ids": [],
+      "lens_tags": [
+        "market_risk_repricing"
+      ]
     }
   ],
   "claims": [
@@ -170554,7 +171655,7 @@
       "arc_type": "statement_walkback",
       "status": "operational_signals_with_autonomy_caveat",
       "start_date": "2024-02-14",
-      "end_date": "2026-11-24",
+      "end_date": "2026-12-04",
       "visual_lanes": [
         "cyber_security_patch",
         "model_weights",
@@ -170656,7 +171757,8 @@
         "SIG_2026_CATHEDRAL_ANTHROPIC_THIRD_PARTY_ACCESS",
         "SIG_2026_GPT6_CYBER_RESTRICTED_RELEASE",
         "SIG_2026_VULNCHECK_ANTHROPIC_442_CVE_COHORT",
-        "SIG_2026_NCSC_AGENT_ASSISTED_INCIDENT_TREND"
+        "SIG_2026_NCSC_AGENT_ASSISTED_INCIDENT_TREND",
+        "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING"
       ],
       "counterpoints": [
         "Независимый разбор Hugging Face усиливает доказательность инцидента, но относится к исследовательским конфигурациям с ослабленными защитами.",
@@ -170767,7 +171869,8 @@
         "EDGE_V053_SCIENCE_ACCESS_010",
         "EDGE_V063_002",
         "EDGE_V063_003",
-        "EDGE_V064_051"
+        "EDGE_V064_051",
+        "EDGE_V065_008"
       ],
       "relationTypes": [
         "supports",
@@ -170796,7 +171899,7 @@
       "arc_type": "governance_by_access",
       "status": "verified_provider_observability_and_revocation_with_local_continuity_limits",
       "start_date": "2019-11-05",
-      "end_date": "2026-11-24",
+      "end_date": "2026-12-05",
       "visual_lanes": [
         "governance_law",
         "model_weights",
@@ -170891,7 +171994,9 @@
         "SIG_2026_GPT6_CYBER_RESTRICTED_RELEASE",
         "SIG_2026_FABLE52_AI_RD_TRAINING_LIMIT",
         "SIG_2026_TOGETHER_AI_DRAGOS_PROMPT_SAMPLE_LEAK",
-        "SIG_2026_WELLS_FARGO_AGENT_REVOCATION_NOTICE"
+        "SIG_2026_WELLS_FARGO_AGENT_REVOCATION_NOTICE",
+        "SIG_2026_MOZILLA_PQC_ACCELERATION",
+        "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE"
       ],
       "counterpoints": [
         "Телеметрия провайдера — отобранная выборка, а не полная карта военного использования моделей.",
@@ -170991,7 +172096,9 @@
         "EDGE_V063_038",
         "EDGE_V064_007",
         "EDGE_V064_012",
-        "EDGE_V064_044"
+        "EDGE_V064_044",
+        "EDGE_V065_001",
+        "EDGE_V065_007"
       ],
       "relationTypes": [
         "supports",
@@ -173359,7 +174466,7 @@
       "title_en": "AI cyber resilience: from model controls to an assurance stack",
       "arc_type": "cross_jurisdiction_governance_mechanism",
       "start_date": "2024-05-21",
-      "end_date": "2026-11-30",
+      "end_date": "2026-12-05",
       "key_nodes": [
         "SIG_2024_SEOUL_FRONTIER_SAFETY_COMMITMENTS",
         "SIG_2024_UK_AISI_PREDEPLOYMENT_MODEL_ACCESS",
@@ -173485,7 +174592,11 @@
         "SIG_2026_SG_CIDEX_DEFENSIVE_TEAM",
         "SIG_2026_TOGETHER_AI_DRAGOS_PROMPT_SAMPLE_LEAK",
         "SIG_2026_NCSC_AGENT_ASSISTED_INCIDENT_TREND",
-        "SIG_2026_ANTHROPIC_INTERNAL_SOFTWARE_SUBSTITUTION"
+        "SIG_2026_ANTHROPIC_INTERNAL_SOFTWARE_SUBSTITUTION",
+        "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+        "SIG_2026_CHROME_P256_CA_TRUST_DEADLINE",
+        "SIG_2026_MOZILLA_PQC_ACCELERATION",
+        "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE"
       ],
       "visual_lanes": [
         "governance_law",
@@ -173648,7 +174759,11 @@
         "EDGE_V064_017",
         "EDGE_V064_047",
         "EDGE_V064_049",
-        "EDGE_V064_052"
+        "EDGE_V064_052",
+        "EDGE_V065_003",
+        "EDGE_V065_004",
+        "EDGE_V065_005",
+        "EDGE_V065_006"
       ],
       "relationTypes": [
         "part_of_arc",
@@ -173851,7 +174966,7 @@
       "display_order": 30,
       "default_visible": true,
       "start_date": "2021-11-22",
-      "end_date": "2026-11-30",
+      "end_date": "2026-12-05",
       "visual_lanes": [
         "data_telemetry",
         "model_weights",
@@ -173924,7 +175039,8 @@
         "SIG_2026_MAYA_AGENT_REDISCOVERY_CORRECTION",
         "SIG_2026_METR_Q4_RESEARCH_JUDGMENT",
         "SIG_2026_RH_ALPOGE_CLAUDE_RELEASE",
-        "SIG_2026_RH_LEAN_MATHLIB_VERIFICATION"
+        "SIG_2026_RH_LEAN_MATHLIB_VERIFICATION",
+        "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE"
       ],
       "edgeIds": [
         "EDGE_V052_KNOWLEDGE_001",
@@ -173997,7 +175113,8 @@
         "EDGE_V064_004",
         "EDGE_V064_011",
         "EDGE_V064_014",
-        "EDGE_V064_037"
+        "EDGE_V064_037",
+        "EDGE_V065_002"
       ],
       "arcIds": [
         "ARC_KNOWLEDGE_PRODUCTION_VALIDATION",
@@ -209442,6 +210559,266 @@
       "summary_ru": "К декабрю законодатели ЕС лишь согласовали предварительный текст Акта об ИИ. Ещё в апреле итальянский регулятор добился изменений в действующем сервисе, применив уже существующие нормы о персональных данных.",
       "summary_en": "The December AI Act deal was provisional. In April, Italy’s privacy authority had already secured changes to a live service using existing data-protection law.",
       "summary": "К декабрю законодатели ЕС лишь согласовали предварительный текст Акта об ИИ. Ещё в апреле итальянский регулятор добился изменений в действующем сервисе, применив уже существующие нормы о персональных данных."
+    },
+    {
+      "id": "EDGE_V065_001",
+      "kind": "edge",
+      "source": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+      "target": "ARC_QUIET_ACCESS_CONTROL",
+      "relation": "part_of_arc",
+      "source_kind": "evidence",
+      "target_kind": "arc",
+      "arc_id": "ARC_QUIET_ACCESS_CONTROL",
+      "arc_family_id": "ARC_FAMILY_ACCESS_CONTROL",
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "thematic",
+      "visual_lane": "cyber_security_patch",
+      "summary_ru": "OpenAI и Anthropic подтвердили закрытое раскрытие результатов криптоанализа властям США",
+      "summary_en": "OpenAI and Anthropic confirm private disclosure of cryptographic findings to the US government",
+      "summary": "OpenAI и Anthropic подтвердили закрытое раскрытие результатов криптоанализа властям США"
+    },
+    {
+      "id": "EDGE_V065_002",
+      "kind": "edge",
+      "source": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+      "target": "ARC_KNOWLEDGE_PRODUCTION_VALIDATION",
+      "relation": "part_of_arc",
+      "source_kind": "evidence",
+      "target_kind": "arc",
+      "arc_id": "ARC_KNOWLEDGE_PRODUCTION_VALIDATION",
+      "arc_family_id": "ARC_FAMILY_DECISION_DATA_FINANCE",
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "thematic",
+      "visual_lane": "cyber_security_patch",
+      "summary_ru": "OpenAI и Anthropic подтвердили закрытое раскрытие результатов криптоанализа властям США",
+      "summary_en": "OpenAI and Anthropic confirm private disclosure of cryptographic findings to the US government",
+      "summary": "OpenAI и Anthropic подтвердили закрытое раскрытие результатов криптоанализа властям США"
+    },
+    {
+      "id": "EDGE_V065_003",
+      "kind": "edge",
+      "source": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+      "target": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "relation": "part_of_arc",
+      "source_kind": "evidence",
+      "target_kind": "arc",
+      "arc_id": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "arc_family_id": "ARC_FAMILY_CYBER_COGNITION_WAR",
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "thematic",
+      "visual_lane": "cyber_security_patch",
+      "summary_ru": "OpenAI и Anthropic подтвердили закрытое раскрытие результатов криптоанализа властям США",
+      "summary_en": "OpenAI and Anthropic confirm private disclosure of cryptographic findings to the US government",
+      "summary": "OpenAI и Anthropic подтвердили закрытое раскрытие результатов криптоанализа властям США"
+    },
+    {
+      "id": "EDGE_V065_004",
+      "kind": "edge",
+      "source": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+      "target": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "relation": "part_of_arc",
+      "source_kind": "evidence",
+      "target_kind": "arc",
+      "arc_id": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "arc_family_id": "ARC_FAMILY_CYBER_COGNITION_WAR",
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "thematic",
+      "visual_lane": "governance_law",
+      "summary_ru": "Власти США призвали ускорить переход на постквантовую криптографию после закрытых сообщений лабораторий",
+      "summary_en": "US agencies call for faster post-quantum migration after private disclosures by AI labs",
+      "summary": "Власти США призвали ускорить переход на постквантовую криптографию после закрытых сообщений лабораторий"
+    },
+    {
+      "id": "EDGE_V065_005",
+      "kind": "edge",
+      "source": "SIG_2026_CHROME_P256_CA_TRUST_DEADLINE",
+      "target": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "relation": "part_of_arc",
+      "source_kind": "evidence",
+      "target_kind": "arc",
+      "arc_id": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "arc_family_id": "ARC_FAMILY_CYBER_COGNITION_WAR",
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "thematic",
+      "visual_lane": "cyber_security_patch",
+      "summary_ru": "Chrome назначил срок смены правил доверия для удостоверяющих центров с ключами P-256",
+      "summary_en": "Chrome announces a deadline for changing default trust in P-256 certificate authorities",
+      "summary": "Chrome назначил срок смены правил доверия для удостоверяющих центров с ключами P-256"
+    },
+    {
+      "id": "EDGE_V065_006",
+      "kind": "edge",
+      "source": "SIG_2026_MOZILLA_PQC_ACCELERATION",
+      "target": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "relation": "part_of_arc",
+      "source_kind": "evidence",
+      "target_kind": "arc",
+      "arc_id": "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK",
+      "arc_family_id": "ARC_FAMILY_CYBER_COGNITION_WAR",
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "thematic",
+      "visual_lane": "cyber_security_patch",
+      "summary_ru": "Mozilla ускорила постквантовую миграцию, не получив подробностей находок",
+      "summary_en": "Mozilla accelerates post-quantum deployment without access to the findings",
+      "summary": "Mozilla ускорила постквантовую миграцию, не получив подробностей находок"
+    },
+    {
+      "id": "EDGE_V065_007",
+      "kind": "edge",
+      "source": "SIG_2026_MOZILLA_PQC_ACCELERATION",
+      "target": "ARC_QUIET_ACCESS_CONTROL",
+      "relation": "part_of_arc",
+      "source_kind": "evidence",
+      "target_kind": "arc",
+      "arc_id": "ARC_QUIET_ACCESS_CONTROL",
+      "arc_family_id": "ARC_FAMILY_ACCESS_CONTROL",
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "thematic",
+      "visual_lane": "cyber_security_patch",
+      "summary_ru": "Mozilla ускорила постквантовую миграцию, не получив подробностей находок",
+      "summary_en": "Mozilla accelerates post-quantum deployment without access to the findings",
+      "summary": "Mozilla ускорила постквантовую миграцию, не получив подробностей находок"
+    },
+    {
+      "id": "EDGE_V065_008",
+      "kind": "edge",
+      "source": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+      "target": "ARC_CYBER_CLAIM_TO_CAVEAT",
+      "relation": "part_of_arc",
+      "source_kind": "evidence",
+      "target_kind": "arc",
+      "arc_id": "ARC_CYBER_CLAIM_TO_CAVEAT",
+      "arc_family_id": "ARC_FAMILY_CYBER_COGNITION_WAR",
+      "strength": "moderate",
+      "evidence_level": "B",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "thematic",
+      "visual_lane": "finance_rent",
+      "summary_ru": "Опасения из-за ИИ-криптоанализа усилили распродажу биткоина, по оценке участников рынка",
+      "summary_en": "Market observers link the bitcoin sell-off to fears about AI-assisted cryptanalysis",
+      "summary": "Опасения из-за ИИ-криптоанализа усилили распродажу биткоина, по оценке участников рынка"
+    },
+    {
+      "id": "EDGE_V065_009",
+      "kind": "edge",
+      "source": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+      "target": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+      "relation": "context_for",
+      "source_kind": "evidence",
+      "target_kind": "evidence",
+      "arc_id": null,
+      "arc_family_id": null,
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "editorial_relationship",
+      "visual_lane": "cyber_security_patch",
+      "summary_ru": "Закрытое уведомление предшествовало реакции властей 2 декабря; подтверждение лабораторий опубликовано 5 декабря.",
+      "summary_en": "The private disclosure preceded the December 2 advisory; the labs confirmed it publicly on December 5.",
+      "summary": "Закрытое уведомление предшествовало реакции властей 2 декабря; подтверждение лабораторий опубликовано 5 декабря."
+    },
+    {
+      "id": "EDGE_V065_010",
+      "kind": "edge",
+      "source": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+      "target": "SIG_2026_MOZILLA_PQC_ACCELERATION",
+      "relation": "sets_up",
+      "source_kind": "evidence",
+      "target_kind": "evidence",
+      "arc_id": null,
+      "arc_family_id": null,
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "editorial_relationship",
+      "visual_lane": "governance_law",
+      "summary_ru": "Mozilla прямо сослалась на предупреждение NSA как повод ускорить миграцию.",
+      "summary_en": "Mozilla explicitly cited the NSA warning as the reason to accelerate deployment.",
+      "summary": "Mozilla прямо сослалась на предупреждение NSA как повод ускорить миграцию."
+    },
+    {
+      "id": "EDGE_V065_011",
+      "kind": "edge",
+      "source": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+      "target": "SIG_2026_CHROME_P256_CA_TRUST_DEADLINE",
+      "relation": "context_for",
+      "source_kind": "evidence",
+      "target_kind": "evidence",
+      "arc_id": null,
+      "arc_family_id": null,
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "editorial_relationship",
+      "visual_lane": "governance_law",
+      "summary_ru": "Chrome объявил собственный срок для цепочек доверия; федеральный орган этот срок не устанавливал.",
+      "summary_en": "Chrome set its own CA trust deadline; the federal advisory did not impose that date.",
+      "summary": "Chrome объявил собственный срок для цепочек доверия; федеральный орган этот срок не устанавливал."
+    },
+    {
+      "id": "EDGE_V065_012",
+      "kind": "edge",
+      "source": "SIG_2026_CHROME_P256_CA_TRUST_DEADLINE",
+      "target": "SIG_2026_MOZILLA_PQC_ACCELERATION",
+      "relation": "parallel",
+      "source_kind": "evidence",
+      "target_kind": "evidence",
+      "arc_id": null,
+      "arc_family_id": null,
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "editorial_relationship",
+      "visual_lane": "cyber_security_patch",
+      "summary_ru": "Оба браузера меняют правила защиты. Chrome объявил срок для ключей УЦ; Mozilla меняет предпочтения при обмене ключами.",
+      "summary_en": "The browsers are changing different controls: CA trust in Chrome and key-exchange preferences in Firefox.",
+      "summary": "Оба браузера меняют правила защиты. Chrome объявил срок для ключей УЦ; Mozilla меняет предпочтения при обмене ключами."
+    },
+    {
+      "id": "EDGE_V065_013",
+      "kind": "edge",
+      "source": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+      "target": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+      "relation": "context_for",
+      "source_kind": "evidence",
+      "target_kind": "evidence",
+      "arc_id": null,
+      "arc_family_id": null,
+      "strength": "moderate",
+      "evidence_level": "A",
+      "is_auto": false,
+      "style": "dashed",
+      "relationship_class": "editorial_relationship",
+      "visual_lane": "governance_law",
+      "summary_ru": "По оценке опрошенных участников рынка, опасения после публичных предупреждений усилили распродажу. Какая доля движения цены объясняется новостями, неизвестно.",
+      "summary_en": "Market interviews link the public warnings to selling pressure. No estimate isolates their share of the price movement.",
+      "summary": "По оценке опрошенных участников рынка, опасения после публичных предупреждений усилили распродажу. Какая доля движения цены объясняется новостями, неизвестно."
     }
   ],
   "thesisNodes": [
@@ -210258,25 +211635,25 @@
   ],
   "referenceIntegrity": {
     "valid": true,
-    "checked_references": 19554,
+    "checked_references": 19673,
     "checked_by_field": {
-      "arc.key_nodes": 1215,
+      "arc.key_nodes": 1223,
       "arc.family_id": 30,
       "arc.parent_arc_id": 10,
       "arc.context_nodes": 1,
-      "event.route_eligible_arc_ids": 1167,
-      "event.story_primary_arc_id": 682,
-      "event.story_secondary_arc_ids": 485,
+      "event.route_eligible_arc_ids": 1175,
+      "event.story_primary_arc_id": 687,
+      "event.story_secondary_arc_ids": 488,
       "event.context_arc_ids": 63,
       "event.canonical_event_id": 2,
       "event.alias_event_ids": 1,
       "event.canonical_provenance_event_ids": 2,
       "event.canonical_edge_ids": 4,
       "arcHierarchy.family_order": 6,
-      "edge.source": 1800,
-      "edge.target": 1800,
-      "edge.arc_id": 1740,
-      "edge.arc_family_id": 1652,
+      "edge.source": 1813,
+      "edge.target": 1813,
+      "edge.arc_id": 1748,
+      "edge.arc_family_id": 1660,
       "edge.canonical_source": 1,
       "edge.polarity_basis_edge_ids": 6,
       "claim.supporting_evidence": 73,
@@ -210295,9 +211672,9 @@
       "auditCompletion.research_editorial_ids": 52,
       "recipe.recommended_filters.hide_arc_ids": 2,
       "recipe.recommended_arc_ids": 22,
-      "event.arcIds": 1251,
-      "event.arcFamilyIds": 944,
-      "event.edgeIds": 1910,
+      "event.arcIds": 1259,
+      "event.arcFamilyIds": 952,
+      "event.edgeIds": 1928,
       "claim.arcIds": 67,
       "claim.arcFamilyIds": 58,
       "claim.edgeIds": 180,
@@ -210306,7 +211683,7 @@
       "claimCheck.arcFamilyIds": 31,
       "arc.arcIds": 30,
       "arc.arcFamilyIds": 27,
-      "arc.edgeIds": 1112,
+      "arc.edgeIds": 1120,
       "thesis.arcIds": 15,
       "thesis.arcFamilyIds": 9,
       "thesis.edgeIds": 150,
@@ -210314,7 +211691,7 @@
       "gap.edgeIds": 6,
       "gap.arcIds": 1,
       "gap.arcFamilyIds": 1,
-      "source.used_by": 1438,
+      "source.used_by": 1449,
       "resilience_track.event_ids": 92,
       "resilience_track.claim_ids": 2,
       "crosscutting_view.arc_ids": 33,
@@ -210382,7 +211759,7 @@
       "ARC_CAPITAL_MIX_PUBLIC_PRIVATE",
       "ARC_CORPORATE_DECISION_SUPPORT_ADOPTION"
     ],
-    "edge_count": 1800,
+    "edge_count": 1813,
     "v0_13_added_evidence": 6,
     "v0_13_added_edges": 6,
     "v0_14_added_evidence": 11,
@@ -210445,8 +211822,8 @@
     "v0_28_added_edges": 27,
     "v0_28_added_arcs": [],
     "story_arcs": 30,
-    "story_edges": 1800,
-    "last_recomputed": "2026-11-30",
+    "story_edges": 1813,
+    "last_recomputed": "2026-12-07",
     "note": "Generator recomputes reference integrity and arc-to-thesis connectivity.",
     "computed_arc_count": 30,
     "computed_arc_to_thesis_counts": {
@@ -230995,6 +232372,180 @@
           "kind": "event"
         }
       ]
+    },
+    {
+      "name": "Associated Press",
+      "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+      "url": "https://apnews.com/article/27811f66e81c3ed966f9b9dcf3a27bcd",
+      "date": "2026-12-04",
+      "type": "Secondary source",
+      "primary_or_secondary": "secondary",
+      "source_class": "contemporaneous market reporting",
+      "checked_at": "2026-12-07",
+      "id": "src-1119",
+      "used_by": [
+        {
+          "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "Google",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "date": "2026-12-03",
+      "type": "Primary source",
+      "primary_or_secondary": "primary",
+      "source_class": "browser vendor announcement",
+      "checked_at": "2026-12-07",
+      "id": "src-1120",
+      "used_by": [
+        {
+          "id": "SIG_2026_CHROME_P256_CA_TRUST_DEADLINE",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "Mozilla",
+      "title": "Accelerating our post-quantum transition",
+      "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+      "date": "2026-12-03",
+      "type": "Primary source",
+      "primary_or_secondary": "primary",
+      "source_class": "browser vendor announcement",
+      "checked_at": "2026-12-07",
+      "id": "src-1121",
+      "used_by": [
+        {
+          "id": "SIG_2026_MOZILLA_PQC_ACCELERATION",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "CoinMarketCap",
+      "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-10-31",
+      "url": "https://coinmarketcap.com/historical/20261031/",
+      "date": "2026-10-31",
+      "type": "Primary source",
+      "primary_or_secondary": "primary",
+      "source_class": "historical market data",
+      "checked_at": "2026-12-07",
+      "id": "src-1122",
+      "used_by": [
+        {
+          "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "CoinMarketCap",
+      "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-12-02",
+      "url": "https://coinmarketcap.com/historical/20261202/",
+      "date": "2026-12-02",
+      "type": "Primary source",
+      "primary_or_secondary": "primary",
+      "source_class": "historical market data",
+      "checked_at": "2026-12-07",
+      "id": "src-1123",
+      "used_by": [
+        {
+          "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "CoinMarketCap",
+      "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-12-04",
+      "url": "https://coinmarketcap.com/historical/20261204/",
+      "date": "2026-12-04",
+      "type": "Primary source",
+      "primary_or_secondary": "primary",
+      "source_class": "historical market data",
+      "checked_at": "2026-12-07",
+      "id": "src-1124",
+      "used_by": [
+        {
+          "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "CoinMarketCap",
+      "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-12-06",
+      "url": "https://coinmarketcap.com/historical/20261206/",
+      "date": "2026-12-06",
+      "type": "Primary source",
+      "primary_or_secondary": "primary",
+      "source_class": "historical market data",
+      "checked_at": "2026-12-07",
+      "id": "src-1125",
+      "used_by": [
+        {
+          "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "OpenAI and Anthropic",
+      "title": "Joint statement on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "date": "2026-12-05",
+      "type": "Primary source",
+      "primary_or_secondary": "primary",
+      "source_class": "joint laboratory statement",
+      "checked_at": "2026-12-07",
+      "id": "src-1126",
+      "used_by": [
+        {
+          "id": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "CoinDesk",
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "date": "2026-12-03",
+      "type": "Secondary source",
+      "primary_or_secondary": "secondary",
+      "source_class": "interview with CoinShares research head",
+      "checked_at": "2026-12-07",
+      "id": "src-1127",
+      "used_by": [
+        {
+          "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+          "kind": "event"
+        }
+      ]
+    },
+    {
+      "name": "Office of the National Cyber Director, NSA and CISA",
+      "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+      "date": "2026-12-02",
+      "type": "Primary source",
+      "primary_or_secondary": "primary",
+      "source_class": "government statement",
+      "checked_at": "2026-12-07",
+      "id": "src-1128",
+      "used_by": [
+        {
+          "id": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+          "kind": "event"
+        },
+        {
+          "id": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+          "kind": "event"
+        }
+      ]
     }
   ],
   "sourceGroups": [
@@ -233577,6 +235128,23 @@
               "kind": "event"
             }
           ]
+        },
+        {
+          "name": "Associated Press",
+          "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+          "url": "https://apnews.com/article/27811f66e81c3ed966f9b9dcf3a27bcd",
+          "date": "2026-12-04",
+          "type": "Secondary source",
+          "primary_or_secondary": "secondary",
+          "source_class": "contemporaneous market reporting",
+          "checked_at": "2026-12-07",
+          "id": "src-1119",
+          "used_by": [
+            {
+              "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+              "kind": "event"
+            }
+          ]
         }
       ],
       "used_by": [
@@ -233630,6 +235198,10 @@
         },
         {
           "id": "SIG_2025_XAI_GROK_RESPONSE_PROMPT_CHANGE",
+          "kind": "event"
+        },
+        {
+          "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
           "kind": "event"
         }
       ],
@@ -236968,6 +238540,23 @@
               "kind": "event"
             }
           ]
+        },
+        {
+          "name": "Google",
+          "title": "Keeping HTTPS Connections Safe in Chrome",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+          "date": "2026-12-03",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "browser vendor announcement",
+          "checked_at": "2026-12-07",
+          "id": "src-1120",
+          "used_by": [
+            {
+              "id": "SIG_2026_CHROME_P256_CA_TRUST_DEADLINE",
+              "kind": "event"
+            }
+          ]
         }
       ],
       "used_by": [
@@ -237013,6 +238602,10 @@
         },
         {
           "id": "SIG_2025_INDIA_MONSOON_DISSEMINATION",
+          "kind": "event"
+        },
+        {
+          "id": "SIG_2026_CHROME_P256_CA_TRUST_DEADLINE",
           "kind": "event"
         }
       ],
@@ -237088,6 +238681,23 @@
               "kind": "event"
             }
           ]
+        },
+        {
+          "name": "Mozilla",
+          "title": "Accelerating our post-quantum transition",
+          "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+          "date": "2026-12-03",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "browser vendor announcement",
+          "checked_at": "2026-12-07",
+          "id": "src-1121",
+          "used_by": [
+            {
+              "id": "SIG_2026_MOZILLA_PQC_ACCELERATION",
+              "kind": "event"
+            }
+          ]
         }
       ],
       "used_by": [
@@ -237105,6 +238715,10 @@
         },
         {
           "id": "SIG_2026_EMUDHRA_TRUST_REVOCATION",
+          "kind": "event"
+        },
+        {
+          "id": "SIG_2026_MOZILLA_PQC_ACCELERATION",
           "kind": "event"
         }
       ],
@@ -238808,6 +240422,121 @@
       "used_by": [
         {
           "id": "SIG_2024_CN_DATATANG_SPEECH",
+          "kind": "event"
+        }
+      ],
+      "types": [
+        "Primary source"
+      ]
+    },
+    {
+      "id": "source-group-507",
+      "family": "coindesk.com",
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+          "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+          "date": "2026-12-03",
+          "type": "Secondary source",
+          "primary_or_secondary": "secondary",
+          "source_class": "interview with CoinShares research head",
+          "checked_at": "2026-12-07",
+          "id": "src-1127",
+          "used_by": [
+            {
+              "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+              "kind": "event"
+            }
+          ]
+        }
+      ],
+      "used_by": [
+        {
+          "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+          "kind": "event"
+        }
+      ],
+      "types": [
+        "Secondary source"
+      ]
+    },
+    {
+      "id": "source-group-508",
+      "family": "coinmarketcap.com",
+      "sources": [
+        {
+          "name": "CoinMarketCap",
+          "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-10-31",
+          "url": "https://coinmarketcap.com/historical/20261031/",
+          "date": "2026-10-31",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "historical market data",
+          "checked_at": "2026-12-07",
+          "id": "src-1122",
+          "used_by": [
+            {
+              "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+              "kind": "event"
+            }
+          ]
+        },
+        {
+          "name": "CoinMarketCap",
+          "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-12-02",
+          "url": "https://coinmarketcap.com/historical/20261202/",
+          "date": "2026-12-02",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "historical market data",
+          "checked_at": "2026-12-07",
+          "id": "src-1123",
+          "used_by": [
+            {
+              "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+              "kind": "event"
+            }
+          ]
+        },
+        {
+          "name": "CoinMarketCap",
+          "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-12-04",
+          "url": "https://coinmarketcap.com/historical/20261204/",
+          "date": "2026-12-04",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "historical market data",
+          "checked_at": "2026-12-07",
+          "id": "src-1124",
+          "used_by": [
+            {
+              "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+              "kind": "event"
+            }
+          ]
+        },
+        {
+          "name": "CoinMarketCap",
+          "title": "Historical snapshot: Bitcoin market capitalization in USD, 2026-12-06",
+          "url": "https://coinmarketcap.com/historical/20261206/",
+          "date": "2026-12-06",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "historical market data",
+          "checked_at": "2026-12-07",
+          "id": "src-1125",
+          "used_by": [
+            {
+              "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
+              "kind": "event"
+            }
+          ]
+        }
+      ],
+      "used_by": [
+        {
+          "id": "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING",
           "kind": "event"
         }
       ],
@@ -253484,6 +255213,23 @@
               "kind": "event"
             }
           ]
+        },
+        {
+          "name": "OpenAI and Anthropic",
+          "title": "Joint statement on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "date": "2026-12-05",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "joint laboratory statement",
+          "checked_at": "2026-12-07",
+          "id": "src-1126",
+          "used_by": [
+            {
+              "id": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+              "kind": "event"
+            }
+          ]
         }
       ],
       "used_by": [
@@ -253709,6 +255455,10 @@
         },
         {
           "id": "SIG_2026_EPOCH_ABILENE_SCALE",
+          "kind": "event"
+        },
+        {
+          "id": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
           "kind": "event"
         }
       ],
@@ -260387,6 +262137,27 @@
               "kind": "event"
             }
           ]
+        },
+        {
+          "name": "Office of the National Cyber Director, NSA and CISA",
+          "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf",
+          "date": "2026-12-02",
+          "type": "Primary source",
+          "primary_or_secondary": "primary",
+          "source_class": "government statement",
+          "checked_at": "2026-12-07",
+          "id": "src-1128",
+          "used_by": [
+            {
+              "id": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+              "kind": "event"
+            },
+            {
+              "id": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+              "kind": "event"
+            }
+          ]
         }
       ],
       "used_by": [
@@ -260444,6 +262215,14 @@
         },
         {
           "id": "SIG_2025_OMB_UNBIASED_AI_CONTRACT_TERMS",
+          "kind": "event"
+        },
+        {
+          "id": "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+          "kind": "event"
+        },
+        {
+          "id": "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
           "kind": "event"
         }
       ],
@@ -265517,7 +267296,7 @@
   },
   "counts": {
     "geographies": {
-      "US": 344,
+      "US": 348,
       "China": 93,
       "Macau": 3,
       "UAE": 10,
@@ -265569,7 +267348,7 @@
       "Hungary": 1
     },
     "geographies_raw": {
-      "US": 342,
+      "US": 346,
       "China": 92,
       "global": 62,
       "Macau": 3,
@@ -265652,7 +267431,7 @@
       "Hungary": 1
     },
     "jurisdictions": {
-      "US": 344,
+      "US": 348,
       "China": 93,
       "Macau": 3,
       "UAE": 10,
@@ -265730,8 +267509,8 @@
       "China-route-possible": 1
     },
     "geographic_scopes": {
-      "Global": 245,
-      "National": 132,
+      "Global": 246,
+      "National": 136,
       "International": 22,
       "Cross-border": 25,
       "Bilateral": 2
@@ -265744,7 +267523,7 @@
       "Microsoft": 34,
       "White House": 8,
       "Cisco": 1,
-      "OpenAI": 104,
+      "OpenAI": 105,
       "Oracle": 9,
       "SoftBank": 5,
       "HUMAIN": 4,
@@ -265758,15 +267537,15 @@
       "DARPA": 4,
       "US Defense": 12,
       "OSS-CRS research team": 1,
-      "Anthropic": 82,
-      "Mozilla": 4,
+      "Anthropic": 83,
+      "Mozilla": 5,
       "360 Security": 2,
       "Isaac David": 1,
       "Arthur Gervais": 1,
       "Nicola Franco": 1,
       "Dominik Blain": 1,
       "Palantir": 20,
-      "Google": 32,
+      "Google": 33,
       "SpaceX": 4,
       "Israel Defense Forces": 1,
       "Unit 8200": 1,
@@ -265825,7 +267604,7 @@
       "International Energy Agency": 1,
       "Ministry of Defence of Ukraine": 4,
       "DELTA": 2,
-      "CISA": 6,
+      "CISA": 7,
       "UK AI Security Institute": 11,
       "Langflow": 2,
       "Claude Code": 7,
@@ -265934,7 +267713,7 @@
       "Open Secure AI Alliance": 2,
       "MS-ISAC": 1,
       "Texas Cyber Command": 1,
-      "Office of the National Cyber Director": 1,
+      "Office of the National Cyber Director": 2,
       "Environmental Protection Agency": 1,
       "National Association of Water Companies": 1,
       "GTG-20006": 1,
@@ -265945,7 +267724,7 @@
       "PRC state-aligned actors": 1,
       "Iranian state-aligned actors": 1,
       "Malian national security authorities": 1,
-      "NSA": 1,
+      "NSA": 2,
       "FBI": 1,
       "China Ministry of Commerce": 2,
       "Chief Digital and AI Office": 1,
@@ -266266,7 +268045,8 @@
       "Stephen Casper": 1,
       "High Contracting Parties to the Convention on Certain Conventional Weapons": 1,
       "US Court of Appeals for the Federal Circuit": 1,
-      "Garante per la protezione dei dati personali": 1
+      "Garante per la protezione dei dati personali": 1,
+      "CoinShares": 1
     },
     "actor_entities": {
       "US Commerce / BIS": 18,
@@ -266276,7 +268056,7 @@
       "Microsoft": 34,
       "White House": 8,
       "Cisco": 1,
-      "OpenAI": 104,
+      "OpenAI": 105,
       "Oracle": 9,
       "SoftBank": 5,
       "HUMAIN": 4,
@@ -266290,15 +268070,15 @@
       "DARPA": 4,
       "US Defense": 12,
       "OSS-CRS research team": 1,
-      "Anthropic": 82,
-      "Mozilla": 4,
+      "Anthropic": 83,
+      "Mozilla": 5,
       "360 Security": 2,
       "Isaac David": 1,
       "Arthur Gervais": 1,
       "Nicola Franco": 1,
       "Dominik Blain": 1,
       "Palantir": 20,
-      "Google": 32,
+      "Google": 33,
       "SpaceX": 4,
       "Israel Defense Forces": 1,
       "Unit 8200": 1,
@@ -266357,7 +268137,7 @@
       "International Energy Agency": 1,
       "Ministry of Defence of Ukraine": 4,
       "DELTA": 2,
-      "CISA": 6,
+      "CISA": 7,
       "UK AI Security Institute": 11,
       "Langflow": 2,
       "Claude Code": 7,
@@ -266466,7 +268246,7 @@
       "Open Secure AI Alliance": 2,
       "MS-ISAC": 1,
       "Texas Cyber Command": 1,
-      "Office of the National Cyber Director": 1,
+      "Office of the National Cyber Director": 2,
       "Environmental Protection Agency": 1,
       "National Association of Water Companies": 1,
       "GTG-20006": 1,
@@ -266477,7 +268257,7 @@
       "PRC state-aligned actors": 1,
       "Iranian state-aligned actors": 1,
       "Malian national security authorities": 1,
-      "NSA": 1,
+      "NSA": 2,
       "FBI": 1,
       "China Ministry of Commerce": 2,
       "Chief Digital and AI Office": 1,
@@ -266798,14 +268578,15 @@
       "Stephen Casper": 1,
       "High Contracting Parties to the Convention on Certain Conventional Weapons": 1,
       "US Court of Appeals for the Federal Circuit": 1,
-      "Garante per la protezione dei dati personali": 1
+      "Garante per la protezione dei dati personali": 1,
+      "CoinShares": 1
     },
     "actor_types": {
-      "government": 181,
+      "government": 182,
       "regulator": 78,
-      "company": 380,
-      "financial_institution": 41,
-      "military_security": 43,
+      "company": 383,
+      "financial_institution": 42,
+      "military_security": 44,
       "research": 190,
       "civil_society": 22,
       "workforce_users": 30,
@@ -266821,7 +268602,7 @@
       "public_official": 2
     },
     "actor_jurisdictions": {
-      "US": 191,
+      "US": 195,
       "Saudi Arabia": 4,
       "EU": 23,
       "China": 46,
@@ -266864,7 +268645,7 @@
       "White House": 8,
       "Cisco": 1,
       "Financial regulators / banks": 23,
-      "OpenAI": 104,
+      "OpenAI": 105,
       "Oracle": 9,
       "SoftBank": 5,
       "HUMAIN": 4,
@@ -266882,11 +268663,11 @@
       "DARPA": 4,
       "US Defense": 12,
       "Research teams": 28,
-      "Anthropic": 81,
-      "Mozilla": 4,
+      "Anthropic": 82,
+      "Mozilla": 5,
       "360 Security": 2,
       "Palantir": 19,
-      "Google": 32,
+      "Google": 33,
       "SpaceX": 4,
       "Ukraine": 5,
       "Israel": 1,
@@ -266918,7 +268699,7 @@
       "University of Manchester": 1,
       "UK Home Office": 1,
       "UK Competition and Markets Authority": 4,
-      "CISA": 6,
+      "CISA": 7,
       "UK AI Security Institute": 11,
       "Langflow": 2,
       "Claude Code": 7,
@@ -267009,7 +268790,7 @@
       "NVIDIA": 8,
       "MS-ISAC": 1,
       "Texas Cyber Command": 1,
-      "Office of the National Cyber Director": 1,
+      "Office of the National Cyber Director": 2,
       "Environmental Protection Agency": 1,
       "National Association of Water Companies": 1,
       "GTG-20006": 1,
@@ -267020,7 +268801,7 @@
       "PRC state-aligned actors": 1,
       "Iranian state-aligned actors": 1,
       "Malian national security authorities": 1,
-      "NSA": 1,
+      "NSA": 2,
       "FBI": 1,
       "China Ministry of Commerce": 2,
       "Chief Digital and AI Office": 1,
@@ -267335,23 +269116,24 @@
       "Stephen Casper": 1,
       "High Contracting Parties to the Convention on Certain Conventional Weapons": 1,
       "US Court of Appeals for the Federal Circuit": 1,
-      "Garante per la protezione dei dati personali": 1
+      "Garante per la protezione dei dati personali": 1,
+      "CoinShares": 1
     },
     "stack_layers": {
-      "governance_law": 319,
+      "governance_law": 321,
       "energy_compute_chips": 133,
       "cloud_inference": 197,
-      "finance_rent": 146,
-      "data_telemetry": 254,
-      "model_weights": 218,
+      "finance_rent": 147,
+      "data_telemetry": 255,
+      "model_weights": 219,
       "decision_support_cognition": 333,
-      "cyber_security_patch": 231
+      "cyber_security_patch": 236
     },
     "source_types": {
       "Government / policy": 146,
       "Press / wire": 71,
       "Research / preprint": 65,
-      "Primary source": 178,
+      "Primary source": 183,
       "Investigative reporting": 2,
       "Industry / think tank": 6,
       "Company / vendor": 94,
@@ -267376,14 +269158,14 @@
     },
     "relation_types": {
       "supports": 194,
-      "sets_up": 36,
+      "sets_up": 37,
       "walks_back": 9,
       "refines": 8,
       "updates": 15,
       "qualifies": 65,
       "supports_counterargument": 2,
       "mitigates": 7,
-      "parallel": 35,
+      "parallel": 36,
       "countermove": 3,
       "supports_as_claim_not_fact": 4,
       "challenges": 7,
@@ -267402,11 +269184,11 @@
       "triggers_capital_and_cloud_lockin": 1,
       "accelerates_governance": 3,
       "early_countermeasure": 2,
-      "part_of_arc": 931,
+      "part_of_arc": 939,
       "institutionalizes": 23,
       "routes_around": 1,
       "materially_updates": 2,
-      "context_for": 163,
+      "context_for": 166,
       "precedes_and_qualifies": 4,
       "updated_by": 12,
       "supports_with_legal_caveat": 1
@@ -267417,8 +269199,8 @@
       "ARC_CONTROL_LEAKS_BUT_POLICES": 7,
       "ARC_GULF_CONDITIONAL_SOVEREIGNTY": 23,
       "ARC_CHINA_COUNTERSTACK_ROUTE_AROUND": 31,
-      "ARC_CYBER_CLAIM_TO_CAVEAT": 124,
-      "ARC_QUIET_ACCESS_CONTROL": 119,
+      "ARC_CYBER_CLAIM_TO_CAVEAT": 125,
+      "ARC_QUIET_ACCESS_CONTROL": 121,
       "ARC_PALANTIR_DECISION_OS": 44,
       "ARC_COGSEC_LAB_TO_WILD_TO_STATE": 170,
       "ARC_ENERGY_GRID_POLITICS": 38,
@@ -267438,35 +269220,35 @@
       "ARC_2016_2021_METERED_ACCESS_FORMATION": 14,
       "ARC_2021_STATE_INSTITUTIONALIZATION": 14,
       "ARC_RUSSIA_SELECTIVE_SOVEREIGNTY": 34,
-      "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK": 212,
+      "ARC_AI_CYBER_RESILIENCE_ASSURANCE_STACK": 216,
       "ARC_FRONTIER_PACING_AND_SOVEREIGN_CONTROL": 89,
-      "ARC_KNOWLEDGE_PRODUCTION_VALIDATION": 81,
+      "ARC_KNOWLEDGE_PRODUCTION_VALIDATION": 82,
       "ARC_MEDICAL_AI_TRANSLATION": 14,
       "ARC_WORK_COMPETENCE_DISTRIBUTION": 43,
       "ARC_EDUCATION_COMPETENCE": 7
     },
     "arc_families": {
-      "ARC_FAMILY_ACCESS_CONTROL": 335,
+      "ARC_FAMILY_ACCESS_CONTROL": 337,
       "ARC_FAMILY_COUNTERSTACK_SOVEREIGNTY": 130,
-      "ARC_FAMILY_CYBER_COGNITION_WAR": 506,
-      "ARC_FAMILY_DECISION_DATA_FINANCE": 427,
+      "ARC_FAMILY_CYBER_COGNITION_WAR": 511,
+      "ARC_FAMILY_DECISION_DATA_FINANCE": 428,
       "ARC_FAMILY_INFRASTRUCTURE_CAPITAL": 209,
       "ARC_FAMILY_FORMATION_TIMELINE": 45
     },
     "primary_cyber_domains": {
-      "CYBER_DOMAIN_03_NATIONAL_DEFENSE": 40,
+      "CYBER_DOMAIN_03_NATIONAL_DEFENSE": 41,
       "CYBER_DOMAIN_01_SECURE_SYSTEMS": 65,
-      "CYBER_DOMAIN_02_CAPABILITY_GOVERNANCE": 49,
-      "CYBER_DOMAIN_04_SYSTEMIC_RESILIENCE": 36,
+      "CYBER_DOMAIN_02_CAPABILITY_GOVERNANCE": 50,
+      "CYBER_DOMAIN_04_SYSTEMIC_RESILIENCE": 38,
       "CYBER_DOMAIN_05_DECISION_STRUCTURAL_SECURITY": 78
     },
     "normative_forces": {
-      "not_applicable": 207,
+      "not_applicable": 209,
       "contractual": 11,
       "binding": 21,
-      "advisory": 23,
+      "advisory": 24,
       "undetermined": 2,
-      "conditional": 4
+      "conditional": 5
     }
   },
   "language": "ru",
@@ -267493,6 +269275,10 @@
     ],
     "release_notes": [
       {
+        "title": "Кто видел результаты криптоанализа",
+        "text": "Закрытое уведомление, реакция властей, разные решения браузеров и переоценка риска на рынке BTC."
+      },
+      {
         "title": "Кто задаёт направление ответа",
         "text": "Языковые различия Kimi, влияние редактора на авторов и ограничения Anthropic. Обзор инфраструктуры, суверенитета, знаний, экономики и надзора."
       },
@@ -267505,7 +269291,7 @@
         "text": "Договорённость о канале связи и последующее заявление Трампа."
       }
     ],
-    "editorial_version": "0.64",
+    "editorial_version": "0.65",
     "graph_legend_ru": "Общая сюжетная дуга — не доказательство причинности. Отдельные карточки показывают, чей контроль над каким действием усиливается, ослабляется или остаётся условным.",
     "graph_legend_en": "Shared arcs do not prove causality. Individual cards describe whose control over which action strengthens, weakens or remains conditional."
   },
@@ -267642,6 +269428,7 @@
       "Cisco",
       "Claude Code",
       "Cloudflare",
+      "CoinShares",
       "Collective Intelligence Project",
       "Commonwealth Scientific and Industrial Research Organisation",
       "CONICET",
@@ -273364,6 +275151,43 @@
         "https://x.com/xai/status/1923183620606619649",
         "https://xinyadu.github.io/blog/claude-code-sabotage.html"
       ]
+    },
+    "v065_crypto_signals": {
+      "added_event_ids": [
+        "SIG_2026_LABS_CLOSED_CRYPTO_DISCLOSURE",
+        "SIG_2026_US_PQC_ACCELERATION_ADVISORY",
+        "SIG_2026_CHROME_P256_CA_TRUST_DEADLINE",
+        "SIG_2026_MOZILLA_PQC_ACCELERATION",
+        "SIG_2026_BTC_AI_CRYPTOGRAPHY_RISK_REPRICING"
+      ],
+      "updated_event_ids": [],
+      "added_edge_ids": [
+        "EDGE_V065_001",
+        "EDGE_V065_002",
+        "EDGE_V065_003",
+        "EDGE_V065_004",
+        "EDGE_V065_005",
+        "EDGE_V065_006",
+        "EDGE_V065_007",
+        "EDGE_V065_008",
+        "EDGE_V065_009",
+        "EDGE_V065_010",
+        "EDGE_V065_011",
+        "EDGE_V065_012",
+        "EDGE_V065_013"
+      ],
+      "added_source_urls": [
+        "https://apnews.com/article/27811f66e81c3ed966f9b9dcf3a27bcd",
+        "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+        "https://blog.mozilla.org/en/mozilla/post-quantum-transition/",
+        "https://coinmarketcap.com/historical/20261031/",
+        "https://coinmarketcap.com/historical/20261202/",
+        "https://coinmarketcap.com/historical/20261204/",
+        "https://coinmarketcap.com/historical/20261206/",
+        "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+        "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+        "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+      ]
     }
   },
   "relationLabels": {
@@ -273575,8 +275399,8 @@
     ],
     "method_note_ru": "Иерархия определяет маршрут чтения, а не силу доказательства. Один факт получает основную позицию для показа; все прежние тематические и доказательные связи сохраняются.",
     "method_note_en": "The hierarchy defines a reading route, not evidentiary strength. Each classified fact receives one primary display position while all previous thematic and evidentiary links remain.",
-    "primary_event_assignments": 682,
-    "events_with_secondary_arcs": 368
+    "primary_event_assignments": 687,
+    "events_with_secondary_arcs": 370
   },
   "record_aliases": {
     "SIG_2026_OPENAI_GPT56_STAGED_RELEASE": "SIG_2026_OPENAI_GPT56_VETTED_PARTNERS"
@@ -273600,8 +275424,8 @@
       "SIG_2026_OPENAI_GPT56_STAGED_RELEASE": "SIG_2026_OPENAI_GPT56_VETTED_PARTNERS"
     },
     "presentation_counts": {
-      "events": 721,
-      "stored_events": 722,
+      "events": 726,
+      "stored_events": 727,
       "preserved_aliases": 1
     },
     "actor_type_review_queue": []
@@ -273767,8 +275591,9 @@
         "tracks": [
           {
             "id": "capital",
-            "label_ru": "Капитал и финансирование",
-            "label_en": "Capital and financing",
+            "review_tag": "market_risk_repricing",
+            "label_ru": "Капитал, финансирование и рыночный риск",
+            "label_en": "Capital, financing and market risk",
             "color": "#86611f",
             "arc_ids": [
               "ARC_CAPITAL_MIX_PUBLIC_PRIVATE"

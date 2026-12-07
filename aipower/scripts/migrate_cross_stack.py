@@ -33,7 +33,7 @@ def assemble(before, p):
     doc = migrate(before, p, DIRECTORY, '0.63', '0.64', AUDIT, NOTES,
                   'Cross-stack review: behavioral evidence, frontier pacing and institutional controls.')
     doc['cyberFramework']['artifact_kinds'].append(dict(id='court_opinion', label_ru='Заключение по судебному делу', label_en='Advisory opinion in court proceedings'))
-    doc['crosscuttingViews'] = json.loads((ROOT/'src/lenses.json').read_text())
+    doc['crosscuttingViews'] = json.loads(subprocess.check_output(['git', 'show', '5a00867ae8d15fe4edf4d7abc4fd41c3affc1261:aipower/src/lenses.json'], cwd=ROOT))
     return doc
 
 def apply(write=False):
